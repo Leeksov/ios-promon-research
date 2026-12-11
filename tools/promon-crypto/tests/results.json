@@ -1,0 +1,310 @@
+{
+ "laserx": {
+  "strings": {
+   "vs_emulated_wrappers": {
+    "gt": 1219,
+    "match": 1219,
+    "diff": 0,
+    "missing": 0,
+    "static_extra": 5
+   },
+   "vs_promon_deob": {
+    "gt": 672,
+    "match": 502,
+    "diff": 0,
+    "deob_entries_not_roots(garbage)": 170
+   },
+   "vs_detectors_emu_strwrap": {
+    "gt": 413,
+    "covered": 413
+   },
+   "mixers": {
+    "count": 5,
+    "tests": 1000,
+    "mismatch": 0
+   }
+  },
+  "imports": {
+   "gt": 272,
+   "mismatch": 0,
+   "gt_counts": {
+    "import": 172,
+    "internal": 69,
+    "resolved": 31
+   }
+  },
+  "configs": {
+   "bi_key_vs_emulation": true,
+   "whitebox_block_vs_unicorn": {
+    "tests": 100,
+    "mismatch": 0
+   },
+   "table_generator_vs_unicorn": true,
+   "config_records": 15
+  }
+ },
+ "scrollx": {
+  "strings": {
+   "vs_emulated_wrappers": {
+    "gt": 1219,
+    "match": 1219,
+    "diff": 0,
+    "missing": 0,
+    "static_extra": 5
+   },
+   "vs_promon_deob": {
+    "gt": 628,
+    "match": 434,
+    "diff": 0,
+    "deob_entries_not_roots(garbage)": 194
+   },
+   "vs_detectors_emu_strwrap": {
+    "gt": 382,
+    "covered": 382
+   },
+   "mixers": {
+    "count": 5,
+    "tests": 1000,
+    "mismatch": 0
+   }
+  },
+  "imports": {
+   "gt": 272,
+   "mismatch": 0,
+   "gt_counts": {
+    "import": 172,
+    "internal": 69,
+    "resolved": 31
+   }
+  },
+  "configs": {
+   "bi_key_vs_emulation": true,
+   "whitebox_block_vs_unicorn": {
+    "tests": 100,
+    "mismatch": 0
+   },
+   "table_generator_vs_unicorn": true,
+   "config_records": 17
+  }
+ },
+ "magicx": {
+  "strings": {
+   "vs_emulated_wrappers": {
+    "gt": 1209,
+    "match": 1209,
+    "diff": 0,
+    "missing": 0,
+    "static_extra": 5
+   },
+   "vs_promon_deob": {
+    "gt": 763,
+    "match": 588,
+    "diff": 0,
+    "deob_entries_not_roots(garbage)": 175
+   },
+   "vs_detectors_emu_strwrap": {
+    "gt": 375,
+    "covered": 375
+   },
+   "mixers": {
+    "count": 5,
+    "tests": 1000,
+    "mismatch": 0
+   }
+  },
+  "imports": {
+   "gt": 270,
+   "mismatch": 0,
+   "gt_counts": {
+    "import": 172,
+    "internal": 69,
+    "resolved": 29
+   }
+  },
+  "configs": {
+   "bi_key_vs_emulation": true,
+   "whitebox_block_vs_unicorn": {
+    "tests": 100,
+    "mismatch": 0
+   },
+   "table_generator_vs_unicorn": true,
+   "config_records": 13
+  }
+ },
+ "reefx": {
+  "strings": {
+   "vs_emulated_wrappers": {
+    "gt": 1220,
+    "match": 1220,
+    "diff": 0,
+    "missing": 0,
+    "static_extra": 5
+   },
+   "vs_promon_deob": {
+    "gt": 804,
+    "match": 649,
+    "diff": 0,
+    "deob_entries_not_roots(garbage)": 155
+   },
+   "vs_detectors_emu_strwrap": {
+    "gt": 412,
+    "covered": 412
+   },
+   "mixers": {
+    "count": 5,
+    "tests": 1000,
+    "mismatch": 0
+   }
+  },
+  "imports": {
+   "gt": 271,
+   "mismatch": 0,
+   "gt_counts": {
+    "import": 172,
+    "internal": 69,
+    "resolved": 30
+   }
+  },
+  "configs": {
+   "bi_key_vs_emulation": true,
+   "whitebox_block_vs_unicorn": {
+    "tests": 100,
+    "mismatch": 0
+   },
+   "table_generator_vs_unicorn": true,
+   "config_records": 13
+  }
+ },
+ "soilx": {
+  "strings": {
+   "vs_emulated_wrappers": {
+    "gt": 1209,
+    "match": 1209,
+    "diff": 0,
+    "missing": 0,
+    "static_extra": 5
+   },
+   "vs_promon_deob": {
+    "gt": 763,
+    "match": 588,
+    "diff": 0,
+    "deob_entries_not_roots(garbage)": 175
+   },
+   "vs_detectors_emu_strwrap": {
+    "gt": 375,
+    "covered": 375
+   },
+   "mixers": {
+    "count": 5,
+    "tests": 1000,
+    "mismatch": 0
+   }
+  },
+  "imports": {
+   "gt": 270,
+   "mismatch": 0,
+   "gt_counts": {
+    "import": 172,
+    "internal": 69,
+    "resolved": 29
+   }
+  },
+  "configs": {
+   "bi_key_vs_emulation": true,
+   "whitebox_block_vs_unicorn": {
+    "tests": 100,
+    "mismatch": 0
+   },
+   "table_generator_vs_unicorn": true,
+   "config_records": 13
+  }
+ },
+ "mobileappx": {
+  "strings": {
+   "vs_emulated_wrappers": {
+    "gt": 1229,
+    "match": 1229,
+    "diff": 0,
+    "missing": 0,
+    "static_extra": 6
+   },
+   "vs_promon_deob": {
+    "gt": 795,
+    "match": 603,
+    "diff": 0,
+    "deob_entries_not_roots(garbage)": 192
+   },
+   "vs_detectors_emu_strwrap": {
+    "gt": 446,
+    "covered": 446
+   },
+   "mixers": {
+    "count": 5,
+    "tests": 1000,
+    "mismatch": 0
+   }
+  },
+  "imports": {
+   "gt": 273,
+   "mismatch": 0,
+   "gt_counts": {
+    "import": 170,
+    "internal": 71,
+    "resolved": 32
+   }
+  },
+  "configs": {
+   "bi_key_vs_emulation": true,
+   "whitebox_block_vs_unicorn": {
+    "tests": 100,
+    "mismatch": 0
+   },
+   "table_generator_vs_unicorn": true,
+   "config_records": 9
+  }
+ },
+ "newstatex": {
+  "strings": {
+   "vs_emulated_wrappers": {
+    "gt": 1209,
+    "match": 1209,
+    "diff": 0,
+    "missing": 0,
+    "static_extra": 5
+   },
+   "vs_promon_deob": {
+    "gt": 774,
+    "match": 611,
+    "diff": 0,
+    "deob_entries_not_roots(garbage)": 163
+   },
+   "vs_detectors_emu_strwrap": {
+    "gt": 409,
+    "covered": 409
+   },
+   "mixers": {
+    "count": 5,
+    "tests": 1000,
+    "mismatch": 0
+   }
+  },
+  "imports": {
+   "gt": 271,
+   "mismatch": 0,
+   "gt_counts": {
+    "import": 172,
+    "internal": 69,
+    "resolved": 30
+   }
+  },
+  "configs": {
+   "bi_key_vs_emulation": true,
+   "whitebox_block_vs_unicorn": {
+    "tests": 100,
+    "mismatch": 0
+   },
+   "table_generator_vs_unicorn": true,
+   "config_records": 30
+  }
+ }
+}

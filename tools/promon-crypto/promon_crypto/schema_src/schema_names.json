@@ -1,0 +1,397 @@
+{
+ "0": {
+  "name": "secure_channel_server_key",
+  "meaning": "Base64 blob read by the secure-channel/TLS-pinning setup (laserx 0x35af78), base64-decoded and stored next to the server list (#9/#17/#31).",
+  "confidence": "I"
+ },
+ "1": {
+  "name": "flag_1",
+  "meaning": "Bool parsed at load time; no reader resolved.",
+  "confidence": "U"
+ },
+ "2": {
+  "name": "string_2",
+  "meaning": "Decrypted string; getter exists, no reader resolved.",
+  "confidence": "U"
+ },
+ "3": {
+  "name": "detector_enable_3",
+  "meaning": "Lazy bool (default 1) read before a detector block in early_boot_detector and orchestrator.",
+  "confidence": "I"
+ },
+ "4": {
+  "name": "switch_overrides",
+  "meaning": "Nested TLV (same record format, own 2-entry tag table): sub-field 0 = list of 64-bit switch ids forced OFF, sub-field 1 = forced ON. Read by laserx 0x14a0fc(config,id): ON-list -> 1, OFF-list -> 0, else built-in default table 0x62ec40 (13 ids). Ids gate jailbreak sub-checks in jb_aggregator (laserx 0x4c6c44) and one check in 0x2041fc. All six apps that set it put 0xB4DABF81F11B71D6 (built-in default ON) in the OFF list.",
+  "confidence": "V"
+ },
+ "5": {
+  "name": "detector_enable_5",
+  "meaning": "Lazy bool (default 1) read in early_boot_detector/orchestrator.",
+  "confidence": "I"
+ },
+ "6": {
+  "name": "wb2_bundle_secret",
+  "meaning": "Base64 IV|CBC|MAC32 record encrypted with whitebox table 2; decrypted by laserx 0x7cff18 (std::function) for the module 0x870684 after it compares [[NSBundle mainBundle] bundleIdentifier] with #38. Decrypts (MAC valid) to an empty string in all 7 apps.",
+  "confidence": "V"
+ },
+ "7": {
+  "name": "exit_instead_of_crash",
+  "meaning": "kill_or_crash: 1 = exit(1), 0 = encoded crash (rasp-response K4); also read by exit_message_builder. 0 in every app that sets it.",
+  "confidence": "V"
+ },
+ "8": {
+  "name": "exit_message_8",
+  "meaning": "Per-detection exit message / kill URL used by early_boot_detector and orchestrator (event code not resolved).",
+  "confidence": "I"
+ },
+ "9": {
+  "name": "secure_channel_server_urls",
+  "meaning": "List read by laserx 0x665f6c; count must equal #17 (error 102 otherwise); per-entry pair with #17.",
+  "confidence": "I"
+ },
+ "10": {
+  "name": "lifecycle_flag_10",
+  "meaning": "Bool read in lc_launched around the screenshot / screen-capture / clipboard / mirroring monitors.",
+  "confidence": "I"
+ },
+ "11": {
+  "name": "exit_message_event1",
+  "meaning": "Exit message passed to report_fatal(1, msg).",
+  "confidence": "V"
+ },
+ "12": {
+  "name": "flag_12",
+  "meaning": "Bool parsed at load time; no reader resolved.",
+  "confidence": "U"
+ },
+ "13": {
+  "name": "exit_message_screen_recording",
+  "meaning": "Exit message passed to report_fatal(6, msg) (event 6 = screen recording).",
+  "confidence": "V"
+ },
+ "14": {
+  "name": "flag_14",
+  "meaning": "Bool parsed at load time; no reader resolved.",
+  "confidence": "U"
+ },
+ "15": {
+  "name": "flag_15",
+  "meaning": "Bool; getter exists, no reader resolved; 0 in all six apps that set it.",
+  "confidence": "U"
+ },
+ "16": {
+  "name": "flag_16",
+  "meaning": "Lazy bool (default 0); no reader resolved.",
+  "confidence": "U"
+ },
+ "17": {
+  "name": "secure_channel_server_ca",
+  "meaning": "List paired with #9 (same count); when an entry equals a fixed marker string the shared CA list #31 is used instead.",
+  "confidence": "I"
+ },
+ "18": {
+  "name": "screen_recording_check_enable",
+  "meaning": "Lazy bool (default 0) read in the same function as #13 (report_fatal 6).",
+  "confidence": "I"
+ },
+ "19": {
+  "name": "dyld_add_image_monitor_enable",
+  "meaning": "Lazy bool (default 1) read by dyld_add_image_monitor before _dyld_register_func_for_add_image.",
+  "confidence": "V"
+ },
+ "20": {
+  "name": "flag_20",
+  "meaning": "Bool parsed at load time; no reader resolved.",
+  "confidence": "U"
+ },
+ "21": {
+  "name": "int_21",
+  "meaning": "Lazy int32 (default 3000; newstatex 20000); no reader resolved.",
+  "confidence": "U"
+ },
+ "22": {
+  "name": "string_22",
+  "meaning": "Decrypted string; no reader resolved.",
+  "confidence": "U"
+ },
+ "23": {
+  "name": "detector_enable_23",
+  "meaning": "Lazy bool (default 1; newstatex 0) read in early_boot_detector, orchestrator and the event-reporting module.",
+  "confidence": "I"
+ },
+ "24": {
+  "name": "screen_protection_color",
+  "meaning": "String read by the screen-protection overlay setup (laserx 0x1dc1f8: UIApplication/UIColor colorWithRed:green:blue:alpha:).",
+  "confidence": "I"
+ },
+ "25": {
+  "name": "int_25",
+  "meaning": "Int32 parsed at load time; no reader resolved.",
+  "confidence": "U"
+ },
+ "26": {
+  "name": "monitor_flag_26",
+  "meaning": "Lazy bool (default 0; newstatex 1) read by monitor_thread, uiappmain_resolve and two debugger detectors.",
+  "confidence": "I"
+ },
+ "27": {
+  "name": "detector_enable_27",
+  "meaning": "Lazy bool (default 1; newstatex 0) read in orchestrator.",
+  "confidence": "I"
+ },
+ "28": {
+  "name": "detector_enable_28",
+  "meaning": "Lazy bool (default 1; newstatex 0) read in early_boot_detector and orchestrator.",
+  "confidence": "I"
+ },
+ "29": {
+  "name": "flag_29",
+  "meaning": "Lazy bool (default 0); no reader resolved.",
+  "confidence": "U"
+ },
+ "30": {
+  "name": "screenshot_check_enable",
+  "meaning": "Lazy bool (default 0) read in the same function as #48 (report_fatal 3).",
+  "confidence": "I"
+ },
+ "31": {
+  "name": "secure_channel_ca_list",
+  "meaning": "List used by 0x665f6c for servers whose #17 entry is the marker string.",
+  "confidence": "I"
+ },
+ "32": {
+  "name": "string_32",
+  "meaning": "Decrypted string; no reader resolved.",
+  "confidence": "U"
+ },
+ "33": {
+  "name": "secure_channel_string_33",
+  "meaning": "Lazily decrypted string; no reader resolved (getter next to #0).",
+  "confidence": "U"
+ },
+ "34": {
+  "name": "screen_protection_blur",
+  "meaning": "Lazy int32 (default 0): >=1 makes the screen-protection overlay a CIGaussianBlur, else the image #78 is used (laserx 0x1dc1f8).",
+  "confidence": "I"
+ },
+ "35": {
+  "name": "string_35",
+  "meaning": "Decrypted string; no reader resolved.",
+  "confidence": "U"
+ },
+ "36": {
+  "name": "lifecycle_flag_36",
+  "meaning": "Lazy bool (default 1; newstatex 0) read in lc_launched.",
+  "confidence": "I"
+ },
+ "37": {
+  "name": "config_update_schedule",
+  "meaning": "Structured value read by the config-update manager (laserx 0x37bfb4, with time()) and 0x37d798.",
+  "confidence": "I"
+ },
+ "38": {
+  "name": "bundle_id",
+  "meaning": "App bundle identifier; compared with [[NSBundle mainBundle] bundleIdentifier] in laserx 0x870684.",
+  "confidence": "V"
+ },
+ "39": {
+  "name": "bundle_id_2",
+  "meaning": "Second bundle identifier (equal to #38 in all apps).",
+  "confidence": "I"
+ },
+ "40": {
+  "name": "repackaging_policy_string",
+  "meaning": "String read by repackaging_cert_policy.",
+  "confidence": "I"
+ },
+ "41": {
+  "name": "screen_protection_flag_41",
+  "meaning": "Lazy bool (default 1; 0 in all six apps that set it); lc_applyScreenProtection and 0xe5678 -> mask bit 0x10.",
+  "confidence": "I"
+ },
+ "42": {
+  "name": "detector_enable_42",
+  "meaning": "Lazy bool (default 0) read in early_boot_detector and orchestrator.",
+  "confidence": "I"
+ },
+ "43": {
+  "name": "string_43",
+  "meaning": "Decrypted string; no reader resolved.",
+  "confidence": "U"
+ },
+ "44": {
+  "name": "boot_flag_44",
+  "meaning": "Lazy bool (default 1) read by boot_main, pthread_wrapper, orchestrator.",
+  "confidence": "I"
+ },
+ "45": {
+  "name": "int_45",
+  "meaning": "Int32 parsed at load time; no reader resolved.",
+  "confidence": "U"
+ },
+ "46": {
+  "name": "lifecycle_flag_46",
+  "meaning": "Bool read in lc_launched next to the clipboard monitor.",
+  "confidence": "I"
+ },
+ "47": {
+  "name": "crash_signal_handlers",
+  "meaning": "signal_install: installs SIGSEGV/SIGBUS/SIGILL/SIGTRAP handlers if >= 1 (rasp-response K11).",
+  "confidence": "V"
+ },
+ "48": {
+  "name": "exit_message_screenshot",
+  "meaning": "Exit message passed to report_fatal(3, msg) (event 3 = screenshot).",
+  "confidence": "V"
+ },
+ "49": {
+  "name": "int_49",
+  "meaning": "Lazy int32 (default 60); no reader resolved.",
+  "confidence": "U"
+ },
+ "50": {
+  "name": "detector_enable_50",
+  "meaning": "Lazy bool (default 0) read in orchestrator.",
+  "confidence": "I"
+ },
+ "51": {
+  "name": "secure_app_rom_item",
+  "meaning": "Base64 IV|CBC|MAC32 record encrypted with whitebox table 2; decrypted by +[NSData dataFromSecureAppROMItem:] (laserx 0x655284). Not set in any app.",
+  "confidence": "V"
+ },
+ "52": {
+  "name": "secure_channel_list_52",
+  "meaning": "Structured list read by 0x665a1c (same module as #9/#17/#31).",
+  "confidence": "I"
+ },
+ "53": {
+  "name": "config_timestamp",
+  "meaning": "Unix time of the config; +[PRMShieldConfig getActiveConfigTimestamp], config-update manager, exit_message_builder.",
+  "confidence": "V"
+ },
+ "54": {
+  "name": "flag_54",
+  "meaning": "Bool parsed at load time; no reader resolved.",
+  "confidence": "U"
+ },
+ "55": {
+  "name": "detector_enable_55",
+  "meaning": "Lazy bool (default 1) read in early_boot_detector and orchestrator.",
+  "confidence": "I"
+ },
+ "56": {
+  "name": "jailbreak_check_enable_56",
+  "meaning": "Lazy bool (default 1; laserx/scrollx 0) read in jb_aggregator, early_boot_detector and orchestrator.",
+  "confidence": "I"
+ },
+ "57": {
+  "name": "exit_message_57",
+  "meaning": "Exit message used in early_boot_detector and orchestrator (event not resolved).",
+  "confidence": "I"
+ },
+ "58": {
+  "name": "list_58",
+  "meaning": "List read by laserx 0x7e130.",
+  "confidence": "U"
+ },
+ "59": {
+  "name": "hooking_check_enable",
+  "meaning": "Lazy bool (default 1) gating the event-5 (hooking/ObjC-IMP) report; read with #69.",
+  "confidence": "V"
+ },
+ "60": {
+  "name": "boot_secret_60",
+  "meaning": "64 printable characters, read lazily through helper 0x402ba8 (splits the value in halves) by boot_main.",
+  "confidence": "I"
+ },
+ "61": {
+  "name": "exit_message_template",
+  "meaning": "Lazily decrypted string read by exit_message_builder.",
+  "confidence": "I"
+ },
+ "62": {
+  "name": "lifecycle_flag_62",
+  "meaning": "Lazy bool (default 0) read in lc_launched.",
+  "confidence": "I"
+ },
+ "63": {
+  "name": "exit_message_emulator",
+  "meaning": "Exit message passed to report_fatal(8, msg) (event 8 = emulator).",
+  "confidence": "V"
+ },
+ "64": {
+  "name": "exit_message_64",
+  "meaning": "Exit message used in early_boot_detector only.",
+  "confidence": "I"
+ },
+ "65": {
+  "name": "int_65",
+  "meaning": "Lazy int32 (default 600; newstatex 12000); no reader resolved.",
+  "confidence": "U"
+ },
+ "66": {
+  "name": "screen_protection_flag_66",
+  "meaning": "Lazy bool (default 0; mobileappx 1); lc_applyScreenProtection and 0xe5678 -> mask bit 0x2.",
+  "confidence": "I"
+ },
+ "67": {
+  "name": "signature_policy_route1_off",
+  "meaning": "App-signature acceptance (laserx 0x5e776c): when 1 the certificate-policy route (repackaging_cert_policy) is not tried.",
+  "confidence": "I"
+ },
+ "68": {
+  "name": "signature_policy_route2_off",
+  "meaning": "Same function: when 1 the second acceptance route (0x5e7580) is not tried.",
+  "confidence": "I"
+ },
+ "69": {
+  "name": "exit_message_hooking",
+  "meaning": "Exit message passed to report_fatal(5, msg) (event 5 = hooking).",
+  "confidence": "V"
+ },
+ "70": {
+  "name": "lifecycle_flag_70",
+  "meaning": "Lazy bool (default 1) read in lc_launched and orchestrator.",
+  "confidence": "I"
+ },
+ "71": {
+  "name": "allowed_signing_certificates",
+  "meaning": "Base64 DER certificates; laserx 0x354cfc compares each with the app signing certificate.",
+  "confidence": "V"
+ },
+ "72": {
+  "name": "allowed_team_ids",
+  "meaning": "Strings compared with the CodeDirectory teamID (version >= 0x20200, teamOffset at +48) in laserx 0x5e7ef8.",
+  "confidence": "V"
+ },
+ "73": {
+  "name": "detector_enable_73",
+  "meaning": "Lazy bool (default 1) read in early_boot_detector and orchestrator.",
+  "confidence": "I"
+ },
+ "74": {
+  "name": "parsed_74",
+  "meaning": "Structured value; no reader resolved.",
+  "confidence": "U"
+ },
+ "75": {
+  "name": "early_boot_flag_75",
+  "meaning": "Lazy bool (default 0) read in early_boot_detector only.",
+  "confidence": "I"
+ },
+ "76": {
+  "name": "exit_message_76",
+  "meaning": "Exit message used in orchestrator only.",
+  "confidence": "I"
+ },
+ "77": {
+  "name": "exit_message_77",
+  "meaning": "Exit message used in early_boot_detector and orchestrator (event not resolved); mobileappx position 75.",
+  "confidence": "I"
+ },
+ "78": {
+  "name": "screen_protection_image",
+  "meaning": "String read by the screen-protection overlay setup (used when #34 < 1).",
+  "confidence": "I"
+ }
+}

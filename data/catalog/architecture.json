@@ -1,0 +1,5780 @@
+{
+ "samples": {
+  "laserx": {
+   "objc_entry_points": {
+    "+[PRMShieldConfig getActiveConfigTimestamp]": "0x1f1ab8",
+    "+[PRMShieldConfig requestUpdate]": "0x1f1b1c",
+    "+[PRMShieldConfig setUpdateCustomId:]": "0x1f1b44",
+    "+[PRMShieldConfig setUpdateCallbacks:]": "0x1f1c18",
+    "+[ShieldConfig getActiveConfigTimestamp]": "0x1f1c5c",
+    "+[ShieldConfig requestUpdate]": "0x1f1c70",
+    "+[ShieldConfig setUpdateCustomId:]": "0x1f1c84",
+    "+[ShieldConfig setUpdateCallbacks:]": "0x1f1c98",
+    "-[PRMLayerCleanupHelper dealloc]": "0x34a8ac",
+    "-[PRMLayerCleanupHelper fallbackLayerToClean]": "0x34a998",
+    "-[PRMLayerCleanupHelper setFallbackLayerToClean:]": "0x34a9a0",
+    "+[PRMViewProtectionConfig defaultConfig]": "0x34a9a8",
+    "+[PRMViewProtectionConfig createDefaultColor]": "0x34a9f8",
+    "+[PRMViewProtectionConfig configWithColor:]": "0x34a9fc",
+    "+[PRMViewProtectionConfig configWithImage:]": "0x34aa3c",
+    "+[PRMViewProtectionConfig configWithView:]": "0x34aa7c",
+    "-[PRMViewProtectionConfig fallbackView]": "0x34aabc",
+    "-[PRMViewProtectionConfig setFallbackView:]": "0x34aac4",
+    "-[PRMViewProtectionConfig fallbackImage]": "0x34aacc",
+    "-[PRMViewProtectionConfig setFallbackImage:]": "0x34aad4",
+    "-[PRMViewProtectionConfig fallbackColor]": "0x34aadc",
+    "-[PRMViewProtectionConfig setFallbackColor:]": "0x34aae4",
+    "+[PRMViewProtection hideInScreenshots:showInScreenshots:]": "0x34aaec",
+    "+[PRMViewProtection reset:]": "0x34ab40",
+    "+[PRMViewProtection shared]": "0x34abd0",
+    "-[PRMViewProtection isPointer:inArray:]": "0x34ab4c",
+    "-[PRMViewProtection init]": "0x34ac34",
+    "-[PRMViewProtection applyMaskToViewHierarchy:mask:]": "0x34ad10",
+    "-[PRMViewProtection applyMaskToAllWindows:]": "0x34ade0",
+    "-[PRMViewProtection protectAllWindowsWithConfig:]": "0x34ae6c",
+    "-[PRMViewProtection enableViewProtection]": "0x34b07c",
+    "-[PRMViewProtection enableViewProtectionWithConfig:]": "0x34b0bc",
+    "-[PRMViewProtection disableViewProtection]": "0x34b0c8",
+    "-[PRMViewProtection enableLayerProtection:]": "0x34b0d4",
+    "-[PRMViewProtection enableLayerProtection:withConfig:]": "0x34b11c",
+    "-[PRMViewProtection disableLayerProtection:]": "0x34b384",
+    "-[PRMViewProtection applyMask:toLayer:]": "0x34b4a8",
+    "-[PRMViewProtection disableAllWindowsProtection]": "0x34b4dc",
+    "-[PRMViewProtection createFallbackViewWithConfig:frame:]": "0x34b658",
+    "-[PRMViewProtection _removeFallbackLayer:]": "0x34b748",
+    "-[PRMViewProtection protectedLayers]": "0x34b81c",
+    "-[PRMViewProtection setProtectedLayers:]": "0x34b824",
+    "-[PRMViewProtection fallbackLayers]": "0x34b82c",
+    "-[PRMViewProtection setFallbackLayers:]": "0x34b834",
+    "-[PRMViewProtection fallbackWindows]": "0x34b83c",
+    "-[PRMViewProtection setFallbackWindows:]": "0x34b844",
+    "-[PRMViewProtection windowLayers]": "0x34b84c",
+    "-[PRMViewProtection setWindowLayers:]": "0x34b854",
+    "+[ShieldCallbackManager sharedManager]": "0x3ae800",
+    "+[ShieldCallbackManager shared]": "0x3ae864",
+    "+[ShieldCallbackManager setObserver:]": "0x3ae8dc",
+    "+[ShieldCallbackManager removeObserver]": "0x3ae918",
+    "+[ShieldCallbackManager addObserver:]": "0x3ae91c",
+    "-[ShieldCallbackManager init]": "0x3ae878",
+    "-[ShieldCallbackManager addObserver:]": "0x3ae958",
+    "-[ShieldCallbackManager performSecurityChecks]": "0x3aea28",
+    "-[ShieldCallbackManager observers]": "0x3aea30",
+    "-[ShieldCallbackManager setObservers:]": "0x3aea3c",
+    "+[PRMShieldEventManager load]": "0x5f0ea0",
+    "+[PRMShieldEventManager sharedManager]": "0x5f0ea4",
+    "+[PRMShieldEventManager shared]": "0x5f0f08",
+    "-[PRMShieldEventManager addObserver:]": "0x5f0f1c",
+    "-[PRMShieldEventManager removeObserver:]": "0x5f0fec",
+    "-[PRMShieldEventManager performSecurityChecks]": "0x5f10bc",
+    "-[PRMShieldEventManager observers]": "0x5f10c4",
+    "-[PRMShieldEventManager setObservers:]": "0x5f10d0",
+    "+[AppAttestation check:]": "0x8acd3c",
+    "+[NSData(SAROM) dataFromSecureAppROMItem:]": "0x3803cc"
+   },
+   "nonlazy_class": [
+    "PRMShieldEventManager"
+   ],
+   "init_offsets": {
+    "count": 60,
+    "entries": [
+     {
+      "idx": 0,
+      "addr": "0x131f30",
+      "kind": "promon(computed)",
+      "computed_targets": [
+       "0x131a54"
+      ],
+      "calls": []
+     },
+     {
+      "idx": 1,
+      "addr": "0x13a614",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit",
+       "0x132024"
+      ]
+     },
+     {
+      "idx": 2,
+      "addr": "0x14c1bc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bde0"
+      ]
+     },
+     {
+      "idx": 3,
+      "addr": "0x14c214",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 4,
+      "addr": "0x14c230",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 5,
+      "addr": "0x14c24c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 6,
+      "addr": "0x14c268",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bf18"
+      ]
+     },
+     {
+      "idx": 7,
+      "addr": "0x14c2c0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 8,
+      "addr": "0x1d129c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 9,
+      "addr": "0x2dbb90",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bde0"
+      ]
+     },
+     {
+      "idx": 10,
+      "addr": "0x2dbbe8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 11,
+      "addr": "0x2dbc04",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 12,
+      "addr": "0x2dbc20",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 13,
+      "addr": "0x2dbc3c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bf18"
+      ]
+     },
+     {
+      "idx": 14,
+      "addr": "0x2dbc94",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 15,
+      "addr": "0x35af60",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x35af4c"
+      ]
+     },
+     {
+      "idx": 16,
+      "addr": "0x35af74",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 17,
+      "addr": "0x35b71c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bde0"
+      ]
+     },
+     {
+      "idx": 18,
+      "addr": "0x35b774",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 19,
+      "addr": "0x35b790",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 20,
+      "addr": "0x35b7ac",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 21,
+      "addr": "0x35b7c8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bf18"
+      ]
+     },
+     {
+      "idx": 22,
+      "addr": "0x35b820",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 23,
+      "addr": "0x379f28",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 24,
+      "addr": "0x37dd24",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bde0"
+      ]
+     },
+     {
+      "idx": 25,
+      "addr": "0x37dd7c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 26,
+      "addr": "0x37dd98",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 27,
+      "addr": "0x37ddb4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 28,
+      "addr": "0x37ddd0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bf18"
+      ]
+     },
+     {
+      "idx": 29,
+      "addr": "0x37de28",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 30,
+      "addr": "0x39e5e4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bde0"
+      ]
+     },
+     {
+      "idx": 31,
+      "addr": "0x39e63c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 32,
+      "addr": "0x39e658",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 33,
+      "addr": "0x39e674",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 34,
+      "addr": "0x39e690",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bf18"
+      ]
+     },
+     {
+      "idx": 35,
+      "addr": "0x39e6e8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 36,
+      "addr": "0x410c0c",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 37,
+      "addr": "0x670de8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bde0"
+      ]
+     },
+     {
+      "idx": 38,
+      "addr": "0x670e40",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 39,
+      "addr": "0x670e5c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 40,
+      "addr": "0x670e78",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 41,
+      "addr": "0x670e94",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bf18"
+      ]
+     },
+     {
+      "idx": 42,
+      "addr": "0x670eec",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 43,
+      "addr": "0x670f08",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 44,
+      "addr": "0x670f24",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 45,
+      "addr": "0x765fd0",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 46,
+      "addr": "0x7e7cb0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bde0"
+      ]
+     },
+     {
+      "idx": 47,
+      "addr": "0x7e7d08",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 48,
+      "addr": "0x7e7d24",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 49,
+      "addr": "0x7e7d40",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 50,
+      "addr": "0x7e7d5c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bf18"
+      ]
+     },
+     {
+      "idx": 51,
+      "addr": "0x7e7db4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bde0"
+      ]
+     },
+     {
+      "idx": 52,
+      "addr": "0x7e7e0c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 53,
+      "addr": "0x7e7e28",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x14bde0"
+      ]
+     },
+     {
+      "idx": 54,
+      "addr": "0x7e7e80",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 55,
+      "addr": "0x7e7eb8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 56,
+      "addr": "0x7e7ed4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 57,
+      "addr": "0x7e7ef0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 58,
+      "addr": "0x818490",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x818450"
+      ]
+     },
+     {
+      "idx": 59,
+      "addr": "0x84c768",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x84c74c"
+      ]
+     }
+    ]
+   },
+   "syscall": {
+    "svc_gadget": "0x8e4410",
+    "slot": "0x9b0108",
+    "blr_x17_sites": 98,
+    "literal_syscall_numbers": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     20,
+     24,
+     33,
+     37,
+     39,
+     54,
+     73,
+     74,
+     92,
+     116,
+     117,
+     128,
+     136,
+     153,
+     154,
+     197,
+     199,
+     202,
+     236,
+     274,
+     294,
+     338,
+     339,
+     345,
+     347,
+     483,
+     2147483648
+    ],
+    "installer": "0x3443f0",
+    "slot_readers(computed data refs)": [
+     "0x344454",
+     "0x345544"
+    ]
+   },
+   "literal_syscall_wrapper_numbers_note": "x16 literal numbers seen at blr-x17 sites; other sites pass x16 in a register",
+   "computed_calls": 91,
+   "offset_generators": 174,
+   "pmf_config_calls": 236
+  },
+  "scrollx": {
+   "objc_entry_points": {
+    "+[PRMShieldEventManager load]": "0x8c350",
+    "+[PRMShieldEventManager sharedManager]": "0x8c354",
+    "+[PRMShieldEventManager shared]": "0x8c3b8",
+    "-[PRMShieldEventManager addObserver:]": "0x8c3cc",
+    "-[PRMShieldEventManager removeObserver:]": "0x8c49c",
+    "-[PRMShieldEventManager performSecurityChecks]": "0x8c56c",
+    "-[PRMShieldEventManager observers]": "0x8c574",
+    "-[PRMShieldEventManager setObservers:]": "0x8c580",
+    "+[ShieldCallbackManager sharedManager]": "0xd84ac",
+    "+[ShieldCallbackManager shared]": "0xd8510",
+    "+[ShieldCallbackManager setObserver:]": "0xd8588",
+    "+[ShieldCallbackManager removeObserver]": "0xd85c4",
+    "+[ShieldCallbackManager addObserver:]": "0xd85c8",
+    "-[ShieldCallbackManager init]": "0xd8524",
+    "-[ShieldCallbackManager addObserver:]": "0xd8604",
+    "-[ShieldCallbackManager performSecurityChecks]": "0xd86d4",
+    "-[ShieldCallbackManager observers]": "0xd86dc",
+    "-[ShieldCallbackManager setObservers:]": "0xd86e8",
+    "-[PRMLayerCleanupHelper dealloc]": "0x11d5dc",
+    "-[PRMLayerCleanupHelper fallbackLayerToClean]": "0x11d6c8",
+    "-[PRMLayerCleanupHelper setFallbackLayerToClean:]": "0x11d6d0",
+    "+[PRMViewProtectionConfig defaultConfig]": "0x11d6d8",
+    "+[PRMViewProtectionConfig createDefaultColor]": "0x11d728",
+    "+[PRMViewProtectionConfig configWithColor:]": "0x11d72c",
+    "+[PRMViewProtectionConfig configWithImage:]": "0x11d76c",
+    "+[PRMViewProtectionConfig configWithView:]": "0x11d7ac",
+    "-[PRMViewProtectionConfig fallbackView]": "0x11d7ec",
+    "-[PRMViewProtectionConfig setFallbackView:]": "0x11d7f4",
+    "-[PRMViewProtectionConfig fallbackImage]": "0x11d7fc",
+    "-[PRMViewProtectionConfig setFallbackImage:]": "0x11d804",
+    "-[PRMViewProtectionConfig fallbackColor]": "0x11d80c",
+    "-[PRMViewProtectionConfig setFallbackColor:]": "0x11d814",
+    "+[PRMViewProtection hideInScreenshots:showInScreenshots:]": "0x11d81c",
+    "+[PRMViewProtection reset:]": "0x11d870",
+    "+[PRMViewProtection shared]": "0x11d900",
+    "-[PRMViewProtection isPointer:inArray:]": "0x11d87c",
+    "-[PRMViewProtection init]": "0x11d964",
+    "-[PRMViewProtection applyMaskToViewHierarchy:mask:]": "0x11da40",
+    "-[PRMViewProtection applyMaskToAllWindows:]": "0x11db10",
+    "-[PRMViewProtection protectAllWindowsWithConfig:]": "0x11db9c",
+    "-[PRMViewProtection enableViewProtection]": "0x11ddac",
+    "-[PRMViewProtection enableViewProtectionWithConfig:]": "0x11ddec",
+    "-[PRMViewProtection disableViewProtection]": "0x11ddf8",
+    "-[PRMViewProtection enableLayerProtection:]": "0x11de04",
+    "-[PRMViewProtection enableLayerProtection:withConfig:]": "0x11de4c",
+    "-[PRMViewProtection disableLayerProtection:]": "0x11e0b4",
+    "-[PRMViewProtection applyMask:toLayer:]": "0x11e1d8",
+    "-[PRMViewProtection disableAllWindowsProtection]": "0x11e20c",
+    "-[PRMViewProtection createFallbackViewWithConfig:frame:]": "0x11e388",
+    "-[PRMViewProtection _removeFallbackLayer:]": "0x11e478",
+    "-[PRMViewProtection protectedLayers]": "0x11e54c",
+    "-[PRMViewProtection setProtectedLayers:]": "0x11e554",
+    "-[PRMViewProtection fallbackLayers]": "0x11e55c",
+    "-[PRMViewProtection setFallbackLayers:]": "0x11e564",
+    "-[PRMViewProtection fallbackWindows]": "0x11e56c",
+    "-[PRMViewProtection setFallbackWindows:]": "0x11e574",
+    "-[PRMViewProtection windowLayers]": "0x11e57c",
+    "-[PRMViewProtection setWindowLayers:]": "0x11e584",
+    "+[PRMShieldConfig getActiveConfigTimestamp]": "0x3a62d8",
+    "+[PRMShieldConfig requestUpdate]": "0x3a633c",
+    "+[PRMShieldConfig setUpdateCustomId:]": "0x3a6364",
+    "+[PRMShieldConfig setUpdateCallbacks:]": "0x3a6438",
+    "+[ShieldConfig getActiveConfigTimestamp]": "0x3a647c",
+    "+[ShieldConfig requestUpdate]": "0x3a6490",
+    "+[ShieldConfig setUpdateCustomId:]": "0x3a64a4",
+    "+[ShieldConfig setUpdateCallbacks:]": "0x3a64b8",
+    "+[AppAttestation check:]": "0x3a8898",
+    "+[NSData(SAROM) dataFromSecureAppROMItem:]": "0x6fa480"
+   },
+   "nonlazy_class": [
+    "PRMShieldEventManager"
+   ],
+   "init_offsets": {
+    "count": 60,
+    "entries": [
+     {
+      "idx": 0,
+      "addr": "0x83ee0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8377c"
+      ]
+     },
+     {
+      "idx": 1,
+      "addr": "0x83f38",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 2,
+      "addr": "0x83f54",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 3,
+      "addr": "0x83f70",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 4,
+      "addr": "0x83f8c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x838b4"
+      ]
+     },
+     {
+      "idx": 5,
+      "addr": "0x83fe4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 6,
+      "addr": "0x11313c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1130fc"
+      ]
+     },
+     {
+      "idx": 7,
+      "addr": "0x1c9784",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 8,
+      "addr": "0x402c24",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8377c"
+      ]
+     },
+     {
+      "idx": 9,
+      "addr": "0x402c7c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 10,
+      "addr": "0x402c98",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 11,
+      "addr": "0x402cb4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 12,
+      "addr": "0x402cd0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x838b4"
+      ]
+     },
+     {
+      "idx": 13,
+      "addr": "0x402d28",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 14,
+      "addr": "0x4ec930",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 15,
+      "addr": "0x4eeb20",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8377c"
+      ]
+     },
+     {
+      "idx": 16,
+      "addr": "0x4eeb78",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 17,
+      "addr": "0x4eeb94",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 18,
+      "addr": "0x4eebb0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 19,
+      "addr": "0x4eebcc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x838b4"
+      ]
+     },
+     {
+      "idx": 20,
+      "addr": "0x4eec24",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 21,
+      "addr": "0x53049c",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 22,
+      "addr": "0x6b3018",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8377c"
+      ]
+     },
+     {
+      "idx": 23,
+      "addr": "0x6b3070",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 24,
+      "addr": "0x6b308c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 25,
+      "addr": "0x6b30a8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 26,
+      "addr": "0x6b30c4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x838b4"
+      ]
+     },
+     {
+      "idx": 27,
+      "addr": "0x6b311c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 28,
+      "addr": "0x70f8ac",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8377c"
+      ]
+     },
+     {
+      "idx": 29,
+      "addr": "0x70f904",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 30,
+      "addr": "0x70f920",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 31,
+      "addr": "0x70f93c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 32,
+      "addr": "0x70f958",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x838b4"
+      ]
+     },
+     {
+      "idx": 33,
+      "addr": "0x70f9b0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8377c"
+      ]
+     },
+     {
+      "idx": 34,
+      "addr": "0x70fa08",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 35,
+      "addr": "0x70fa24",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8377c"
+      ]
+     },
+     {
+      "idx": 36,
+      "addr": "0x70fa7c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 37,
+      "addr": "0x70fab4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 38,
+      "addr": "0x70fad0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 39,
+      "addr": "0x70faec",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 40,
+      "addr": "0x785088",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8377c"
+      ]
+     },
+     {
+      "idx": 41,
+      "addr": "0x7850e0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 42,
+      "addr": "0x7850fc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 43,
+      "addr": "0x785118",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 44,
+      "addr": "0x785134",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x838b4"
+      ]
+     },
+     {
+      "idx": 45,
+      "addr": "0x78518c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 46,
+      "addr": "0x846444",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 47,
+      "addr": "0x8bdc48",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x40d868",
+       "0x81a4c"
+      ]
+     },
+     {
+      "idx": 48,
+      "addr": "0x8c48f0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 49,
+      "addr": "0x8fa9d4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8fa9b8"
+      ]
+     },
+     {
+      "idx": 50,
+      "addr": "0x917750",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8377c"
+      ]
+     },
+     {
+      "idx": 51,
+      "addr": "0x9177a8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 52,
+      "addr": "0x9177c4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 53,
+      "addr": "0x9177e0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 54,
+      "addr": "0x9177fc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x838b4"
+      ]
+     },
+     {
+      "idx": 55,
+      "addr": "0x917854",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 56,
+      "addr": "0x917870",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 57,
+      "addr": "0x91788c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 58,
+      "addr": "0x952a50",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x952a3c"
+      ]
+     },
+     {
+      "idx": 59,
+      "addr": "0x952a64",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     }
+    ]
+   },
+   "syscall": {
+    "svc_gadget": "0x9b30c4",
+    "slot": "0xa44080",
+    "blr_x17_sites": 96,
+    "literal_syscall_numbers": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     20,
+     24,
+     33,
+     37,
+     39,
+     54,
+     73,
+     74,
+     92,
+     116,
+     117,
+     128,
+     136,
+     153,
+     154,
+     197,
+     199,
+     202,
+     236,
+     274,
+     294,
+     338,
+     339,
+     345,
+     347,
+     483,
+     2147483648
+    ],
+    "installer": "0x8e6c8",
+    "slot_readers(computed data refs)": [
+     "0x8e6dc",
+     "0x8f710"
+    ]
+   },
+   "literal_syscall_wrapper_numbers_note": "x16 literal numbers seen at blr-x17 sites; other sites pass x16 in a register",
+   "computed_calls": 90,
+   "offset_generators": 174,
+   "pmf_config_calls": 231
+  },
+  "magicx": {
+   "objc_entry_points": {
+    "+[AppAttestation check:]": "0x798e8",
+    "+[PRMShieldEventManager load]": "0x3441ec",
+    "+[PRMShieldEventManager sharedManager]": "0x3441f0",
+    "+[PRMShieldEventManager shared]": "0x344254",
+    "-[PRMShieldEventManager addObserver:]": "0x344268",
+    "-[PRMShieldEventManager removeObserver:]": "0x344338",
+    "-[PRMShieldEventManager performSecurityChecks]": "0x344408",
+    "-[PRMShieldEventManager observers]": "0x344410",
+    "-[PRMShieldEventManager setObservers:]": "0x34441c",
+    "+[PRMShieldConfig getActiveConfigTimestamp]": "0x536aec",
+    "+[PRMShieldConfig requestUpdate]": "0x536b50",
+    "+[PRMShieldConfig setUpdateCustomId:]": "0x536b78",
+    "+[PRMShieldConfig setUpdateCallbacks:]": "0x536c4c",
+    "+[ShieldConfig getActiveConfigTimestamp]": "0x536c90",
+    "+[ShieldConfig requestUpdate]": "0x536ca4",
+    "+[ShieldConfig setUpdateCustomId:]": "0x536cb8",
+    "+[ShieldConfig setUpdateCallbacks:]": "0x536ccc",
+    "-[PRMLayerCleanupHelper dealloc]": "0x7cfaec",
+    "-[PRMLayerCleanupHelper fallbackLayerToClean]": "0x7cfbd8",
+    "-[PRMLayerCleanupHelper setFallbackLayerToClean:]": "0x7cfbe0",
+    "+[PRMViewProtectionConfig defaultConfig]": "0x7cfbe8",
+    "+[PRMViewProtectionConfig createDefaultColor]": "0x7cfc38",
+    "+[PRMViewProtectionConfig configWithColor:]": "0x7cfc3c",
+    "+[PRMViewProtectionConfig configWithImage:]": "0x7cfc7c",
+    "+[PRMViewProtectionConfig configWithView:]": "0x7cfcbc",
+    "-[PRMViewProtectionConfig fallbackView]": "0x7cfcfc",
+    "-[PRMViewProtectionConfig setFallbackView:]": "0x7cfd04",
+    "-[PRMViewProtectionConfig fallbackImage]": "0x7cfd0c",
+    "-[PRMViewProtectionConfig setFallbackImage:]": "0x7cfd14",
+    "-[PRMViewProtectionConfig fallbackColor]": "0x7cfd1c",
+    "-[PRMViewProtectionConfig setFallbackColor:]": "0x7cfd24",
+    "+[PRMViewProtection hideInScreenshots:showInScreenshots:]": "0x7cfd2c",
+    "+[PRMViewProtection reset:]": "0x7cfd80",
+    "+[PRMViewProtection shared]": "0x7cfe10",
+    "-[PRMViewProtection isPointer:inArray:]": "0x7cfd8c",
+    "-[PRMViewProtection init]": "0x7cfe74",
+    "-[PRMViewProtection applyMaskToViewHierarchy:mask:]": "0x7cff50",
+    "-[PRMViewProtection applyMaskToAllWindows:]": "0x7d0020",
+    "-[PRMViewProtection protectAllWindowsWithConfig:]": "0x7d00ac",
+    "-[PRMViewProtection enableViewProtection]": "0x7d02bc",
+    "-[PRMViewProtection enableViewProtectionWithConfig:]": "0x7d02fc",
+    "-[PRMViewProtection disableViewProtection]": "0x7d0308",
+    "-[PRMViewProtection enableLayerProtection:]": "0x7d0314",
+    "-[PRMViewProtection enableLayerProtection:withConfig:]": "0x7d035c",
+    "-[PRMViewProtection disableLayerProtection:]": "0x7d05c4",
+    "-[PRMViewProtection applyMask:toLayer:]": "0x7d06e8",
+    "-[PRMViewProtection disableAllWindowsProtection]": "0x7d071c",
+    "-[PRMViewProtection createFallbackViewWithConfig:frame:]": "0x7d0898",
+    "-[PRMViewProtection _removeFallbackLayer:]": "0x7d0988",
+    "-[PRMViewProtection protectedLayers]": "0x7d0a5c",
+    "-[PRMViewProtection setProtectedLayers:]": "0x7d0a64",
+    "-[PRMViewProtection fallbackLayers]": "0x7d0a6c",
+    "-[PRMViewProtection setFallbackLayers:]": "0x7d0a74",
+    "-[PRMViewProtection fallbackWindows]": "0x7d0a7c",
+    "-[PRMViewProtection setFallbackWindows:]": "0x7d0a84",
+    "-[PRMViewProtection windowLayers]": "0x7d0a8c",
+    "-[PRMViewProtection setWindowLayers:]": "0x7d0a94",
+    "+[ShieldCallbackManager sharedManager]": "0x858970",
+    "+[ShieldCallbackManager shared]": "0x8589d4",
+    "+[ShieldCallbackManager setObserver:]": "0x858a4c",
+    "+[ShieldCallbackManager removeObserver]": "0x858a88",
+    "+[ShieldCallbackManager addObserver:]": "0x858a8c",
+    "-[ShieldCallbackManager init]": "0x8589e8",
+    "-[ShieldCallbackManager addObserver:]": "0x858ac8",
+    "-[ShieldCallbackManager performSecurityChecks]": "0x858b98",
+    "-[ShieldCallbackManager observers]": "0x858ba0",
+    "-[ShieldCallbackManager setObservers:]": "0x858bac",
+    "+[NSData(SAROM) dataFromSecureAppROMItem:]": "0x7b04a0"
+   },
+   "nonlazy_class": [
+    "PRMShieldEventManager"
+   ],
+   "init_offsets": {
+    "count": 67,
+    "entries": [
+     {
+      "idx": 0,
+      "addr": "0x15b4c4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 1,
+      "addr": "0x15b648",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 2,
+      "addr": "0x15b6dc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 3,
+      "addr": "0x15b88c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 4,
+      "addr": "0x15b9b0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 5,
+      "addr": "0x14e790",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x25961c",
+       "0x79e44"
+      ]
+     },
+     {
+      "idx": 6,
+      "addr": "0x15bad8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 7,
+      "addr": "0x19b448",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 8,
+      "addr": "0x1f8728",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 9,
+      "addr": "0x1f8780",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 10,
+      "addr": "0x1f879c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 11,
+      "addr": "0x1f87b8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 12,
+      "addr": "0x1f87d4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 13,
+      "addr": "0x1f882c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 14,
+      "addr": "0x225a1c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x2259dc"
+      ]
+     },
+     {
+      "idx": 15,
+      "addr": "0x27fc70",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 16,
+      "addr": "0x27fcc8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 17,
+      "addr": "0x27fce4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 18,
+      "addr": "0x27fd00",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 19,
+      "addr": "0x27fd1c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 20,
+      "addr": "0x27fd74",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 21,
+      "addr": "0x27fd90",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 22,
+      "addr": "0x27fdac",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 23,
+      "addr": "0x27fdc8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 24,
+      "addr": "0x28fc50",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 25,
+      "addr": "0x2db870",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 26,
+      "addr": "0x339910",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x3398fc"
+      ]
+     },
+     {
+      "idx": 27,
+      "addr": "0x339924",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 28,
+      "addr": "0x39a5d8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x39a5bc"
+      ]
+     },
+     {
+      "idx": 29,
+      "addr": "0x3ae6a8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 30,
+      "addr": "0x3ae700",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 31,
+      "addr": "0x3ae71c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 32,
+      "addr": "0x3ae738",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 33,
+      "addr": "0x3ae754",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 34,
+      "addr": "0x3ae7ac",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 35,
+      "addr": "0x3da6ac",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x3da63c",
+       "0x3da658",
+       "0x3da674",
+       "0x3da690"
+      ]
+     },
+     {
+      "idx": 36,
+      "addr": "0x56dc64",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 37,
+      "addr": "0x56dcbc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 38,
+      "addr": "0x56dcd8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 39,
+      "addr": "0x56dcf4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 40,
+      "addr": "0x56dd10",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 41,
+      "addr": "0x56dd68",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 42,
+      "addr": "0x785280",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 43,
+      "addr": "0x7852d8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 44,
+      "addr": "0x7852f4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 45,
+      "addr": "0x785310",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 46,
+      "addr": "0x78532c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 47,
+      "addr": "0x785384",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 48,
+      "addr": "0x7a1bd0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 49,
+      "addr": "0x7a1c28",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 50,
+      "addr": "0x7a1c44",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 51,
+      "addr": "0x7a1c60",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 52,
+      "addr": "0x7a1c7c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 53,
+      "addr": "0x7a1cd4",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 54,
+      "addr": "0x824990",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 55,
+      "addr": "0x8249e8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 56,
+      "addr": "0x824a04",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 57,
+      "addr": "0x824a20",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 58,
+      "addr": "0x824a3c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 59,
+      "addr": "0x824a94",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 60,
+      "addr": "0x824aec",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 61,
+      "addr": "0x824b08",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 62,
+      "addr": "0x824b60",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 63,
+      "addr": "0x824b98",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 64,
+      "addr": "0x824bb4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 65,
+      "addr": "0x824bd0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 66,
+      "addr": "0x850384",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     }
+    ]
+   },
+   "syscall": {
+    "svc_gadget": "0x91be08",
+    "slot": "0x9a1fa8",
+    "blr_x17_sites": 77,
+    "literal_syscall_numbers": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     20,
+     24,
+     33,
+     37,
+     39,
+     54,
+     73,
+     74,
+     92,
+     116,
+     117,
+     128,
+     136,
+     153,
+     154,
+     197,
+     199,
+     202,
+     236,
+     274,
+     294,
+     338,
+     339,
+     345,
+     347,
+     483,
+     2147483648
+    ],
+    "installer": "0x85070c",
+    "slot_readers(computed data refs)": [
+     "0x850720",
+     "0x8517bc"
+    ]
+   },
+   "literal_syscall_wrapper_numbers_note": "x16 literal numbers seen at blr-x17 sites; other sites pass x16 in a register",
+   "computed_calls": 85,
+   "offset_generators": 174,
+   "pmf_config_calls": 254
+  },
+  "soilx": {
+   "objc_entry_points": {
+    "+[AppAttestation check:]": "0x798e8",
+    "+[PRMShieldEventManager load]": "0x3441ec",
+    "+[PRMShieldEventManager sharedManager]": "0x3441f0",
+    "+[PRMShieldEventManager shared]": "0x344254",
+    "-[PRMShieldEventManager addObserver:]": "0x344268",
+    "-[PRMShieldEventManager removeObserver:]": "0x344338",
+    "-[PRMShieldEventManager performSecurityChecks]": "0x344408",
+    "-[PRMShieldEventManager observers]": "0x344410",
+    "-[PRMShieldEventManager setObservers:]": "0x34441c",
+    "+[PRMShieldConfig getActiveConfigTimestamp]": "0x536aec",
+    "+[PRMShieldConfig requestUpdate]": "0x536b50",
+    "+[PRMShieldConfig setUpdateCustomId:]": "0x536b78",
+    "+[PRMShieldConfig setUpdateCallbacks:]": "0x536c4c",
+    "+[ShieldConfig getActiveConfigTimestamp]": "0x536c90",
+    "+[ShieldConfig requestUpdate]": "0x536ca4",
+    "+[ShieldConfig setUpdateCustomId:]": "0x536cb8",
+    "+[ShieldConfig setUpdateCallbacks:]": "0x536ccc",
+    "-[PRMLayerCleanupHelper dealloc]": "0x7cfaec",
+    "-[PRMLayerCleanupHelper fallbackLayerToClean]": "0x7cfbd8",
+    "-[PRMLayerCleanupHelper setFallbackLayerToClean:]": "0x7cfbe0",
+    "+[PRMViewProtectionConfig defaultConfig]": "0x7cfbe8",
+    "+[PRMViewProtectionConfig createDefaultColor]": "0x7cfc38",
+    "+[PRMViewProtectionConfig configWithColor:]": "0x7cfc3c",
+    "+[PRMViewProtectionConfig configWithImage:]": "0x7cfc7c",
+    "+[PRMViewProtectionConfig configWithView:]": "0x7cfcbc",
+    "-[PRMViewProtectionConfig fallbackView]": "0x7cfcfc",
+    "-[PRMViewProtectionConfig setFallbackView:]": "0x7cfd04",
+    "-[PRMViewProtectionConfig fallbackImage]": "0x7cfd0c",
+    "-[PRMViewProtectionConfig setFallbackImage:]": "0x7cfd14",
+    "-[PRMViewProtectionConfig fallbackColor]": "0x7cfd1c",
+    "-[PRMViewProtectionConfig setFallbackColor:]": "0x7cfd24",
+    "+[PRMViewProtection hideInScreenshots:showInScreenshots:]": "0x7cfd2c",
+    "+[PRMViewProtection reset:]": "0x7cfd80",
+    "+[PRMViewProtection shared]": "0x7cfe10",
+    "-[PRMViewProtection isPointer:inArray:]": "0x7cfd8c",
+    "-[PRMViewProtection init]": "0x7cfe74",
+    "-[PRMViewProtection applyMaskToViewHierarchy:mask:]": "0x7cff50",
+    "-[PRMViewProtection applyMaskToAllWindows:]": "0x7d0020",
+    "-[PRMViewProtection protectAllWindowsWithConfig:]": "0x7d00ac",
+    "-[PRMViewProtection enableViewProtection]": "0x7d02bc",
+    "-[PRMViewProtection enableViewProtectionWithConfig:]": "0x7d02fc",
+    "-[PRMViewProtection disableViewProtection]": "0x7d0308",
+    "-[PRMViewProtection enableLayerProtection:]": "0x7d0314",
+    "-[PRMViewProtection enableLayerProtection:withConfig:]": "0x7d035c",
+    "-[PRMViewProtection disableLayerProtection:]": "0x7d05c4",
+    "-[PRMViewProtection applyMask:toLayer:]": "0x7d06e8",
+    "-[PRMViewProtection disableAllWindowsProtection]": "0x7d071c",
+    "-[PRMViewProtection createFallbackViewWithConfig:frame:]": "0x7d0898",
+    "-[PRMViewProtection _removeFallbackLayer:]": "0x7d0988",
+    "-[PRMViewProtection protectedLayers]": "0x7d0a5c",
+    "-[PRMViewProtection setProtectedLayers:]": "0x7d0a64",
+    "-[PRMViewProtection fallbackLayers]": "0x7d0a6c",
+    "-[PRMViewProtection setFallbackLayers:]": "0x7d0a74",
+    "-[PRMViewProtection fallbackWindows]": "0x7d0a7c",
+    "-[PRMViewProtection setFallbackWindows:]": "0x7d0a84",
+    "-[PRMViewProtection windowLayers]": "0x7d0a8c",
+    "-[PRMViewProtection setWindowLayers:]": "0x7d0a94",
+    "+[ShieldCallbackManager sharedManager]": "0x858970",
+    "+[ShieldCallbackManager shared]": "0x8589d4",
+    "+[ShieldCallbackManager setObserver:]": "0x858a4c",
+    "+[ShieldCallbackManager removeObserver]": "0x858a88",
+    "+[ShieldCallbackManager addObserver:]": "0x858a8c",
+    "-[ShieldCallbackManager init]": "0x8589e8",
+    "-[ShieldCallbackManager addObserver:]": "0x858ac8",
+    "-[ShieldCallbackManager performSecurityChecks]": "0x858b98",
+    "-[ShieldCallbackManager observers]": "0x858ba0",
+    "-[ShieldCallbackManager setObservers:]": "0x858bac",
+    "+[NSData(SAROM) dataFromSecureAppROMItem:]": "0x7b04a0"
+   },
+   "nonlazy_class": [
+    "PRMShieldEventManager"
+   ],
+   "init_offsets": {
+    "count": 67,
+    "entries": [
+     {
+      "idx": 0,
+      "addr": "0x15b4c4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 1,
+      "addr": "0x15b648",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 2,
+      "addr": "0x15b6dc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 3,
+      "addr": "0x15b88c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 4,
+      "addr": "0x15b9b0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 5,
+      "addr": "0x14e790",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x25961c",
+       "0x79e44"
+      ]
+     },
+     {
+      "idx": 6,
+      "addr": "0x15bad8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 7,
+      "addr": "0x19b448",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 8,
+      "addr": "0x1f8728",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 9,
+      "addr": "0x1f8780",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 10,
+      "addr": "0x1f879c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 11,
+      "addr": "0x1f87b8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 12,
+      "addr": "0x1f87d4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 13,
+      "addr": "0x1f882c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 14,
+      "addr": "0x225a1c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x2259dc"
+      ]
+     },
+     {
+      "idx": 15,
+      "addr": "0x27fc70",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 16,
+      "addr": "0x27fcc8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 17,
+      "addr": "0x27fce4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 18,
+      "addr": "0x27fd00",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 19,
+      "addr": "0x27fd1c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 20,
+      "addr": "0x27fd74",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 21,
+      "addr": "0x27fd90",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 22,
+      "addr": "0x27fdac",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 23,
+      "addr": "0x27fdc8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 24,
+      "addr": "0x28fc50",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 25,
+      "addr": "0x2db870",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 26,
+      "addr": "0x339910",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x3398fc"
+      ]
+     },
+     {
+      "idx": 27,
+      "addr": "0x339924",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 28,
+      "addr": "0x39a5d8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x39a5bc"
+      ]
+     },
+     {
+      "idx": 29,
+      "addr": "0x3ae6a8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 30,
+      "addr": "0x3ae700",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 31,
+      "addr": "0x3ae71c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 32,
+      "addr": "0x3ae738",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 33,
+      "addr": "0x3ae754",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 34,
+      "addr": "0x3ae7ac",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 35,
+      "addr": "0x3da6ac",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x3da63c",
+       "0x3da658",
+       "0x3da674",
+       "0x3da690"
+      ]
+     },
+     {
+      "idx": 36,
+      "addr": "0x56dc64",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 37,
+      "addr": "0x56dcbc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 38,
+      "addr": "0x56dcd8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 39,
+      "addr": "0x56dcf4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 40,
+      "addr": "0x56dd10",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 41,
+      "addr": "0x56dd68",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 42,
+      "addr": "0x785280",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 43,
+      "addr": "0x7852d8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 44,
+      "addr": "0x7852f4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 45,
+      "addr": "0x785310",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 46,
+      "addr": "0x78532c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 47,
+      "addr": "0x785384",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 48,
+      "addr": "0x7a1bd0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 49,
+      "addr": "0x7a1c28",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 50,
+      "addr": "0x7a1c44",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 51,
+      "addr": "0x7a1c60",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 52,
+      "addr": "0x7a1c7c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 53,
+      "addr": "0x7a1cd4",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 54,
+      "addr": "0x824990",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 55,
+      "addr": "0x8249e8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 56,
+      "addr": "0x824a04",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 57,
+      "addr": "0x824a20",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 58,
+      "addr": "0x824a3c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1588a0"
+      ]
+     },
+     {
+      "idx": 59,
+      "addr": "0x824a94",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 60,
+      "addr": "0x824aec",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 61,
+      "addr": "0x824b08",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x158484"
+      ]
+     },
+     {
+      "idx": 62,
+      "addr": "0x824b60",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 63,
+      "addr": "0x824b98",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 64,
+      "addr": "0x824bb4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 65,
+      "addr": "0x824bd0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 66,
+      "addr": "0x850384",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     }
+    ]
+   },
+   "syscall": {
+    "svc_gadget": "0x91be08",
+    "slot": "0x9a1fa8",
+    "blr_x17_sites": 77,
+    "literal_syscall_numbers": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     20,
+     24,
+     33,
+     37,
+     39,
+     54,
+     73,
+     74,
+     92,
+     116,
+     117,
+     128,
+     136,
+     153,
+     154,
+     197,
+     199,
+     202,
+     236,
+     274,
+     294,
+     338,
+     339,
+     345,
+     347,
+     483,
+     2147483648
+    ],
+    "installer": "0x85070c",
+    "slot_readers(computed data refs)": [
+     "0x850720",
+     "0x8517bc"
+    ]
+   },
+   "literal_syscall_wrapper_numbers_note": "x16 literal numbers seen at blr-x17 sites; other sites pass x16 in a register",
+   "computed_calls": 85,
+   "offset_generators": 174,
+   "pmf_config_calls": 254
+  },
+  "reefx": {
+   "objc_entry_points": {
+    "+[PRMShieldConfig getActiveConfigTimestamp]": "0x1367c4",
+    "+[PRMShieldConfig requestUpdate]": "0x136828",
+    "+[PRMShieldConfig setUpdateCustomId:]": "0x136850",
+    "+[PRMShieldConfig setUpdateCallbacks:]": "0x136924",
+    "+[ShieldConfig getActiveConfigTimestamp]": "0x136968",
+    "+[ShieldConfig requestUpdate]": "0x13697c",
+    "+[ShieldConfig setUpdateCustomId:]": "0x136990",
+    "+[ShieldConfig setUpdateCallbacks:]": "0x1369a4",
+    "+[PRMShieldEventManager load]": "0x151e34",
+    "+[PRMShieldEventManager sharedManager]": "0x151e38",
+    "+[PRMShieldEventManager shared]": "0x151e9c",
+    "-[PRMShieldEventManager addObserver:]": "0x151eb0",
+    "-[PRMShieldEventManager removeObserver:]": "0x151f80",
+    "-[PRMShieldEventManager performSecurityChecks]": "0x152050",
+    "-[PRMShieldEventManager observers]": "0x152058",
+    "-[PRMShieldEventManager setObservers:]": "0x152064",
+    "-[PRMLayerCleanupHelper dealloc]": "0x178e58",
+    "-[PRMLayerCleanupHelper fallbackLayerToClean]": "0x178f44",
+    "-[PRMLayerCleanupHelper setFallbackLayerToClean:]": "0x178f4c",
+    "+[PRMViewProtectionConfig defaultConfig]": "0x178f54",
+    "+[PRMViewProtectionConfig createDefaultColor]": "0x178fa4",
+    "+[PRMViewProtectionConfig configWithColor:]": "0x178fa8",
+    "+[PRMViewProtectionConfig configWithImage:]": "0x178fe8",
+    "+[PRMViewProtectionConfig configWithView:]": "0x179028",
+    "-[PRMViewProtectionConfig fallbackView]": "0x179068",
+    "-[PRMViewProtectionConfig setFallbackView:]": "0x179070",
+    "-[PRMViewProtectionConfig fallbackImage]": "0x179078",
+    "-[PRMViewProtectionConfig setFallbackImage:]": "0x179080",
+    "-[PRMViewProtectionConfig fallbackColor]": "0x179088",
+    "-[PRMViewProtectionConfig setFallbackColor:]": "0x179090",
+    "+[PRMViewProtection hideInScreenshots:showInScreenshots:]": "0x179098",
+    "+[PRMViewProtection reset:]": "0x1790ec",
+    "+[PRMViewProtection shared]": "0x17917c",
+    "-[PRMViewProtection isPointer:inArray:]": "0x1790f8",
+    "-[PRMViewProtection init]": "0x1791e0",
+    "-[PRMViewProtection applyMaskToViewHierarchy:mask:]": "0x1792bc",
+    "-[PRMViewProtection applyMaskToAllWindows:]": "0x17938c",
+    "-[PRMViewProtection protectAllWindowsWithConfig:]": "0x179418",
+    "-[PRMViewProtection enableViewProtection]": "0x179628",
+    "-[PRMViewProtection enableViewProtectionWithConfig:]": "0x179668",
+    "-[PRMViewProtection disableViewProtection]": "0x179674",
+    "-[PRMViewProtection enableLayerProtection:]": "0x179680",
+    "-[PRMViewProtection enableLayerProtection:withConfig:]": "0x1796c8",
+    "-[PRMViewProtection disableLayerProtection:]": "0x179930",
+    "-[PRMViewProtection applyMask:toLayer:]": "0x179a54",
+    "-[PRMViewProtection disableAllWindowsProtection]": "0x179a88",
+    "-[PRMViewProtection createFallbackViewWithConfig:frame:]": "0x179c04",
+    "-[PRMViewProtection _removeFallbackLayer:]": "0x179cf4",
+    "-[PRMViewProtection protectedLayers]": "0x179dc8",
+    "-[PRMViewProtection setProtectedLayers:]": "0x179dd0",
+    "-[PRMViewProtection fallbackLayers]": "0x179dd8",
+    "-[PRMViewProtection setFallbackLayers:]": "0x179de0",
+    "-[PRMViewProtection fallbackWindows]": "0x179de8",
+    "-[PRMViewProtection setFallbackWindows:]": "0x179df0",
+    "-[PRMViewProtection windowLayers]": "0x179df8",
+    "-[PRMViewProtection setWindowLayers:]": "0x179e00",
+    "+[ShieldCallbackManager sharedManager]": "0x41d394",
+    "+[ShieldCallbackManager shared]": "0x41d3f8",
+    "+[ShieldCallbackManager setObserver:]": "0x41d470",
+    "+[ShieldCallbackManager removeObserver]": "0x41d4ac",
+    "+[ShieldCallbackManager addObserver:]": "0x41d4b0",
+    "-[ShieldCallbackManager init]": "0x41d40c",
+    "-[ShieldCallbackManager addObserver:]": "0x41d4ec",
+    "-[ShieldCallbackManager performSecurityChecks]": "0x41d5bc",
+    "-[ShieldCallbackManager observers]": "0x41d5c4",
+    "-[ShieldCallbackManager setObservers:]": "0x41d5d0",
+    "+[AppAttestation check:]": "0x4bfffc",
+    "+[NSData(SAROM) dataFromSecureAppROMItem:]": "0xe64f0"
+   },
+   "nonlazy_class": [
+    "PRMShieldEventManager"
+   ],
+   "init_offsets": {
+    "count": 67,
+    "entries": [
+     {
+      "idx": 0,
+      "addr": "0xb1b20",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 1,
+      "addr": "0xfbf40",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 2,
+      "addr": "0x1d59ec",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0b1c"
+      ]
+     },
+     {
+      "idx": 3,
+      "addr": "0x1d5a44",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 4,
+      "addr": "0x1d5a60",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 5,
+      "addr": "0x1d5a7c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 6,
+      "addr": "0x1d5a98",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0be8"
+      ]
+     },
+     {
+      "idx": 7,
+      "addr": "0x1d5af0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0b1c"
+      ]
+     },
+     {
+      "idx": 8,
+      "addr": "0x1d5b48",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 9,
+      "addr": "0x1d5b64",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0b1c"
+      ]
+     },
+     {
+      "idx": 10,
+      "addr": "0x1d5bbc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 11,
+      "addr": "0x1d5bf4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 12,
+      "addr": "0x1d5c10",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 13,
+      "addr": "0x1d5c2c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 14,
+      "addr": "0x3c92f8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0b1c"
+      ]
+     },
+     {
+      "idx": 15,
+      "addr": "0x3c9350",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 16,
+      "addr": "0x3c936c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 17,
+      "addr": "0x3c9388",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 18,
+      "addr": "0x3c93a4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0be8"
+      ]
+     },
+     {
+      "idx": 19,
+      "addr": "0x3c93fc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 20,
+      "addr": "0x3cc880",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x3cc810",
+       "0x3cc82c",
+       "0x3cc848",
+       "0x3cc864"
+      ]
+     },
+     {
+      "idx": 21,
+      "addr": "0x40be48",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 22,
+      "addr": "0x40bfb4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 23,
+      "addr": "0x40c0c4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 24,
+      "addr": "0x40c0f0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 25,
+      "addr": "0x40c23c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 26,
+      "addr": "0x4034d0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x4a5ed0",
+       "0x84e68"
+      ]
+     },
+     {
+      "idx": 27,
+      "addr": "0x40c2a0",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit",
+       "0x88c048"
+      ]
+     },
+     {
+      "idx": 28,
+      "addr": "0x42f584",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0b1c"
+      ]
+     },
+     {
+      "idx": 29,
+      "addr": "0x42f5dc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 30,
+      "addr": "0x42f5f8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 31,
+      "addr": "0x42f614",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 32,
+      "addr": "0x42f630",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0be8"
+      ]
+     },
+     {
+      "idx": 33,
+      "addr": "0x42f688",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 34,
+      "addr": "0x42f6a4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 35,
+      "addr": "0x42f6c0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 36,
+      "addr": "0x42f6dc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 37,
+      "addr": "0x48d9b8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x48d978"
+      ]
+     },
+     {
+      "idx": 38,
+      "addr": "0x4b8218",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0b1c"
+      ]
+     },
+     {
+      "idx": 39,
+      "addr": "0x4b8270",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 40,
+      "addr": "0x4b828c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 41,
+      "addr": "0x4b82a8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 42,
+      "addr": "0x4b82c4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0be8"
+      ]
+     },
+     {
+      "idx": 43,
+      "addr": "0x4b831c",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 44,
+      "addr": "0x4c8020",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0b1c"
+      ]
+     },
+     {
+      "idx": 45,
+      "addr": "0x4c8078",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 46,
+      "addr": "0x4c8094",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 47,
+      "addr": "0x4c80b0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 48,
+      "addr": "0x4c80cc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0be8"
+      ]
+     },
+     {
+      "idx": 49,
+      "addr": "0x4c8124",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 50,
+      "addr": "0x4c9fa4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0b1c"
+      ]
+     },
+     {
+      "idx": 51,
+      "addr": "0x4c9ffc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 52,
+      "addr": "0x4ca018",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 53,
+      "addr": "0x4ca034",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 54,
+      "addr": "0x4ca050",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0be8"
+      ]
+     },
+     {
+      "idx": 55,
+      "addr": "0x4ca0a8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 56,
+      "addr": "0x5261b4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x5261a0"
+      ]
+     },
+     {
+      "idx": 57,
+      "addr": "0x5261c8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 58,
+      "addr": "0x6e0eb8",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 59,
+      "addr": "0x851ab4",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 60,
+      "addr": "0x874cec",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x874cd0"
+      ]
+     },
+     {
+      "idx": 61,
+      "addr": "0x879100",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0b1c"
+      ]
+     },
+     {
+      "idx": 62,
+      "addr": "0x879158",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 63,
+      "addr": "0x879174",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 64,
+      "addr": "0x879190",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 65,
+      "addr": "0x8791ac",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1c0be8"
+      ]
+     },
+     {
+      "idx": 66,
+      "addr": "0x879204",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     }
+    ]
+   },
+   "syscall": {
+    "svc_gadget": "0x8df594",
+    "slot": "0x96c110",
+    "blr_x17_sites": 94,
+    "literal_syscall_numbers": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     20,
+     24,
+     33,
+     37,
+     39,
+     54,
+     73,
+     74,
+     92,
+     116,
+     117,
+     128,
+     136,
+     153,
+     154,
+     197,
+     199,
+     202,
+     236,
+     274,
+     294,
+     338,
+     339,
+     345,
+     347,
+     483,
+     2147483648
+    ],
+    "installer": "0x337aac",
+    "slot_readers(computed data refs)": [
+     "0x337ac0",
+     "0x338bf4"
+    ]
+   },
+   "literal_syscall_wrapper_numbers_note": "x16 literal numbers seen at blr-x17 sites; other sites pass x16 in a register",
+   "computed_calls": 79,
+   "offset_generators": 174,
+   "pmf_config_calls": 241
+  },
+  "mobileappx": {
+   "objc_entry_points": {
+    "+[PRMShieldEventManager load]": "0xc7178",
+    "+[PRMShieldEventManager sharedManager]": "0xc717c",
+    "+[PRMShieldEventManager shared]": "0xc71e0",
+    "-[PRMShieldEventManager addObserver:]": "0xc71f4",
+    "-[PRMShieldEventManager removeObserver:]": "0xc72c4",
+    "-[PRMShieldEventManager performSecurityChecks]": "0xc7394",
+    "-[PRMShieldEventManager observers]": "0xc739c",
+    "-[PRMShieldEventManager setObservers:]": "0xc73a8",
+    "-[PRMLayerProt initWithFallback:]": "0x15e9c0",
+    "-[PRMLayerProt invalidate]": "0x15ea18",
+    "-[PRMLayerProt dealloc]": "0x15eac0",
+    "+[ShieldCallbackManager sharedManager]": "0x384408",
+    "+[ShieldCallbackManager shared]": "0x38446c",
+    "+[ShieldCallbackManager setObserver:]": "0x3844e4",
+    "+[ShieldCallbackManager removeObserver]": "0x384520",
+    "+[ShieldCallbackManager addObserver:]": "0x384524",
+    "-[ShieldCallbackManager init]": "0x384480",
+    "-[ShieldCallbackManager addObserver:]": "0x384560",
+    "-[ShieldCallbackManager performSecurityChecks]": "0x384630",
+    "-[ShieldCallbackManager observers]": "0x384638",
+    "-[ShieldCallbackManager setObservers:]": "0x384644",
+    "+[PRMShieldConfig getActiveConfigTimestamp]": "0x45d03c",
+    "+[PRMShieldConfig requestUpdate]": "0x45d0a0",
+    "+[PRMShieldConfig setUpdateCustomId:]": "0x45d0c8",
+    "+[PRMShieldConfig setUpdateCallbacks:]": "0x45d19c",
+    "+[ShieldConfig getActiveConfigTimestamp]": "0x45d1dc",
+    "+[ShieldConfig requestUpdate]": "0x45d1f0",
+    "+[ShieldConfig setUpdateCustomId:]": "0x45d204",
+    "+[ShieldConfig setUpdateCallbacks:]": "0x45d218",
+    "+[PRMViewProtectionConfig defaultConfig]": "0x54ba38",
+    "+[PRMViewProtectionConfig createDefaultColor]": "0x54ba88",
+    "+[PRMViewProtectionConfig configWithColor:]": "0x54ba8c",
+    "+[PRMViewProtectionConfig configWithImage:]": "0x54bacc",
+    "+[PRMViewProtectionConfig configWithView:]": "0x54bb0c",
+    "-[PRMViewProtectionConfig fallbackView]": "0x54bb4c",
+    "-[PRMViewProtectionConfig setFallbackView:]": "0x54bb54",
+    "-[PRMViewProtectionConfig fallbackImage]": "0x54bb5c",
+    "-[PRMViewProtectionConfig setFallbackImage:]": "0x54bb64",
+    "-[PRMViewProtectionConfig fallbackColor]": "0x54bb6c",
+    "-[PRMViewProtectionConfig setFallbackColor:]": "0x54bb74",
+    "+[PRMViewProtection hideInScreenshots:showInScreenshots:]": "0x54bb7c",
+    "+[PRMViewProtection reset:]": "0x54bb88",
+    "+[PRMViewProtection shared]": "0x54bb90",
+    "-[PRMViewProtection init]": "0x54bbf4",
+    "-[PRMViewProtection enableViewProtection]": "0x54bc28",
+    "-[PRMViewProtection enableViewProtectionWithConfig:]": "0x54bc30",
+    "-[PRMViewProtection disableViewProtection]": "0x54bcf0",
+    "-[PRMViewProtection enableLayerProtection:]": "0x54bcf8",
+    "-[PRMViewProtection disableLayerProtection:]": "0x54bd04",
+    "-[PRMViewProtection enableLayerProtection:withConfig:]": "0x54bd10",
+    "+[NSData(SAROM) dataFromSecureAppROMItem:]": "0x8be038"
+   },
+   "nonlazy_class": [
+    "PRMShieldEventManager"
+   ],
+   "init_offsets": {
+    "count": 69,
+    "entries": [
+     {
+      "idx": 0,
+      "addr": "0xa2434",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 1,
+      "addr": "0xf48d8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xf48c4"
+      ]
+     },
+     {
+      "idx": 2,
+      "addr": "0xf48ec",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 3,
+      "addr": "0x15550c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x155240"
+      ]
+     },
+     {
+      "idx": 4,
+      "addr": "0x155564",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 5,
+      "addr": "0x155580",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 6,
+      "addr": "0x15559c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 7,
+      "addr": "0x1555b8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x15530c"
+      ]
+     },
+     {
+      "idx": 8,
+      "addr": "0x155610",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 9,
+      "addr": "0x1557e8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 10,
+      "addr": "0x15f6e8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 11,
+      "addr": "0x26da2c",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 12,
+      "addr": "0x302ffc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x302fbc"
+      ]
+     },
+     {
+      "idx": 13,
+      "addr": "0x456de8",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 14,
+      "addr": "0x4b2610",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x4b25a0",
+       "0x4b25bc",
+       "0x4b25d8",
+       "0x4b25f4"
+      ]
+     },
+     {
+      "idx": 15,
+      "addr": "0x4d737c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x155240"
+      ]
+     },
+     {
+      "idx": 16,
+      "addr": "0x4d73d4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 17,
+      "addr": "0x4d73f0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 18,
+      "addr": "0x4d740c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 19,
+      "addr": "0x4d7428",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x15530c"
+      ]
+     },
+     {
+      "idx": 20,
+      "addr": "0x4d7480",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x155240"
+      ]
+     },
+     {
+      "idx": 21,
+      "addr": "0x4d74d8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 22,
+      "addr": "0x4d74f4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x155240"
+      ]
+     },
+     {
+      "idx": 23,
+      "addr": "0x4d754c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 24,
+      "addr": "0x4d7584",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 25,
+      "addr": "0x4d75a0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 26,
+      "addr": "0x4d75bc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 27,
+      "addr": "0x4f0070",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x155240"
+      ]
+     },
+     {
+      "idx": 28,
+      "addr": "0x4f00c8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 29,
+      "addr": "0x4f00e4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 30,
+      "addr": "0x4f0100",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 31,
+      "addr": "0x4f011c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x15530c"
+      ]
+     },
+     {
+      "idx": 32,
+      "addr": "0x4f0174",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 33,
+      "addr": "0x4f0190",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 34,
+      "addr": "0x4f01ac",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 35,
+      "addr": "0x4f01c8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 36,
+      "addr": "0x55a998",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 37,
+      "addr": "0x55ab48",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 38,
+      "addr": "0x55ab70",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 39,
+      "addr": "0x55ac34",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 40,
+      "addr": "0x55acf4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 41,
+      "addr": "0x554f4c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x6ac630",
+       "0x90388"
+      ]
+     },
+     {
+      "idx": 42,
+      "addr": "0x55ae0c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x4b233c"
+      ]
+     },
+     {
+      "idx": 43,
+      "addr": "0x59f7c4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x155240"
+      ]
+     },
+     {
+      "idx": 44,
+      "addr": "0x59f81c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 45,
+      "addr": "0x59f838",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 46,
+      "addr": "0x59f854",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 47,
+      "addr": "0x59f870",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x15530c"
+      ]
+     },
+     {
+      "idx": 48,
+      "addr": "0x59f8c8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 49,
+      "addr": "0x5cf624",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 50,
+      "addr": "0x61badc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x155240"
+      ]
+     },
+     {
+      "idx": 51,
+      "addr": "0x61bb34",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 52,
+      "addr": "0x61bb50",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 53,
+      "addr": "0x61bb6c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 54,
+      "addr": "0x61bb88",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x15530c"
+      ]
+     },
+     {
+      "idx": 55,
+      "addr": "0x61bbe0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 56,
+      "addr": "0x68d3a0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x155240"
+      ]
+     },
+     {
+      "idx": 57,
+      "addr": "0x68d3f8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 58,
+      "addr": "0x68d414",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 59,
+      "addr": "0x68d430",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 60,
+      "addr": "0x68d44c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x15530c"
+      ]
+     },
+     {
+      "idx": 61,
+      "addr": "0x68d4a4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 62,
+      "addr": "0x72a368",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x155240"
+      ]
+     },
+     {
+      "idx": 63,
+      "addr": "0x72a3c0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 64,
+      "addr": "0x72a3dc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 65,
+      "addr": "0x72a3f8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 66,
+      "addr": "0x72a414",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x15530c"
+      ]
+     },
+     {
+      "idx": 67,
+      "addr": "0x72a46c",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 68,
+      "addr": "0x74aed4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x74aeb8"
+      ]
+     }
+    ]
+   },
+   "syscall": {
+    "svc_gadget": "0x93e330",
+    "slot": "0x9df6c8",
+    "blr_x17_sites": 78,
+    "literal_syscall_numbers": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     20,
+     24,
+     33,
+     37,
+     39,
+     54,
+     73,
+     74,
+     92,
+     116,
+     117,
+     128,
+     136,
+     153,
+     154,
+     197,
+     199,
+     202,
+     236,
+     274,
+     294,
+     338,
+     339,
+     345,
+     347,
+     463,
+     472,
+     483,
+     2147483648
+    ],
+    "installer": "0x5a5460",
+    "slot_readers(computed data refs)": [
+     "0x5a5474",
+     "0x5a60a8"
+    ]
+   },
+   "literal_syscall_wrapper_numbers_note": "x16 literal numbers seen at blr-x17 sites; other sites pass x16 in a register",
+   "computed_calls": 67,
+   "offset_generators": 172,
+   "pmf_config_calls": 263
+  },
+  "newstatex": {
+   "objc_entry_points": {
+    "+[PRMShieldConfig getActiveConfigTimestamp]": "0xfc198",
+    "+[PRMShieldConfig requestUpdate]": "0xfc1fc",
+    "+[PRMShieldConfig setUpdateCustomId:]": "0xfc224",
+    "+[PRMShieldConfig setUpdateCallbacks:]": "0xfc2f8",
+    "+[ShieldConfig getActiveConfigTimestamp]": "0xfc33c",
+    "+[ShieldConfig requestUpdate]": "0xfc350",
+    "+[ShieldConfig setUpdateCustomId:]": "0xfc364",
+    "+[ShieldConfig setUpdateCallbacks:]": "0xfc378",
+    "+[PRMShieldEventManager load]": "0x41a00c",
+    "+[PRMShieldEventManager sharedManager]": "0x41a010",
+    "+[PRMShieldEventManager shared]": "0x41a074",
+    "-[PRMShieldEventManager addObserver:]": "0x41a088",
+    "-[PRMShieldEventManager removeObserver:]": "0x41a158",
+    "-[PRMShieldEventManager performSecurityChecks]": "0x41a228",
+    "-[PRMShieldEventManager observers]": "0x41a230",
+    "-[PRMShieldEventManager setObservers:]": "0x41a23c",
+    "-[PRMLayerCleanupHelper dealloc]": "0x7c10b8",
+    "-[PRMLayerCleanupHelper fallbackLayerToClean]": "0x7c11a4",
+    "-[PRMLayerCleanupHelper setFallbackLayerToClean:]": "0x7c11ac",
+    "+[PRMViewProtectionConfig defaultConfig]": "0x7c11b4",
+    "+[PRMViewProtectionConfig createDefaultColor]": "0x7c1204",
+    "+[PRMViewProtectionConfig configWithColor:]": "0x7c1208",
+    "+[PRMViewProtectionConfig configWithImage:]": "0x7c1248",
+    "+[PRMViewProtectionConfig configWithView:]": "0x7c1288",
+    "-[PRMViewProtectionConfig fallbackView]": "0x7c12c8",
+    "-[PRMViewProtectionConfig setFallbackView:]": "0x7c12d0",
+    "-[PRMViewProtectionConfig fallbackImage]": "0x7c12d8",
+    "-[PRMViewProtectionConfig setFallbackImage:]": "0x7c12e0",
+    "-[PRMViewProtectionConfig fallbackColor]": "0x7c12e8",
+    "-[PRMViewProtectionConfig setFallbackColor:]": "0x7c12f0",
+    "+[PRMViewProtection hideInScreenshots:showInScreenshots:]": "0x7c12f8",
+    "+[PRMViewProtection reset:]": "0x7c134c",
+    "+[PRMViewProtection shared]": "0x7c13dc",
+    "-[PRMViewProtection isPointer:inArray:]": "0x7c1358",
+    "-[PRMViewProtection init]": "0x7c1440",
+    "-[PRMViewProtection applyMaskToViewHierarchy:mask:]": "0x7c151c",
+    "-[PRMViewProtection applyMaskToAllWindows:]": "0x7c15ec",
+    "-[PRMViewProtection protectAllWindowsWithConfig:]": "0x7c1678",
+    "-[PRMViewProtection enableViewProtection]": "0x7c1888",
+    "-[PRMViewProtection enableViewProtectionWithConfig:]": "0x7c18c8",
+    "-[PRMViewProtection disableViewProtection]": "0x7c18d4",
+    "-[PRMViewProtection enableLayerProtection:]": "0x7c18e0",
+    "-[PRMViewProtection enableLayerProtection:withConfig:]": "0x7c1928",
+    "-[PRMViewProtection disableLayerProtection:]": "0x7c1b90",
+    "-[PRMViewProtection applyMask:toLayer:]": "0x7c1cb4",
+    "-[PRMViewProtection disableAllWindowsProtection]": "0x7c1ce8",
+    "-[PRMViewProtection createFallbackViewWithConfig:frame:]": "0x7c1e64",
+    "-[PRMViewProtection _removeFallbackLayer:]": "0x7c1f54",
+    "-[PRMViewProtection protectedLayers]": "0x7c2028",
+    "-[PRMViewProtection setProtectedLayers:]": "0x7c2030",
+    "-[PRMViewProtection fallbackLayers]": "0x7c2038",
+    "-[PRMViewProtection setFallbackLayers:]": "0x7c2040",
+    "-[PRMViewProtection fallbackWindows]": "0x7c2048",
+    "-[PRMViewProtection setFallbackWindows:]": "0x7c2050",
+    "-[PRMViewProtection windowLayers]": "0x7c2058",
+    "-[PRMViewProtection setWindowLayers:]": "0x7c2060",
+    "+[ShieldCallbackManager sharedManager]": "0x8fd03c",
+    "+[ShieldCallbackManager shared]": "0x8fd0a0",
+    "+[ShieldCallbackManager setObserver:]": "0x8fd118",
+    "+[ShieldCallbackManager removeObserver]": "0x8fd154",
+    "+[ShieldCallbackManager addObserver:]": "0x8fd158",
+    "-[ShieldCallbackManager init]": "0x8fd0b4",
+    "-[ShieldCallbackManager addObserver:]": "0x8fd194",
+    "-[ShieldCallbackManager performSecurityChecks]": "0x8fd264",
+    "-[ShieldCallbackManager observers]": "0x8fd26c",
+    "-[ShieldCallbackManager setObservers:]": "0x8fd278",
+    "+[NSData(SAROM) dataFromSecureAppROMItem:]": "0x231d44"
+   },
+   "nonlazy_class": [
+    "PRMShieldEventManager"
+   ],
+   "init_offsets": {
+    "count": 67,
+    "entries": [
+     {
+      "idx": 0,
+      "addr": "0xeea48",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee790"
+      ]
+     },
+     {
+      "idx": 1,
+      "addr": "0xeeaa0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 2,
+      "addr": "0xeeabc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 3,
+      "addr": "0xeead8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 4,
+      "addr": "0xeeaf4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee85c"
+      ]
+     },
+     {
+      "idx": 5,
+      "addr": "0xeeb4c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 6,
+      "addr": "0x11a494",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee790"
+      ]
+     },
+     {
+      "idx": 7,
+      "addr": "0x11a4ec",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 8,
+      "addr": "0x11a508",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 9,
+      "addr": "0x11a524",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 10,
+      "addr": "0x11a540",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee85c"
+      ]
+     },
+     {
+      "idx": 11,
+      "addr": "0x11a598",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 12,
+      "addr": "0x1a6338",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x1a62f8"
+      ]
+     },
+     {
+      "idx": 13,
+      "addr": "0x1c7ec4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee790"
+      ]
+     },
+     {
+      "idx": 14,
+      "addr": "0x1c7f1c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 15,
+      "addr": "0x1c7f38",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 16,
+      "addr": "0x1c7f54",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 17,
+      "addr": "0x1c7f70",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee85c"
+      ]
+     },
+     {
+      "idx": 18,
+      "addr": "0x1c7fc8",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 19,
+      "addr": "0x20eb20",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x20eb04"
+      ]
+     },
+     {
+      "idx": 20,
+      "addr": "0x2312a8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x231238",
+       "0x231254",
+       "0x231270",
+       "0x23128c"
+      ]
+     },
+     {
+      "idx": 21,
+      "addr": "0x37e7ac",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 22,
+      "addr": "0x3a56d8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee790"
+      ]
+     },
+     {
+      "idx": 23,
+      "addr": "0x3a5730",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 24,
+      "addr": "0x3a574c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 25,
+      "addr": "0x3a5768",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 26,
+      "addr": "0x3a5784",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee85c"
+      ]
+     },
+     {
+      "idx": 27,
+      "addr": "0x3a57dc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 28,
+      "addr": "0x3a57f8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 29,
+      "addr": "0x3a5814",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 30,
+      "addr": "0x3a5830",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 31,
+      "addr": "0x4bd888",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 32,
+      "addr": "0x68b87c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 33,
+      "addr": "0x68b940",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 34,
+      "addr": "0x68ba54",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 35,
+      "addr": "0x68ba7c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 36,
+      "addr": "0x68baf4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 37,
+      "addr": "0x683944",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8e664c",
+       "0xaa618"
+      ]
+     },
+     {
+      "idx": 38,
+      "addr": "0x68bb54",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 39,
+      "addr": "0x6daf18",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee790"
+      ]
+     },
+     {
+      "idx": 40,
+      "addr": "0x6daf70",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 41,
+      "addr": "0x6daf8c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 42,
+      "addr": "0x6dafa8",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 43,
+      "addr": "0x6dafc4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee85c"
+      ]
+     },
+     {
+      "idx": 44,
+      "addr": "0x6db01c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 45,
+      "addr": "0x76bb6c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee790"
+      ]
+     },
+     {
+      "idx": 46,
+      "addr": "0x76bbc4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 47,
+      "addr": "0x76bbe0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 48,
+      "addr": "0x76bbfc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 49,
+      "addr": "0x76bc18",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee85c"
+      ]
+     },
+     {
+      "idx": 50,
+      "addr": "0x76bc70",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 51,
+      "addr": "0x79f140",
+      "kind": "cxx_static_init",
+      "computed_targets": [],
+      "calls": [
+       "___cxa_atexit"
+      ]
+     },
+     {
+      "idx": 52,
+      "addr": "0x7b1dcc",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee790"
+      ]
+     },
+     {
+      "idx": 53,
+      "addr": "0x7b1e24",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 54,
+      "addr": "0x7b1e40",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 55,
+      "addr": "0x7b1e5c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 56,
+      "addr": "0x7b1e78",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee85c"
+      ]
+     },
+     {
+      "idx": 57,
+      "addr": "0x7b1ed0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee790"
+      ]
+     },
+     {
+      "idx": 58,
+      "addr": "0x7b1f28",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 59,
+      "addr": "0x7b1f44",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0xee790"
+      ]
+     },
+     {
+      "idx": 60,
+      "addr": "0x7b1f9c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 61,
+      "addr": "0x7b1fd4",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 62,
+      "addr": "0x7b1ff0",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 63,
+      "addr": "0x7b200c",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 64,
+      "addr": "0x890880",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     },
+     {
+      "idx": 65,
+      "addr": "0x8c1b64",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": [
+       "0x8c1b50"
+      ]
+     },
+     {
+      "idx": 66,
+      "addr": "0x8c1b78",
+      "kind": "other",
+      "computed_targets": [],
+      "calls": []
+     }
+    ]
+   },
+   "syscall": {
+    "svc_gadget": "0x95ba28",
+    "slot": "0x9dfff0",
+    "blr_x17_sites": 80,
+    "literal_syscall_numbers": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     20,
+     24,
+     33,
+     37,
+     39,
+     54,
+     73,
+     74,
+     92,
+     116,
+     117,
+     128,
+     136,
+     153,
+     154,
+     197,
+     199,
+     202,
+     236,
+     274,
+     294,
+     338,
+     339,
+     345,
+     347,
+     483,
+     2147483648
+    ],
+    "installer": "0x46a488",
+    "slot_readers(computed data refs)": []
+   },
+   "literal_syscall_wrapper_numbers_note": "x16 literal numbers seen at blr-x17 sites; other sites pass x16 in a register",
+   "computed_calls": 89,
+   "offset_generators": 174,
+   "pmf_config_calls": 266
+  }
+ },
+ "nodes": {
+  "load_stub": {
+   "role": "+[PRMShieldEventManager load] IMP (only nonlazy ObjC class) = single `b load_body`",
+   "status_laserx": "verified",
+   "locator": "__objc_nlclslist -> PRMShieldEventManager metaclass methods -> 'load' IMP; first insn `b`",
+   "addr": {
+    "laserx": "0x5f0ea0",
+    "scrollx": "0x8c350",
+    "magicx": "0x3441ec",
+    "soilx": "0x3441ec",
+    "reefx": "0x151e34",
+    "mobileappx": "0xc7178",
+    "newstatex": "0x41a00c"
+   },
+   "reloc_method": {}
+  },
+  "load_body": {
+   "role": "+load body: promon_entry(); signal_install(); computed inject_scan(); computed jb_check_appmonitor()",
+   "status_laserx": "verified (decompiled + emulated)",
+   "locator": "branch target of +load IMP",
+   "addr": {
+    "laserx": "0x5f696c",
+    "scrollx": "0x8ff7b8",
+    "magicx": "0x5737d4",
+    "soilx": "0x5737d4",
+    "reefx": "0x145118",
+    "mobileappx": "0x41e91c",
+    "newstatex": "0x37757c"
+   },
+   "reloc_method": {}
+  },
+  "promon_entry": {
+   "role": "boot root: syscall_install, setup_IAT, syscall_validate, context_ctor, computed boot_thread_spawn, handler_table_once, computed boot_main",
+   "status_laserx": "verified (decompiled + emulated)",
+   "locator": "first BL in load_body",
+   "addr": {
+    "laserx": "0x131704",
+    "scrollx": "0x8bd564",
+    "magicx": "0x14dfdc",
+    "soilx": "0x14dfdc",
+    "reefx": "0x402cb8",
+    "mobileappx": "0x554b40",
+    "newstatex": "0x683180"
+   },
+   "reloc_method": {}
+  },
+  "syscall_install": {
+   "role": "writes &svc_gadget into the syscall slot (adrp slot; adrp/adr gadget; str; ret)",
+   "status_laserx": "verified",
+   "locator": "1st BL of promon_entry; only code materialising the `01 10 00 D4 C0 03 5F D6` gadget address",
+   "addr": {
+    "laserx": "0x3443f0",
+    "scrollx": "0x8e6c8",
+    "magicx": "0x85070c",
+    "soilx": "0x85070c",
+    "reefx": "0x337aac",
+    "mobileappx": "0x5a5460",
+    "newstatex": "0x46a488"
+   },
+   "reloc_method": {}
+  },
+  "setup_IAT": {
+   "role": "decodes the private import table (internal/GOT-alias/by-name via dyld shared cache); uses svc 74 (mprotect) + 294 (shared_region_check_np); exits if the shared cache cannot be located",
+   "status_laserx": "verified (emulated: SYS_exit when shared_region_check_np fails); decoding by crypto agent",
+   "locator": "2nd BL of promon_entry; largest function writing the 0x998608.. slot run",
+   "addr": {
+    "laserx": "0x2def6c",
+    "scrollx": "0x8c567c",
+    "magicx": "0x7b2bbc",
+    "soilx": "0x7b2bbc",
+    "reefx": "0x4330a4",
+    "mobileappx": "0x5d9260",
+    "newstatex": "0x69edb4"
+   },
+   "reloc_method": {}
+  },
+  "syscall_validate": {
+   "role": "reads the syscall slot through a computed data pointer and validates libsystem_kernel/shared cache (svc 294)",
+   "status_laserx": "verified (computed data ref to slot)",
+   "locator": "3rd BL of promon_entry; immediately follows syscall_install in __text",
+   "addr": {
+    "laserx": "0x344454",
+    "scrollx": "0x8e6dc",
+    "magicx": "0x850720",
+    "soilx": "0x850720",
+    "reefx": "0x337ac0",
+    "mobileappx": "0x5a5474",
+    "newstatex": "0x46a4f0"
+   },
+   "reloc_method": {}
+  },
+  "boot_thread_spawn": {
+   "role": "pthread_create(boot_thread, &boot_status); on failure computed kill_exit",
+   "status_laserx": "verified (decompiled + emulated)",
+   "locator": "1st computed target of promon_entry",
+   "addr": {
+    "laserx": "0x13167c",
+    "scrollx": "0x8bd370",
+    "magicx": "0x14df54",
+    "soilx": "0x14df54",
+    "reefx": "0x402c30",
+    "mobileappx": "0x554a08",
+    "newstatex": "0x6830f8"
+   },
+   "reloc_method": {}
+  },
+  "boot_thread": {
+   "role": "boot integrity thread: lock; wait byte_9B0150 (set in boot_main); r = integrity_gate(1); *status = r ? 2 : 1",
+   "status_laserx": "verified",
+   "locator": "pthread start routine in boot_thread_spawn",
+   "addr": {
+    "laserx": "0x138314",
+    "scrollx": "0x8c1f94",
+    "magicx": "0x157a74",
+    "soilx": "0x157a74",
+    "reefx": "0x409994",
+    "mobileappx": "0x559114",
+    "newstatex": "0x688e0c"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:pthread start routine in boot_thread_spawn",
+    "magicx": "reloc+confirmed:pthread start routine in boot_thread_spawn",
+    "soilx": "reloc+confirmed:pthread start routine in boot_thread_spawn",
+    "reefx": "reloc+confirmed:pthread start routine in boot_thread_spawn",
+    "mobileappx": "reloc+confirmed:pthread start routine in boot_thread_spawn",
+    "newstatex": "reloc+confirmed:pthread start routine in boot_thread_spawn"
+   }
+  },
+  "boot_wait": {
+   "role": "poll boot_status every 10 ms; if != 1 -> report_fatal(2, NULL)",
+   "status_laserx": "verified",
+   "locator": "boot_main computed target; usleep(10000) loop + report_fatal(2,0)",
+   "addr": {
+    "laserx": "0x12ef6c",
+    "scrollx": "0x8bb108",
+    "magicx": "0x14bb1c",
+    "soilx": "0x14bb1c",
+    "reefx": "0x4003e4",
+    "mobileappx": "0x553344",
+    "newstatex": "0x6812f8"
+   },
+   "reloc_method": {}
+  },
+  "boot_main": {
+   "role": "apply/boot pass: reads /config-encrypt.txt, ptrace(PT_DENY_ATTACH) x2, interposes UIApplicationMain, spawns watchdog, runs early_boot_detector, sets byte_9B0150",
+   "status_laserx": "verified (decompiled; emulated up to config load)",
+   "locator": "2nd computed target of promon_entry",
+   "addr": {
+    "laserx": "0x12f27c",
+    "scrollx": "0x8bb2f4",
+    "magicx": "0x14bd78",
+    "soilx": "0x14bd78",
+    "reefx": "0x400710",
+    "mobileappx": "0x5535a8",
+    "newstatex": "0x68164c"
+   },
+   "reloc_method": {}
+  },
+  "early_boot_detector": {
+   "role": "boot-time detector pass (PTY, devmode, XPC-JB, emulator, injection, memory regions) -> report_fatal(code,msg)",
+   "status_laserx": "verified (call set); event-code mapping partly inferred",
+   "locator": "largest boot_main computed target (7-20k insns)",
+   "addr": {
+    "laserx": "0x127dbc",
+    "scrollx": "0x8b487c",
+    "magicx": "0x145318",
+    "soilx": "0x145318",
+    "reefx": "0x3f7f74",
+    "mobileappx": "0x54e290",
+    "newstatex": "0x67b930"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:largest boot_main computed target",
+    "magicx": "largest boot_main computed target (was 0x142288)",
+    "soilx": "largest boot_main computed target (was 0x142288)",
+    "reefx": "reloc+confirmed:largest boot_main computed target",
+    "mobileappx": "reloc+confirmed:largest boot_main computed target",
+    "newstatex": "reloc+confirmed:largest boot_main computed target"
+   }
+  },
+  "watchdog_thread": {
+   "role": "noreturn watchdog: sleep loop, getppid, sysctl(KERN_PROC_PID) P_TRACED, ioctl(2,FIODTYPE) stderr-tty, alive flag byte_9AD084 -> killpg(0,9)+exit(1)",
+   "status_laserx": "verified (decompiled)",
+   "locator": "most-referenced fnptr in boot_main (passed to pthread wrapper)",
+   "addr": {
+    "laserx": "0x135c1c",
+    "scrollx": "0x8c04c8",
+    "magicx": "0x15511c",
+    "soilx": "0x15511c",
+    "reefx": "0x40723c",
+    "mobileappx": "0x558188",
+    "newstatex": "0x687270"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:most-referenced fnptr in boot_main (pthread wrapper arg)",
+    "magicx": "reloc+confirmed:most-referenced fnptr in boot_main (pthread wrapper arg)",
+    "soilx": "reloc+confirmed:most-referenced fnptr in boot_main (pthread wrapper arg)",
+    "reefx": "reloc+confirmed:most-referenced fnptr in boot_main (pthread wrapper arg)",
+    "mobileappx": "reloc+confirmed:most-referenced fnptr in boot_main (pthread wrapper arg)",
+    "newstatex": "reloc+confirmed:most-referenced fnptr in boot_main (pthread wrapper arg)"
+   }
+  },
+  "pipe_writer": {
+   "role": "pipe() + fcntl(FD_CLOEXEC) + write of a message to an internal pipe (self-pipe to watchdog)",
+   "status_laserx": "verified (decompiled), purpose inferred",
+   "locator": "boot_main computed target that imports pipe()",
+   "addr": {
+    "laserx": "0x672d5c",
+    "scrollx": "0x1e121c",
+    "magicx": "0x67e334",
+    "soilx": "0x67e334",
+    "reefx": "0x5a955c",
+    "mobileappx": "0x1652c4",
+    "newstatex": "0x527294"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:boot_main computed target using pipe()",
+    "magicx": "boot_main computed target using pipe() (was 0x145318)",
+    "soilx": "boot_main computed target using pipe() (was 0x145318)",
+    "reefx": "reloc+confirmed:boot_main computed target using pipe()",
+    "mobileappx": "reloc+confirmed:boot_main computed target using pipe()",
+    "newstatex": "reloc+confirmed:boot_main computed target using pipe()"
+   }
+  },
+  "random_kill": {
+   "role": "time-randomised kill: t%5 selects exit(1) / kill(0,9)+exit / killpg(0,9)+exit / (mobileappx: no-op case)",
+   "status_laserx": "verified",
+   "locator": "remaining boot_main computed target",
+   "addr": {
+    "laserx": "0x124b44",
+    "scrollx": "0x8b2030",
+    "magicx": "0x142288",
+    "soilx": "0x142288",
+    "reefx": "0x3f5924",
+    "mobileappx": "0x54c990",
+    "newstatex": "0x679db0"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:remaining boot_main computed target (time-randomised kill/exit)",
+    "magicx": "remaining boot_main computed target (time-randomised kill/exit) (was 0x67e334)",
+    "soilx": "remaining boot_main computed target (time-randomised kill/exit) (was 0x67e334)",
+    "reefx": "reloc+confirmed:remaining boot_main computed target (time-randomised kill/exit)",
+    "mobileappx": "reloc+confirmed:remaining boot_main computed target (time-randomised kill/exit)",
+    "newstatex": "reloc+confirmed:remaining boot_main computed target (time-randomised kill/exit)"
+   }
+  },
+  "kill_exit": {
+   "role": "central kill helper: raw svc exit(1) via syscall slot, then sys_exit wrapper(1) (both through the trampoline)",
+   "status_laserx": "verified",
+   "locator": "most frequent computed-call target in the binary",
+   "addr": {
+    "laserx": "0x77e008",
+    "scrollx": "0x94f820",
+    "magicx": "0x1f7bb0",
+    "soilx": "0x1f7bb0",
+    "reefx": "0xb9a8c",
+    "mobileappx": "0x15a3cc",
+    "newstatex": "0x1f1374"
+   },
+   "reloc_method": {}
+  },
+  "signal_install": {
+   "role": "if config int(+0x68) >= 1: sigaction(SIGSEGV,SIGBUS,SIGILL,SIGTRAP -> signal_handler)",
+   "status_laserx": "verified",
+   "locator": "2nd BL of load_body",
+   "addr": {
+    "laserx": "0x340e5c",
+    "scrollx": "0x6b44c0",
+    "magicx": "0x3b1a94",
+    "soilx": "0x3b1a94",
+    "reefx": "0xb9074",
+    "mobileappx": "0x72d27c",
+    "newstatex": "0x1b0cec"
+   },
+   "reloc_method": {}
+  },
+  "signal_handler": {
+   "role": "crash handler: counts re-entries; after 2 resets the 4 handlers to default, logs/records and re-raises (sigaction(sig, NULL))",
+   "status_laserx": "verified (decompiled)",
+   "locator": "fnptr in signal_install",
+   "addr": {
+    "laserx": "0x340fd8",
+    "scrollx": "0x6b463c",
+    "magicx": "0x3b1c10",
+    "soilx": "0x3b1c10",
+    "reefx": "0xb91f0",
+    "mobileappx": "0x72d410",
+    "newstatex": "0x1b0e68"
+   },
+   "reloc_method": {
+    "scrollx": "fnptr in signal_install (sigaction handler)",
+    "magicx": "fnptr in signal_install (sigaction handler)",
+    "soilx": "fnptr in signal_install (sigaction handler)",
+    "reefx": "fnptr in signal_install (sigaction handler)",
+    "mobileappx": "fnptr in signal_install (sigaction handler)",
+    "newstatex": "fnptr in signal_install (sigaction handler)"
+   }
+  },
+  "handler_table_once": {
+   "role": "std::call_once(handler_table_init)",
+   "status_laserx": "verified",
+   "locator": "direct BL from promon_entry before boot_main",
+   "addr": {
+    "laserx": "0x379318",
+    "scrollx": "0x8457bc",
+    "magicx": "0x84f774",
+    "soilx": "0x84f774",
+    "reefx": "0xfb2b8",
+    "mobileappx": "0xa1600",
+    "newstatex": "0x4bcc78"
+   },
+   "reloc_method": {}
+  },
+  "handler_table_init": {
+   "role": "builds handler/vtable object at qword_9AD850 (+48 integrity_gate thunk, +56 xpc_jb, +64 jb_result, +72 debugger check, +80..128 accessors)",
+   "status_laserx": "verified",
+   "locator": "call_once target in handler_table_once",
+   "addr": {
+    "laserx": "0x379a88",
+    "scrollx": "0x845f2c",
+    "magicx": "0x84fee4",
+    "soilx": "0x84fee4",
+    "reefx": "0xfba28",
+    "mobileappx": "0xa1fcc",
+    "newstatex": "0x4bd3e8"
+   },
+   "reloc_method": {}
+  },
+  "handler_dispatch": {
+   "role": "dispatcher over qword_9AD850 table (called via 4 computed accessors)",
+   "status_laserx": "verified (4 computed callers)",
+   "locator": "computed target with exactly 4 computed callers",
+   "addr": {
+    "laserx": "0x3793d8",
+    "scrollx": "0x84587c",
+    "magicx": "0x84f834",
+    "soilx": "0x84f834",
+    "reefx": "0xfb378",
+    "mobileappx": "0xa16c0",
+    "newstatex": "0x4bcd38"
+   },
+   "reloc_method": {}
+  },
+  "inject_scan": {
+   "role": "dyld image / injected library scan -> notify libraryInjectionPrevented/hookingFrameworks/emulator; may spawn main-thread stack corruptor",
+   "status_laserx": "verified (laserx), relocated",
+   "locator": "computed target #1 of load_body",
+   "addr": {
+    "laserx": "0x5f49c8",
+    "scrollx": "0x8fcf3c",
+    "magicx": "0x571248",
+    "soilx": "0x571248",
+    "reefx": "0x142870",
+    "mobileappx": "0x41d864",
+    "newstatex": "0x3753ac"
+   },
+   "reloc_method": {
+    "reefx": "manual: load_body computed call @0x14516c = *0x9522d8 (0x1c12ae7e) - gen 0x7586c0 (0x1bfe860e)"
+   }
+  },
+  "jb_check_appmonitor": {
+   "role": "jailbreak indicator check + AppMonitor setup; on positive -> computed multi_exit",
+   "status_laserx": "verified",
+   "locator": "computed target #2 of load_body",
+   "addr": {
+    "laserx": "0x5f5bc4",
+    "scrollx": "0x8fe4d8",
+    "magicx": "0x572b58",
+    "soilx": "0x572b58",
+    "reefx": "0x143ec4",
+    "mobileappx": "0x41ddf0",
+    "newstatex": "0x3765e0"
+   },
+   "reloc_method": {}
+  },
+  "appmonitor_setup": {
+   "role": "installs ObjC-call guards (off_9B0098/off_9B00A0), creates runtime class 'AppMonitor' (NSObject) with lifecycle IMPs",
+   "status_laserx": "verified",
+   "locator": "caller of the 'AppMonitor' string producer",
+   "addr": {
+    "laserx": "0x3832bc",
+    "scrollx": "0x55ad08",
+    "magicx": "0x371c88",
+    "soilx": "0x371c88",
+    "reefx": "0x64a8e0",
+    "mobileappx": "0xf5eec",
+    "newstatex": "0x41a520"
+   },
+   "reloc_method": {}
+  },
+  "multi_exit": {
+   "role": "t%5: pthread_create(nuke_main_thread) / raw exit(1) / sys_exit(1)",
+   "status_laserx": "verified",
+   "locator": "computed target of jb_check_appmonitor",
+   "addr": {
+    "laserx": "0x5f3e80",
+    "scrollx": "0x8fc950",
+    "magicx": "0x570d04",
+    "soilx": "0x570d04",
+    "reefx": "0x141edc",
+    "mobileappx": "0x41d238",
+    "newstatex": "0x374b34"
+   },
+   "reloc_method": {}
+  },
+  "nuke_main_thread": {
+   "role": "task_threads -> suspend thread[0] -> thread_set_state(ARM_THREAD_STATE64 = zeros) -> resume (main thread jumps to PC 0)",
+   "status_laserx": "verified",
+   "locator": "pthread start routine in multi_exit",
+   "addr": {
+    "laserx": "0x5f6aa8",
+    "scrollx": "0x8ff8f0",
+    "magicx": "0x573b64",
+    "soilx": "0x573b64",
+    "reefx": "0x1451c0",
+    "mobileappx": "0x41e9d4",
+    "newstatex": "0x377a10"
+   },
+   "reloc_method": {
+    "scrollx": "pthread start routine in multi_exit (was 0x8ffd70)",
+    "magicx": "pthread start routine in multi_exit (was 0x57387c)",
+    "soilx": "pthread start routine in multi_exit (was 0x57387c)",
+    "reefx": "pthread start routine in multi_exit (was 0x1456c0)",
+    "mobileappx": "reloc+confirmed:pthread start routine in multi_exit",
+    "newstatex": "reloc+confirmed:pthread start routine in multi_exit"
+   }
+  },
+  "start_orchestrator": {
+   "role": "-[PRMShieldEventManager performSecurityChecks] / -[ShieldCallbackManager performSecurityChecks] -> computed spawn_orchestrator(1)",
+   "status_laserx": "verified",
+   "locator": "branch target of performSecurityChecks IMP (`mov w0,#1; b X`)",
+   "addr": {
+    "laserx": "0x395708",
+    "scrollx": "0x56bdc0",
+    "magicx": "0x382f20",
+    "soilx": "0x382f20",
+    "reefx": "0x65c8c4",
+    "mobileappx": "0x109e68",
+    "newstatex": "0x43129c"
+   },
+   "reloc_method": {}
+  },
+  "spawn_orchestrator": {
+   "role": "once: atexit(unlock); spawn orchestrator via pthread wrapper; on failure computed kill_exit",
+   "status_laserx": "verified",
+   "locator": "computed target of start_orchestrator",
+   "addr": {
+    "laserx": "0x3953f4",
+    "scrollx": "0x56bb3c",
+    "magicx": "0x382c88",
+    "soilx": "0x382c88",
+    "reefx": "0x65c648",
+    "mobileappx": "0x109cb8",
+    "newstatex": "0x4310b0"
+   },
+   "reloc_method": {}
+  },
+  "orchestrator": {
+   "role": "steady-state detector loop thread (flattened, 6-10k insns): config-gated detectors, notifications, report_fatal, integrity_gate, nuke threads",
+   "status_laserx": "verified (call set); internal order not reconstructed",
+   "locator": "largest fnptr in spawn_orchestrator",
+   "addr": {
+    "laserx": "0x38d464",
+    "scrollx": "0x563bb8",
+    "magicx": "0x379b30",
+    "soilx": "0x379b30",
+    "reefx": "0x653310",
+    "mobileappx": "0xfc9a4",
+    "newstatex": "0x4238d4"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:largest fnptr in spawn_orchestrator",
+    "magicx": "reloc+confirmed:largest fnptr in spawn_orchestrator",
+    "soilx": "reloc+confirmed:largest fnptr in spawn_orchestrator",
+    "reefx": "reloc+confirmed:largest fnptr in spawn_orchestrator",
+    "mobileappx": "reloc+confirmed:largest fnptr in spawn_orchestrator",
+    "newstatex": "reloc+confirmed:largest fnptr in spawn_orchestrator"
+   }
+  },
+  "lc_launched": {
+   "role": "AppMonitor -launched: (UIApplicationDidFinishLaunching)",
+   "status_laserx": "verified (selector->IMP)",
+   "locator": "selector-string 'launched:' -> next IMP -> class_addMethod in appmonitor_setup",
+   "addr": {
+    "laserx": "0x38374c",
+    "scrollx": "0x55b244",
+    "magicx": "0x3720a8",
+    "soilx": "0x3720a8",
+    "reefx": "0x64ad04",
+    "mobileappx": "0xf62b0",
+    "newstatex": "0x41af8c"
+   },
+   "reloc_method": {
+    "scrollx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x55d0c4)",
+    "magicx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x3742d0)",
+    "soilx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x3742d0)",
+    "reefx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x64d8a4)",
+    "mobileappx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0xf7b9c)",
+    "newstatex": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x41d528)"
+   }
+  },
+  "lc_foreground": {
+   "role": "AppMonitor -foreground:",
+   "status_laserx": "verified",
+   "locator": "as above ('foreground:')",
+   "addr": {
+    "laserx": "0x385dfc",
+    "scrollx": "0x55c4f0",
+    "magicx": "0x373698",
+    "soilx": "0x373698",
+    "reefx": "0x64c248",
+    "mobileappx": "0xf7558",
+    "newstatex": "0x41c994"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "magicx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "soilx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "reefx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "mobileappx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "newstatex": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x420ec8)"
+   }
+  },
+  "lc_active": {
+   "role": "AppMonitor -active:",
+   "status_laserx": "verified",
+   "locator": "as above ('active:')",
+   "addr": {
+    "laserx": "0x386ae0",
+    "scrollx": "0x55d0c4",
+    "magicx": "0x3742d0",
+    "soilx": "0x3742d0",
+    "reefx": "0x64d8a4",
+    "mobileappx": "0xf7b9c",
+    "newstatex": "0x41d528"
+   },
+   "reloc_method": {
+    "scrollx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x55b244)",
+    "magicx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x3720a8)",
+    "soilx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x3720a8)",
+    "reefx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x64ad04)",
+    "mobileappx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0xf62b0)",
+    "newstatex": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x41af8c)"
+   }
+  },
+  "lc_preBackground": {
+   "role": "AppMonitor -preBackground:",
+   "status_laserx": "verified",
+   "locator": "as above",
+   "addr": {
+    "laserx": "0x38abd0",
+    "scrollx": "0x56013c",
+    "magicx": "0x377c2c",
+    "soilx": "0x377c2c",
+    "reefx": "0x650ff8",
+    "mobileappx": "0xfa7a8",
+    "newstatex": "0x420ec8"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "magicx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "soilx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "reefx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x651798)",
+    "mobileappx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0xfacdc)",
+    "newstatex": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x42168c)"
+   }
+  },
+  "lc_postBackground": {
+   "role": "AppMonitor -postBackground:",
+   "status_laserx": "verified",
+   "locator": "as above",
+   "addr": {
+    "laserx": "0x38b34c",
+    "scrollx": "0x560ca0",
+    "magicx": "0x3781f0",
+    "soilx": "0x3781f0",
+    "reefx": "0x651798",
+    "mobileappx": "0xfab38",
+    "newstatex": "0x42168c"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "magicx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "soilx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "reefx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x10aa54)",
+    "mobileappx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0xfb180)",
+    "newstatex": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x421fb0)"
+   }
+  },
+  "lc_applyScreenProtection": {
+   "role": "AppMonitor -applyScreenProtection:",
+   "status_laserx": "verified",
+   "locator": "as above",
+   "addr": {
+    "laserx": "0x38bad0",
+    "scrollx": "0x8eb12c",
+    "magicx": "0x483f44",
+    "soilx": "0x483f44",
+    "reefx": "0x10aa54",
+    "mobileappx": "0xfacdc",
+    "newstatex": "0x4f3510"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "magicx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "soilx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "reefx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x650ff8)",
+    "mobileappx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0xfab38)",
+    "newstatex": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)"
+   }
+  },
+  "lc_batteryStatusChanged": {
+   "role": "AppMonitor -batteryStatusChanged:",
+   "status_laserx": "verified",
+   "locator": "as above",
+   "addr": {
+    "laserx": "0x38bb44",
+    "scrollx": "0x561520",
+    "magicx": "0x378670",
+    "soilx": "0x378670",
+    "reefx": "0x651e30",
+    "mobileappx": "0xfb180",
+    "newstatex": "0x421fb0"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "magicx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "soilx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "reefx": "reloc+confirmed:selector-order (sel string -> next IMP -> class_addMethod)",
+    "mobileappx": "selector-order (sel string -> next IMP -> class_addMethod) (was 0xfa7a8)",
+    "newstatex": "selector-order (sel string -> next IMP -> class_addMethod) (was 0x41c994)"
+   }
+  },
+  "report_fatal": {
+   "role": "report_fatal(code,msg): no msg -> kill_or_crash(code); else build message, take over UI (PromonApplication/PromonApplicationDelegate via UIApplicationMain on a new thread or alert), then dispatch_after(0.5 s) kill_or_crash(code)",
+   "status_laserx": "verified",
+   "locator": "caller of the 'PromonApplication'/'UIApplicationMain' string producers; computed call to kill_or_crash",
+   "addr": {
+    "laserx": "0x605824",
+    "scrollx": "0x6e63a0",
+    "magicx": "0x3f0460",
+    "soilx": "0x3f0460",
+    "reefx": "0xbd5fc",
+    "mobileappx": "0x11d278",
+    "newstatex": "0x6913ec"
+   },
+   "reloc_method": {}
+  },
+  "kill_or_crash": {
+   "role": "if config byte(+0x2a2) -> kill_exit else crash_encoded_regs(code)",
+   "status_laserx": "verified",
+   "locator": "computed target of report_fatal; reads PMF getter `ldrb w0,[x0,#0x2a2]`",
+   "addr": {
+    "laserx": "0x605690",
+    "scrollx": "0x6e620c",
+    "magicx": "0x3f02cc",
+    "soilx": "0x3f02cc",
+    "reefx": "0xbd468",
+    "mobileappx": "0x11d0e4",
+    "newstatex": "0x691258"
+   },
+   "reloc_method": {}
+  },
+  "crash_encoded_regs": {
+   "role": "wipe 8 KB of stack, load x0..x27 with values derived from (code,time,hash), sp=x30=junk, br x30 -> crash with encoded reason",
+   "status_laserx": "verified",
+   "locator": "computed target of kill_or_crash; tail `ldp x0,x1,[x28] ... br x30`",
+   "addr": {
+    "laserx": "0x3334d0",
+    "scrollx": "0x742b64",
+    "magicx": "0x2ca914",
+    "soilx": "0x2ca914",
+    "reefx": "0xb2bc4",
+    "mobileappx": "0x36092c",
+    "newstatex": "0x4f9084"
+   },
+   "reloc_method": {}
+  },
+  "exit_message_builder": {
+   "role": "expands %REASON% %MANUFACTURER% %MODEL% %VERSION% %OSVER% %IOS% %MACOS% in the config exit message",
+   "status_laserx": "verified",
+   "locator": "caller of the '%REASON%' producer",
+   "addr": {
+    "laserx": "0x6049d8",
+    "scrollx": "0x6e5554",
+    "magicx": "0x3ef614",
+    "soilx": "0x3ef614",
+    "reefx": "0xbc794",
+    "mobileappx": "0x11c440",
+    "newstatex": "0x6905a0"
+   },
+   "reloc_method": {}
+  },
+  "ui_takeover_thread": {
+   "role": "thread that runs the UIApplicationMain(PromonApplication) block",
+   "status_laserx": "verified",
+   "locator": "pthread start routine in report_fatal",
+   "addr": {
+    "laserx": "0x607f24",
+    "scrollx": "0x6e8b24",
+    "magicx": "0x3f2b1c",
+    "soilx": "0x3f2b1c",
+    "reefx": "0xc02b0",
+    "mobileappx": "0x120448",
+    "newstatex": "0x693aa4"
+   },
+   "reloc_method": {}
+  },
+  "notify_callbackmgr": {
+   "role": "dispatch_async(main) -> [[ShieldCallbackManager sharedManager] observers] <eventName>",
+   "status_laserx": "verified",
+   "locator": "dispatch_async + block using 'ShieldCallbackManager' string",
+   "addr": {
+    "laserx": "0x3d6c80",
+    "scrollx": "0x8b11ec",
+    "magicx": "0x294500",
+    "soilx": "0x294500",
+    "reefx": "0xfa454",
+    "mobileappx": "0x4bcfe8",
+    "newstatex": "0x6405e8"
+   },
+   "reloc_method": {}
+  },
+  "notify_eventmgr": {
+   "role": "dispatch_async(main) -> PRMShieldEventManager observers <selector>:(BOOL)",
+   "status_laserx": "verified",
+   "locator": "dispatch_async + block using 'PRMShieldEventManager' string",
+   "addr": {
+    "laserx": "0x3d677c",
+    "scrollx": "0x8b0cb4",
+    "magicx": "0x293fc8",
+    "soilx": "0x293fc8",
+    "reefx": "0xf9f1c",
+    "mobileappx": "0x4bcad8",
+    "newstatex": "0x6400e4"
+   },
+   "reloc_method": {}
+  },
+  "config_get": {
+   "role": "returns copy of global shared_ptr<ShieldConfig> (laserx xmmword_9ADC00)",
+   "status_laserx": "verified",
+   "locator": "first shared_ptr-copy callee of early_boot_detector",
+   "addr": {
+    "laserx": "0x402d7c",
+    "scrollx": "0x5221f0",
+    "magicx": "0x2cda0c",
+    "soilx": "0x2cda0c",
+    "reefx": "0x6d3050",
+    "mobileappx": "0x44cb24",
+    "newstatex": "0x790e50"
+   },
+   "reloc_method": {
+    "scrollx": "reloc+confirmed:first shared_ptr-copy callee of early_boot_detector",
+    "magicx": "first shared_ptr-copy callee of early_boot_detector",
+    "soilx": "first shared_ptr-copy callee of early_boot_detector",
+    "reefx": "reloc+confirmed:first shared_ptr-copy callee of early_boot_detector",
+    "mobileappx": "reloc+confirmed:first shared_ptr-copy callee of early_boot_detector",
+    "newstatex": "reloc+confirmed:first shared_ptr-copy callee of early_boot_detector"
+   }
+  },
+  "context_ctor": {
+   "role": "make_shared<ShieldContext> -> global shared_ptr (laserx qword_9B0040/48)",
+   "status_laserx": "verified",
+   "locator": "4th BL of promon_entry (x8 = sret)",
+   "addr": {
+    "laserx": "0x138c74",
+    "scrollx": "0x8c2f68",
+    "magicx": "0x2742a8",
+    "soilx": "0x2742a8",
+    "reefx": "0x42a108",
+    "mobileappx": "0x4ea63c",
+    "newstatex": "0x39a134"
+   },
+   "reloc_method": {}
+  },
+  "detstate_set": {
+   "role": "ctx->state[id] = flags (map<int,uint8> at ctx+8 under mutex ctx+32)",
+   "status_laserx": "verified (laserx); relocated by call-shape",
+   "locator": "callee of integrity_gate invoked with (ctx, 2, flags)",
+   "addr": {
+    "laserx": "0x4d362c",
+    "scrollx": "0x1d9ff4",
+    "magicx": "0x23bd60",
+    "soilx": "0x23bd60",
+    "reefx": "0x32f490",
+    "mobileappx": "0x3890b4",
+    "newstatex": "0x3e1fc8"
+   },
+   "reloc_method": {
+    "scrollx": "callee of integrity_gate invoked with (ctx, id=2, flags) (was 0x968cf0)",
+    "magicx": "callee of integrity_gate invoked with (ctx, id=2, flags) (was 0x23a49c)",
+    "soilx": "callee of integrity_gate invoked with (ctx, id=2, flags) (was 0x23a49c)",
+    "reefx": "callee of integrity_gate invoked with (ctx, id=2, flags) (was 0x6eb3a8)",
+    "mobileappx": "callee of integrity_gate invoked with (ctx, id=2, flags) (was 0x6029c4)",
+    "newstatex": "callee of integrity_gate invoked with (ctx, id=2, flags) (was 0x6456cc)"
+   }
+  },
+  "integrity_gate": {
+   "role": "integrity check (id 2): mark running, checksum region, on mismatch spawn nuke_all_threads, record state 12/4",
+   "status_laserx": "verified (laserx/scrollx/mobileappx)",
+   "locator": "target of handler_table slot +48",
+   "addr": {
+    "laserx": "0x8a51ec",
+    "scrollx": "0x3f918c",
+    "magicx": "0x853388",
+    "soilx": "0x853388",
+    "reefx": "0x6eb3a8",
+    "mobileappx": "0x6029c4",
+    "newstatex": "0x644258"
+   },
+   "reloc_method": {
+    "scrollx": "target of handler_table_init slot +48 thunk",
+    "magicx": "target of handler_table_init slot +48 thunk (was 0x853310)",
+    "soilx": "target of handler_table_init slot +48 thunk (was 0x853310)",
+    "reefx": "target of handler_table_init slot +48 thunk (was 0x6eb330)",
+    "mobileappx": "target of handler_table_init slot +48 thunk (was 0x6029a4)",
+    "newstatex": "target of handler_table_init slot +48 thunk (was 0x6441dc)"
+   }
+  },
+  "nuke_all_threads": {
+   "role": "task_threads -> suspend thread[0] -> zero ARM_THREAD_STATE64 -> resume",
+   "status_laserx": "verified (laserx); n/a where integrity_gate spawns none",
+   "locator": "pthread start routine in integrity_gate",
+   "addr": {
+    "laserx": "0x8aa6a8",
+    "scrollx": "0x3fe774",
+    "magicx": null,
+    "soilx": null,
+    "reefx": null,
+    "mobileappx": "0x606078",
+    "newstatex": null
+   },
+   "reloc_method": {
+    "scrollx": "pthread start routine in integrity_gate",
+    "mobileappx": "pthread start routine in integrity_gate"
+   }
+  },
+  "monitor_singleton": {
+   "role": "monitor object (192 B: ctx shared_ptr, 2x1000 ms intervals, flags, mutex, cond) at qword_9AFA40",
+   "status_laserx": "verified",
+   "locator": "boot_main callee; 0x32AAABA7/0x3CB0B1BB mutex/cond signatures",
+   "addr": {
+    "laserx": "0x77ee90",
+    "scrollx": "0x8d8d5c",
+    "magicx": "0x561300",
+    "soilx": "0x561300",
+    "reefx": "0x87de80",
+    "mobileappx": "0x4be050",
+    "newstatex": "0x695d50"
+   },
+   "reloc_method": {}
+  },
+  "monitor_thread": {
+   "role": "monitor loop thread (config-gated periodic checks while flag +26 set)",
+   "status_laserx": "verified (structure)",
+   "locator": "pthread start routine passed by monitor start (boot_main)",
+   "addr": {
+    "laserx": "0x77f264",
+    "scrollx": "0x8d9130",
+    "magicx": "0x5616d4",
+    "soilx": "0x5616d4",
+    "reefx": "0x87e254",
+    "mobileappx": "0x4be43c",
+    "newstatex": "0x696124"
+   },
+   "reloc_method": {}
+  },
+  "pthread_wrapper": {
+   "role": "thread launcher (mutex+cond handshake, 136-byte ctx) used for watchdog/orchestrator",
+   "status_laserx": "verified (laserx)",
+   "locator": "callee shared by spawn_orchestrator and boot_main",
+   "addr": {
+    "laserx": "0x3a7778",
+    "scrollx": "0x901444",
+    "magicx": "0x3b2af8",
+    "soilx": "0x3b2af8",
+    "reefx": "0x53aabc",
+    "mobileappx": "0x8e9130",
+    "newstatex": "0xb4a6c"
+   },
+   "reloc_method": {
+    "scrollx": "callee shared by spawn_orchestrator and boot_main",
+    "magicx": "reloc+confirmed:callee shared by spawn_orchestrator and boot_main",
+    "soilx": "reloc+confirmed:callee shared by spawn_orchestrator and boot_main",
+    "reefx": "callee shared by spawn_orchestrator and boot_main",
+    "mobileappx": "reloc+confirmed:callee shared by spawn_orchestrator and boot_main",
+    "newstatex": "callee shared by spawn_orchestrator and boot_main"
+   }
+  },
+  "uiappmain_resolve": {
+   "role": "interposes host imports UIApplicationMain / Swift UIApplicationMain / objc_retain / swift_release (originals saved in qword_9AD060..78)",
+   "status_laserx": "verified (laserx)",
+   "locator": "caller of '$s5UIKit17UIApplicationMain...' string producer",
+   "addr": {
+    "laserx": "0x124cc4",
+    "scrollx": "0x8b2614",
+    "magicx": "0x1428a4",
+    "soilx": "0x1428a4",
+    "reefx": "0x3f5cf4",
+    "mobileappx": "0x54cafc",
+    "newstatex": "0x67a0d8"
+   },
+   "reloc_method": {}
+  },
+  "stderr_tty_ptrace": {
+   "role": "laserx init_offsets[0] target: ptrace(PT_DENY_ATTACH) raw + obfuscated self-check",
+   "status_laserx": "verified laserx only",
+   "locator": "computed target of init_offsets[0] (laserx)",
+   "addr": {
+    "laserx": "0x131a54",
+    "scrollx": null,
+    "magicx": null,
+    "soilx": null,
+    "reefx": null,
+    "mobileappx": null,
+    "newstatex": null
+   },
+   "reloc_method": {}
+  },
+  "init_offsets0": {
+   "role": "laserx __init_offsets[0]",
+   "status_laserx": "verified laserx only",
+   "locator": "__init_offsets[0]",
+   "addr": {
+    "laserx": "0x131f30",
+    "scrollx": null,
+    "magicx": null,
+    "soilx": null,
+    "reefx": null,
+    "mobileappx": null,
+    "newstatex": null
+   },
+   "reloc_method": {}
+  },
+  "xpc_jb": {
+   "role": "XPC/launchd jailbreak detector (also handler slot +56)",
+   "status_laserx": "relocated (similarity)",
+   "locator": "handler_table slot +56",
+   "addr": {
+    "laserx": "0x4cb198",
+    "scrollx": "0x1d4a64",
+    "magicx": "0x231b20",
+    "soilx": "0x231b20",
+    "reefx": "0x32c0f0",
+    "mobileappx": "0x7781d0",
+    "newstatex": "0x3e3120"
+   },
+   "reloc_method": {}
+  },
+  "pty_check": {
+   "role": "PTY/terminal detector",
+   "status_laserx": "relocated (similarity)",
+   "locator": "early_boot_detector callee",
+   "addr": {
+    "laserx": "0x8bc974",
+    "scrollx": "0x848838",
+    "magicx": "0x5591c8",
+    "soilx": "0x5591c8",
+    "reefx": "0x45ec4c",
+    "mobileappx": "0x88aca4",
+    "newstatex": "0x8fb818"
+   },
+   "reloc_method": {}
+  },
+  "integrity_gate_thunk": {
+   "role": "handler_table slot +48 entry (mov w0,#0; b gate) or wrapper",
+   "status_laserx": "verified",
+   "locator": "first fnptr stored by handler_table_init",
+   "addr": {
+    "laserx": "0x8a51e4",
+    "scrollx": "0x3f9184",
+    "magicx": "0x853310",
+    "soilx": "0x853310",
+    "reefx": "0x6eb330",
+    "mobileappx": "0x6029a4",
+    "newstatex": "0x6441dc"
+   },
+   "reloc_method": {
+    "scrollx": "handler_table_init slot +48",
+    "magicx": "handler_table_init slot +48",
+    "soilx": "handler_table_init slot +48",
+    "reefx": "handler_table_init slot +48",
+    "mobileappx": "handler_table_init slot +48",
+    "newstatex": "handler_table_init slot +48"
+   }
+  }
+ },
+ "globals_laserx": {
+  "0x9b0108": "syscall slot (syscall_jump) <- &svc gadget 0x8e4410 (installer 0x3443f0)",
+  "0x998608..0x999378": "private import table, 272 slots (69 internal, 172 GOT alias, 31 by-name) decoded by setup_IAT",
+  "0x9b0040/0x9b0048": "shared_ptr<ShieldContext> {vtbl off_971A90; +8 std::map<int,u8> detection state; +32 pthread mutex}",
+  "0x9adc00/0x9adc08": "shared_ptr<ShieldConfig> (decrypted config-encrypt.txt policy object, fields up to ~+0x5e8)",
+  "0x9ad850/0x9ad858": "handler table object (160 B, payload +24): +48 integrity gate thunk 0x8a51e4, +56 xpc_jb, +64 jb_result 0x4c6c44, +72 debugger check, +80..+128 accessors",
+  "0x9ad860": "call_once flag for handler_table_init",
+  "0x9ad080": "boot_status (0 pending / 1 clean / 2 tampered) written by boot_thread, polled by boot_wait",
+  "0x9ad084": "watchdog alive/heartbeat byte",
+  "0x9b0150": "boot_main 'ready' byte released for boot_thread",
+  "0x9afa40/0x9afa48": "monitor singleton pointer + guard",
+  "0x9aff60/0x9aff68": "integrity_gate checksum helper object + guard",
+  "0x9b0098/0x9b00a0": "ObjC-call guard hooks (post/pre) installed by 0x146dc8 -> 0x145eb8/0x145f94 -> 0x146034 (IMP-hook check, report_fatal(5))",
+  "0x9b0090": "+[PRMShieldConfig setUpdateCallbacks:] retained callbacks object",
+  "0x9a924c/0x9a9250": "internal pipe fds (pipe_writer)",
+  "0x9ad060..0x9ad078": "saved originals of interposed UIApplicationMain / Swift UIApplicationMain / objc_retain / swift_release",
+  "0x99b7b8": "opaque-predicate constant (114; code tests == 147 -> always false)",
+  "0x995760": "shared empty promon::String sentinel (computed-call fallback)"
+ },
+ "edges": [
+  [
+   "dyld load_images",
+   "load_stub",
+   "objc +load (non-lazy class)",
+   "verified"
+  ],
+  [
+   "load_stub",
+   "load_body",
+   "b",
+   "verified"
+  ],
+  [
+   "load_body",
+   "promon_entry",
+   "bl",
+   "verified+emulated"
+  ],
+  [
+   "promon_entry",
+   "syscall_install",
+   "bl",
+   "verified+emulated"
+  ],
+  [
+   "promon_entry",
+   "setup_IAT",
+   "bl",
+   "verified+emulated"
+  ],
+  [
+   "promon_entry",
+   "syscall_validate",
+   "bl",
+   "verified+emulated"
+  ],
+  [
+   "promon_entry",
+   "context_ctor",
+   "bl",
+   "verified+emulated"
+  ],
+  [
+   "promon_entry",
+   "boot_thread_spawn",
+   "computed",
+   "verified+emulated"
+  ],
+  [
+   "boot_thread_spawn",
+   "boot_thread",
+   "pthread_create",
+   "verified+emulated"
+  ],
+  [
+   "promon_entry",
+   "handler_table_once",
+   "bl",
+   "verified+emulated"
+  ],
+  [
+   "handler_table_once",
+   "handler_table_init",
+   "call_once",
+   "verified+emulated"
+  ],
+  [
+   "promon_entry",
+   "boot_main",
+   "computed",
+   "verified+emulated"
+  ],
+  [
+   "boot_main",
+   "early_boot_detector",
+   "computed",
+   "verified"
+  ],
+  [
+   "boot_main",
+   "boot_wait",
+   "computed",
+   "verified"
+  ],
+  [
+   "boot_main",
+   "random_kill",
+   "computed",
+   "verified"
+  ],
+  [
+   "boot_main",
+   "pipe_writer",
+   "computed",
+   "verified"
+  ],
+  [
+   "boot_main",
+   "kill_exit",
+   "computed",
+   "verified"
+  ],
+  [
+   "boot_main",
+   "watchdog_thread",
+   "pthread_wrapper",
+   "verified"
+  ],
+  [
+   "boot_main",
+   "uiappmain_resolve",
+   "bl",
+   "verified"
+  ],
+  [
+   "boot_main",
+   "monitor_singleton",
+   "bl",
+   "verified"
+  ],
+  [
+   "boot_wait",
+   "report_fatal",
+   "bl (code 2)",
+   "verified"
+  ],
+  [
+   "boot_thread",
+   "integrity_gate",
+   "bl (via 0x8a599c)",
+   "verified"
+  ],
+  [
+   "load_body",
+   "signal_install",
+   "bl",
+   "verified"
+  ],
+  [
+   "signal_install",
+   "signal_handler",
+   "sigaction",
+   "verified"
+  ],
+  [
+   "load_body",
+   "inject_scan",
+   "computed",
+   "verified"
+  ],
+  [
+   "load_body",
+   "jb_check_appmonitor",
+   "computed",
+   "verified"
+  ],
+  [
+   "jb_check_appmonitor",
+   "appmonitor_setup",
+   "bl",
+   "verified"
+  ],
+  [
+   "jb_check_appmonitor",
+   "multi_exit",
+   "computed",
+   "verified"
+  ],
+  [
+   "multi_exit",
+   "nuke_main_thread",
+   "pthread_create",
+   "verified"
+  ],
+  [
+   "appmonitor_setup",
+   "lc_launched",
+   "class_addMethod",
+   "verified"
+  ],
+  [
+   "appmonitor_setup",
+   "lc_foreground",
+   "class_addMethod",
+   "verified"
+  ],
+  [
+   "appmonitor_setup",
+   "lc_active",
+   "class_addMethod",
+   "verified"
+  ],
+  [
+   "appmonitor_setup",
+   "lc_preBackground",
+   "class_addMethod",
+   "verified"
+  ],
+  [
+   "appmonitor_setup",
+   "lc_postBackground",
+   "class_addMethod",
+   "verified"
+  ],
+  [
+   "appmonitor_setup",
+   "lc_applyScreenProtection",
+   "class_addMethod",
+   "verified"
+  ],
+  [
+   "appmonitor_setup",
+   "lc_batteryStatusChanged",
+   "class_addMethod",
+   "verified"
+  ],
+  [
+   "host app",
+   "start_orchestrator",
+   "-[PRMShieldEventManager addObserver:] -> performSecurityChecks",
+   "verified"
+  ],
+  [
+   "start_orchestrator",
+   "spawn_orchestrator",
+   "computed",
+   "verified"
+  ],
+  [
+   "spawn_orchestrator",
+   "orchestrator",
+   "pthread_wrapper",
+   "verified"
+  ],
+  [
+   "spawn_orchestrator",
+   "kill_exit",
+   "computed (spawn failure)",
+   "verified"
+  ],
+  [
+   "lc_foreground",
+   "kill_exit",
+   "computed",
+   "verified"
+  ],
+  [
+   "lc_active",
+   "kill_exit",
+   "computed",
+   "verified"
+  ],
+  [
+   "orchestrator",
+   "integrity_gate",
+   "bl",
+   "verified"
+  ],
+  [
+   "orchestrator",
+   "report_fatal",
+   "bl (codes 0,1,2,4,5,8,9,16)",
+   "verified"
+  ],
+  [
+   "orchestrator",
+   "notify_callbackmgr",
+   "via 0x3d7xxx wrappers",
+   "verified"
+  ],
+  [
+   "orchestrator",
+   "notify_eventmgr",
+   "via 0x3d7xxx wrappers",
+   "verified"
+  ],
+  [
+   "early_boot_detector",
+   "report_fatal",
+   "bl (codes 0,1,4,7,8,16)",
+   "verified"
+  ],
+  [
+   "integrity_gate",
+   "detstate_set",
+   "bl",
+   "verified"
+  ],
+  [
+   "integrity_gate",
+   "nuke_all_threads",
+   "pthread_create (checksum mismatch)",
+   "verified"
+  ],
+  [
+   "report_fatal",
+   "exit_message_builder",
+   "bl",
+   "verified"
+  ],
+  [
+   "report_fatal",
+   "ui_takeover_thread",
+   "pthread_create",
+   "verified"
+  ],
+  [
+   "report_fatal",
+   "kill_or_crash",
+   "computed / dispatch_after 0.5s",
+   "verified"
+  ],
+  [
+   "kill_or_crash",
+   "kill_exit",
+   "computed (config +0x2a2 set)",
+   "verified"
+  ],
+  [
+   "kill_or_crash",
+   "crash_encoded_regs",
+   "computed (config +0x2a2 clear)",
+   "verified"
+  ]
+ ]
+}

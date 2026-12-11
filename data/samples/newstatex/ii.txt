@@ -1,0 +1,8 @@
+0;ExtremeGame
+1;Frameworks/newstatex.framework/newstatex
+2;Frameworks/FBSDKShareKit.framework/FBSDKShareKit
+2;Frameworks/Sentry.framework/Sentry
+2;Frameworks/FBSDKLoginKit.framework/FBSDKLoginKit
+2;Frameworks/TwitterCore.framework/TwitterCore
+2;Frameworks/FBSDKCoreKit.framework/FBSDKCoreKit
+2;Frameworks/TwitterKit.framework/TwitterKit

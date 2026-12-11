@@ -1,0 +1,118 @@
+{
+ "sample": "laserx",
+ "cipher": {
+  "keyfn": "0x2c81c4",
+  "noncefn": "0x2c8278",
+  "initfn": "0x5feb88",
+  "xorfn": "0x5fefb4",
+  "bi_ctor_callsite": "0x3b0198",
+  "key": "77a31bcf49868322bf5c8d37b424d1bcabf689d50f44fd09e6f9f1d32da24434",
+  "nonce": "a4610ee8994a04ea",
+  "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+ },
+ "header": {
+  "magic": "BI1\\n",
+  "nA": 1,
+  "nB": 2
+ },
+ "A_records": [
+  {
+   "type": 4,
+   "file_off": 79432,
+   "size": 29,
+   "hex": "010000000816529ff36e864ccb8e4a31d0ed5fec8c004b000001000000"
+  }
+ ],
+ "images": [
+  {
+   "uuid": "E3027A77-7839-3465-BB83-8328DA7031A3",
+   "image": "dylib",
+   "records": [
+    {
+     "type": 6,
+     "file_off": 104,
+     "size": 9355,
+     "count": 364,
+     "verified_against_dylib_binds": 364,
+     "first": [
+      [
+       "0x968000",
+       "_CFBundleGetInfoDictionary"
+      ],
+      [
+       "0x968008",
+       "_CFBundleGetMainBundle"
+      ],
+      [
+       "0x968010",
+       "_CFBundleGetValueForInfoDictionaryKey"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "uuid": "16529FF3-6E86-4CCB-8E4A-31D0ED5FEC8C",
+   "image": "main_executable",
+   "records": [
+    {
+     "type": 2,
+     "file_off": 9459,
+     "size": 69973,
+     "count": 1412,
+     "parsed_bytes": 69973,
+     "slots_zero_in_exe": 1412,
+     "sections": {
+      "__got": 1412
+     },
+     "top_libraries": [
+      [
+       "/usr/lib/libSystem.B.dylib",
+       335
+      ],
+      [
+       "/usr/lib/swift/libswiftCore.dylib",
+       281
+      ],
+      [
+       "/usr/lib/swift/libswiftFoundation.dylib",
+       179
+      ],
+      [
+       "/usr/lib/libc++.1.dylib",
+       165
+      ],
+      [
+       "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+       64
+      ],
+      [
+       "/usr/lib/libobjc.A.dylib",
+       61
+      ]
+     ],
+     "first": [
+      [
+       "0x1010bc4e8",
+       2,
+       0,
+       "_$sS2SycfC"
+      ],
+      [
+       "0x1010bc4f0",
+       2,
+       0,
+       "_$sSD11descriptionSSvg"
+      ],
+      [
+       "0x1010bc4f8",
+       2,
+       0,
+       "_$sSD15minimumCapacitySDyxq_GSi_tcfC"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

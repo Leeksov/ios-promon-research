@@ -1,0 +1,62 @@
+{
+ "laserx/table_22d670.bin": {
+  "key": "911a3c2371845727bdc1756408c6d028",
+  "aes": "AES-128"
+ },
+ "laserx/table_27a65c.bin": {
+  "key": "158f11fbd38b2a327dcfdd3331716d02",
+  "aes": "AES-128"
+ },
+ "magicx/table_57dcc8.bin": {
+  "key": "d21add5c25489a43d94bc744f1fc34ab",
+  "aes": "AES-128"
+ },
+ "magicx/table_5caf6c.bin": {
+  "key": "cd527b4b217aa32e83a36a3d3c56ae51",
+  "aes": "AES-128"
+ },
+ "mobileappx/table_788ee4.bin": {
+  "key": "2c306258e8ca252029ed39fca37de6db",
+  "aes": "AES-128"
+ },
+ "mobileappx/table_7d65c8.bin": {
+  "key": "2cd3e01fde95417eec9695297e7afa31",
+  "aes": "AES-128"
+ },
+ "mobileappx/table_823350.bin": {
+  "key": "5f0d94354a9d1b80dc86b71727f26421",
+  "aes": "AES-128"
+ },
+ "newstatex/table_7d784c.bin": {
+  "key": "a266f26c7440c1951921637eca0ceb59",
+  "aes": "AES-128"
+ },
+ "newstatex/table_82497c.bin": {
+  "key": "5cbca7250110c642d2ba636beb2229ae",
+  "aes": "AES-128"
+ },
+ "reefx/table_77ff5c.bin": {
+  "key": "d15273f74760baef345cce75ac6510be",
+  "aes": "AES-128"
+ },
+ "reefx/table_7cd258.bin": {
+  "key": "fcf80cc13775871ccdf95ffc3bf6458e",
+  "aes": "AES-128"
+ },
+ "scrollx/table_5a89ec.bin": {
+  "key": "ea520a330c77165dfd8b4ce863ff60d1",
+  "aes": "AES-128"
+ },
+ "scrollx/table_5f57fc.bin": {
+  "key": "1081b93578a9b2055c75b7c0fa6a51e2",
+  "aes": "AES-128"
+ },
+ "soilx/table_57dcc8.bin": {
+  "key": "d21add5c25489a43d94bc744f1fc34ab",
+  "aes": "AES-128"
+ },
+ "soilx/table_5caf6c.bin": {
+  "key": "cd527b4b217aa32e83a36a3d3c56ae51",
+  "aes": "AES-128"
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "sample": "newstatex",
+ "cipher": {
+  "keyfn": "0x871f30",
+  "noncefn": "0x871fe4",
+  "initfn": "0x63e014",
+  "xorfn": "0x63e440",
+  "bi_ctor_callsite": "0x7bc130",
+  "key": "5ed406c92460a75ba4feebe83abe0da97ca6ca719958676b0b3e83a63913320b",
+  "nonce": "0f305eeed810c604",
+  "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+ },
+ "header": {
+  "magic": "BI1\\n",
+  "nA": 0,
+  "nB": 2
+ },
+ "A_records": [],
+ "images": [
+  {
+   "uuid": "46CDFE2E-EFEB-3F64-9D89-12454703D415",
+   "image": "dylib",
+   "records": [
+    {
+     "type": 6,
+     "file_off": 92,
+     "size": 9159,
+     "count": 358,
+     "verified_against_dylib_binds": 358,
+     "first": [
+      [
+       "0x998000",
+       "_CFBundleGetInfoDictionary"
+      ],
+      [
+       "0x998008",
+       "_CFBundleGetMainBundle"
+      ],
+      [
+       "0x998010",
+       "_CFBundleGetValueForInfoDictionaryKey"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "uuid": "BDD38099-649F-3F9F-B506-DF9A54215D2F",
+   "image": "main_executable",
+   "records": [
+    {
+     "type": 2,
+     "file_off": 9251,
+     "size": 35805,
+     "count": 947,
+     "parsed_bytes": 35805,
+     "slots_zero_in_exe": 947,
+     "sections": {
+      "__got": 947
+     },
+     "top_libraries": [
+      [
+       "/usr/lib/libSystem.B.dylib",
+       439
+      ],
+      [
+       "/usr/lib/libc++.1.dylib",
+       175
+      ],
+      [
+       "/usr/lib/libobjc.A.dylib",
+       75
+      ],
+      [
+       "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+       60
+      ],
+      [
+       "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+       40
+      ],
+      [
+       "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+       39
+      ]
+     ],
+     "first": [
+      [
+       "0x106eb4010",
+       2,
+       0,
+       "_CACurrentMediaTime"
+      ],
+      [
+       "0x106eb4040",
+       3,
+       0,
+       "_UIAccessibilityIsGuidedAccessEnabled"
+      ],
+      [
+       "0x106eb4048",
+       3,
+       0,
+       "_UIAccessibilityIsVoiceOverRunning"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

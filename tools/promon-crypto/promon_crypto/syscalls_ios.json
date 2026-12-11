@@ -1,0 +1,1542 @@
+{
+"-96": [
+"_debug_control_port_for_pid"
+],
+"-95": [
+"_mk_timer_arm_leeway"
+],
+"-94": [
+"_mk_timer_cancel"
+],
+"-93": [
+"_mk_timer_arm"
+],
+"-92": [
+"_mk_timer_destroy"
+],
+"-91": [
+"_mk_timer_create"
+],
+"-90": [
+"_mach_wait_until"
+],
+"-89": [
+"_mach_timebase_info_trap"
+],
+"-77": [
+"__kernelrpc_mach_port_request_notification_trap"
+],
+"-76": [
+"__kernelrpc_mach_port_type_trap"
+],
+"-72": [
+"_mach_voucher_extract_attr_recipe_trap"
+],
+"-70": [
+"_host_create_mach_voucher_trap"
+],
+"-62": [
+"_clock_sleep_trap"
+],
+"-61": [
+"_syscall_thread_switch"
+],
+"-60": [
+"_swtch"
+],
+"-59": [
+"_swtch_pri"
+],
+"-53": [
+"_macx_backing_store_recovery"
+],
+"-52": [
+"_macx_backing_store_suspend"
+],
+"-51": [
+"_macx_triggers"
+],
+"-50": [
+"_thread_get_special_reply_port"
+],
+"-49": [
+"_macx_swapoff"
+],
+"-48": [
+"_macx_swapon"
+],
+"-46": [
+"_pid_for_task"
+],
+"-45": [
+"_task_for_pid"
+],
+"-44": [
+"_task_name_for_pid"
+],
+"-43": [
+"_mach_generate_activity_id"
+],
+"-42": [
+"__kernelrpc_mach_port_unguard_trap"
+],
+"-41": [
+"__kernelrpc_mach_port_guard_trap"
+],
+"-40": [
+"__kernelrpc_mach_port_get_attributes_trap"
+],
+"-39": [
+"_semaphore_timedwait_signal_trap"
+],
+"-38": [
+"_semaphore_timedwait_trap"
+],
+"-37": [
+"_semaphore_wait_signal_trap"
+],
+"-36": [
+"_semaphore_wait_trap"
+],
+"-35": [
+"_semaphore_signal_thread_trap"
+],
+"-34": [
+"_semaphore_signal_all_trap"
+],
+"-33": [
+"_semaphore_signal_trap"
+],
+"-32": [
+"_mach_msg_overwrite_trap"
+],
+"-31": [
+"_mach_msg_trap"
+],
+"-29": [
+"_host_self_trap"
+],
+"-28": [
+"_task_self_trap"
+],
+"-27": [
+"_thread_self_trap"
+],
+"-26": [
+"_mach_reply_port"
+],
+"-25": [
+"__kernelrpc_mach_port_destruct_trap"
+],
+"-24": [
+"__kernelrpc_mach_port_construct_trap"
+],
+"-23": [
+"__kernelrpc_mach_port_extract_member_trap"
+],
+"-22": [
+"__kernelrpc_mach_port_insert_member_trap"
+],
+"-21": [
+"__kernelrpc_mach_port_insert_right_trap"
+],
+"-20": [
+"__kernelrpc_mach_port_move_member_trap"
+],
+"-19": [
+"__kernelrpc_mach_port_mod_refs_trap"
+],
+"-18": [
+"__kernelrpc_mach_port_deallocate_trap"
+],
+"-16": [
+"__kernelrpc_mach_port_allocate_trap"
+],
+"-15": [
+"__kernelrpc_mach_vm_map_trap"
+],
+"-14": [
+"__kernelrpc_mach_vm_protect_trap"
+],
+"-12": [
+"__kernelrpc_mach_vm_deallocate_trap"
+],
+"-11": [
+"__kernelrpc_mach_vm_purgable_control_trap"
+],
+"-10": [
+"_mach_msg_priority_relpri",
+"__kernelrpc_mach_vm_allocate_trap"
+],
+"0": [
+"_syscall",
+"___syscall"
+],
+"1": [
+"__exit",
+"___exit"
+],
+"2": [
+"___fork"
+],
+"3": [
+"_read"
+],
+"4": [
+"_write"
+],
+"5": [
+"___open"
+],
+"6": [
+"_close"
+],
+"7": [
+"___wait4"
+],
+"9": [
+"_link"
+],
+"10": [
+"___unlink"
+],
+"12": [
+"_chdir"
+],
+"13": [
+"_fchdir"
+],
+"14": [
+"_mknod"
+],
+"15": [
+"___chmod"
+],
+"16": [
+"_chown"
+],
+"20": [
+"_getpid",
+"___getpid"
+],
+"23": [
+"_setuid"
+],
+"24": [
+"_getuid"
+],
+"25": [
+"_geteuid"
+],
+"26": [
+"_ptrace",
+"___ptrace"
+],
+"27": [
+"_recvmsg",
+"___recvmsg"
+],
+"28": [
+"_sendmsg",
+"___sendmsg"
+],
+"29": [
+"_recvfrom",
+"___recvfrom"
+],
+"30": [
+"_accept",
+"___accept"
+],
+"31": [
+"_getpeername",
+"___getpeername"
+],
+"32": [
+"_getsockname",
+"___getsockname"
+],
+"33": [
+"_access"
+],
+"34": [
+"_chflags"
+],
+"35": [
+"_fchflags"
+],
+"36": [
+"_sync"
+],
+"37": [
+"___kill"
+],
+"39": [
+"_getppid"
+],
+"41": [
+"_dup"
+],
+"42": [
+"_pipe",
+"___pipe"
+],
+"43": [
+"_getegid"
+],
+"46": [
+"___sigaction"
+],
+"47": [
+"_getgid"
+],
+"48": [
+"_sigprocmask"
+],
+"49": [
+"___getlogin"
+],
+"50": [
+"___setlogin"
+],
+"51": [
+"_acct"
+],
+"52": [
+"_sigpending"
+],
+"53": [
+"___sigaltstack"
+],
+"54": [
+"___ioctl"
+],
+"55": [
+"___reboot"
+],
+"56": [
+"_revoke"
+],
+"57": [
+"_symlink"
+],
+"58": [
+"_readlink"
+],
+"59": [
+"_execve"
+],
+"60": [
+"_umask"
+],
+"61": [
+"_chroot"
+],
+"65": [
+"_msync",
+"___msync"
+],
+"73": [
+"___munmap"
+],
+"74": [
+"_mprotect",
+"___mprotect"
+],
+"75": [
+"_madvise",
+"_posix_madvise"
+],
+"78": [
+"_mincore"
+],
+"79": [
+"_getgroups"
+],
+"80": [
+"_setgroups"
+],
+"81": [
+"_getpgrp"
+],
+"82": [
+"_setpgid"
+],
+"83": [
+"_setitimer"
+],
+"85": [
+"_swapon"
+],
+"86": [
+"_getitimer"
+],
+"89": [
+"_getdtablesize"
+],
+"90": [
+"_dup2"
+],
+"92": [
+"___fcntl"
+],
+"93": [
+"_select$DARWIN_EXTSN",
+"___select"
+],
+"95": [
+"_fsync"
+],
+"96": [
+"___setpriority"
+],
+"97": [
+"_socket"
+],
+"98": [
+"_connect",
+"___connect"
+],
+"100": [
+"_getpriority"
+],
+"104": [
+"_bind",
+"___bind"
+],
+"105": [
+"_setsockopt"
+],
+"106": [
+"_listen",
+"___listen"
+],
+"111": [
+"___sigsuspend"
+],
+"116": [
+"___gettimeofday",
+"___gettimeofday_with_mach"
+],
+"117": [
+"_getrusage"
+],
+"118": [
+"_getsockopt"
+],
+"120": [
+"_readv"
+],
+"121": [
+"_writev"
+],
+"122": [
+"___settimeofday"
+],
+"123": [
+"_fchown"
+],
+"124": [
+"___fchmod"
+],
+"126": [
+"_setreuid",
+"___setreuid"
+],
+"127": [
+"_setregid",
+"___setregid"
+],
+"128": [
+"___rename"
+],
+"131": [
+"_flock"
+],
+"132": [
+"_mkfifo"
+],
+"133": [
+"_sendto",
+"___sendto"
+],
+"134": [
+"_shutdown"
+],
+"135": [
+"_socketpair",
+"___socketpair"
+],
+"136": [
+"_mkdir"
+],
+"137": [
+"___rmdir"
+],
+"138": [
+"_utimes"
+],
+"139": [
+"_futimes"
+],
+"140": [
+"_adjtime"
+],
+"142": [
+"___gethostuuid"
+],
+"147": [
+"_setsid"
+],
+"151": [
+"_getpgid"
+],
+"152": [
+"_setprivexec"
+],
+"153": [
+"_pread"
+],
+"154": [
+"_pwrite"
+],
+"155": [
+"_nfssvc"
+],
+"159": [
+"_unmount"
+],
+"161": [
+"_getfh"
+],
+"165": [
+"_quotactl"
+],
+"167": [
+"_mount"
+],
+"169": [
+"_csops"
+],
+"170": [
+"_csops_audittoken"
+],
+"173": [
+"_waitid"
+],
+"177": [
+"___kdebug_typefilter"
+],
+"178": [
+"___kdebug_trace_string"
+],
+"179": [
+"___kdebug_trace64"
+],
+"180": [
+"___kdebug_trace"
+],
+"181": [
+"_setgid"
+],
+"182": [
+"_setegid"
+],
+"183": [
+"_seteuid"
+],
+"184": [
+"___sigreturn"
+],
+"186": [
+"_thread_selfcounts"
+],
+"187": [
+"_fdatasync"
+],
+"191": [
+"_pathconf"
+],
+"192": [
+"_fpathconf"
+],
+"194": [
+"___getrlimit"
+],
+"195": [
+"___setrlimit"
+],
+"196": [
+"_getdirentries"
+],
+"197": [
+"___mmap"
+],
+"199": [
+"_lseek",
+"___lseek"
+],
+"200": [
+"_truncate"
+],
+"201": [
+"_ftruncate"
+],
+"202": [
+"___sysctl"
+],
+"203": [
+"_mlock"
+],
+"204": [
+"_munlock"
+],
+"205": [
+"_undelete"
+],
+"216": [
+"___open_dprotected_np"
+],
+"217": [
+"_fsgetpath_ext"
+],
+"220": [
+"_getattrlist",
+"___getattrlist"
+],
+"221": [
+"_setattrlist",
+"___setattrlist"
+],
+"222": [
+"_getdirentriesattr"
+],
+"223": [
+"_exchangedata"
+],
+"225": [
+"_searchfs"
+],
+"226": [
+"___delete"
+],
+"227": [
+"___copyfile"
+],
+"228": [
+"_fgetattrlist"
+],
+"229": [
+"_fsetattrlist"
+],
+"230": [
+"_poll"
+],
+"234": [
+"_getxattr"
+],
+"235": [
+"_fgetxattr"
+],
+"236": [
+"_setxattr"
+],
+"237": [
+"_fsetxattr"
+],
+"238": [
+"_removexattr"
+],
+"239": [
+"_fremovexattr"
+],
+"240": [
+"_listxattr"
+],
+"241": [
+"_flistxattr"
+],
+"242": [
+"_fsctl"
+],
+"243": [
+"___initgroups"
+],
+"244": [
+"___posix_spawn"
+],
+"245": [
+"_ffsctl"
+],
+"247": [
+"_nfsclnt"
+],
+"248": [
+"_fhopen"
+],
+"250": [
+"_minherit"
+],
+"251": [
+"___semsys"
+],
+"252": [
+"___msgsys"
+],
+"253": [
+"___shmsys"
+],
+"254": [
+"___semctl"
+],
+"255": [
+"_semget"
+],
+"256": [
+"_semop"
+],
+"258": [
+"_msgctl",
+"___msgctl"
+],
+"259": [
+"_msgget"
+],
+"260": [
+"_msgsnd"
+],
+"261": [
+"_msgrcv"
+],
+"262": [
+"_shmat"
+],
+"263": [
+"_shmctl",
+"___shmctl"
+],
+"264": [
+"_shmdt"
+],
+"265": [
+"_shmget"
+],
+"266": [
+"___shm_open"
+],
+"267": [
+"_shm_unlink"
+],
+"268": [
+"___sem_open"
+],
+"269": [
+"_sem_close"
+],
+"270": [
+"_sem_unlink"
+],
+"271": [
+"_sem_wait"
+],
+"272": [
+"_sem_trywait"
+],
+"273": [
+"_sem_post"
+],
+"274": [
+"___sysctlbyname"
+],
+"277": [
+"___open_extended"
+],
+"278": [
+"___umask_extended"
+],
+"279": [
+"___stat_extended"
+],
+"280": [
+"___lstat_extended"
+],
+"281": [
+"___fstat_extended"
+],
+"282": [
+"___chmod_extended"
+],
+"283": [
+"___fchmod_extended"
+],
+"284": [
+"_accessx_np",
+"___access_extended"
+],
+"285": [
+"_pthread_setugid_np",
+"___settid"
+],
+"286": [
+"_pthread_getugid_np",
+"___gettid"
+],
+"287": [
+"_setsgroups_np",
+"___setsgroups"
+],
+"288": [
+"_getsgroups_np",
+"___getsgroups"
+],
+"289": [
+"_setwgroups_np",
+"___setwgroups"
+],
+"290": [
+"_getwgroups_np",
+"___getwgroups"
+],
+"291": [
+"___mkfifo_extended"
+],
+"292": [
+"___mkdir_extended"
+],
+"293": [
+"___identitysvc"
+],
+"294": [
+"___shared_region_check_np"
+],
+"296": [
+"_vm_pressure_monitor"
+],
+"297": [
+"___psynch_rw_longrdlock"
+],
+"298": [
+"___psynch_rw_yieldwrlock"
+],
+"299": [
+"___psynch_rw_downgrade"
+],
+"300": [
+"___psynch_rw_upgrade"
+],
+"301": [
+"___psynch_mutexwait"
+],
+"302": [
+"___psynch_mutexdrop"
+],
+"303": [
+"___psynch_cvbroad"
+],
+"304": [
+"___psynch_cvsignal"
+],
+"305": [
+"___psynch_cvwait"
+],
+"306": [
+"___psynch_rw_rdlock"
+],
+"307": [
+"___psynch_rw_wrlock"
+],
+"308": [
+"___psynch_rw_unlock"
+],
+"309": [
+"___psynch_rw_unlock2"
+],
+"310": [
+"_getsid"
+],
+"311": [
+"___settid_with_pid"
+],
+"312": [
+"___psynch_cvclrprepost"
+],
+"313": [
+"_aio_fsync"
+],
+"314": [
+"_aio_return"
+],
+"315": [
+"_aio_suspend"
+],
+"316": [
+"_aio_cancel"
+],
+"317": [
+"_aio_error"
+],
+"318": [
+"_aio_read"
+],
+"319": [
+"_aio_write"
+],
+"320": [
+"_lio_listio"
+],
+"322": [
+"___iopolicysys"
+],
+"323": [
+"___process_policy"
+],
+"324": [
+"_mlockall"
+],
+"325": [
+"_munlockall"
+],
+"327": [
+"_issetugid"
+],
+"328": [
+"___pthread_kill"
+],
+"329": [
+"___pthread_sigmask"
+],
+"330": [
+"___sigwait"
+],
+"331": [
+"___disable_threadsignal"
+],
+"332": [
+"___pthread_markcancel"
+],
+"333": [
+"___pthread_canceled"
+],
+"334": [
+"___semwait_signal"
+],
+"336": [
+"___proc_info"
+],
+"337": [
+"_sendfile"
+],
+"338": [
+"_stat",
+"_stat64"
+],
+"339": [
+"_fstat",
+"_fstat64"
+],
+"340": [
+"_lstat",
+"_lstat64"
+],
+"341": [
+"___stat64_extended"
+],
+"342": [
+"___lstat64_extended"
+],
+"343": [
+"___fstat64_extended"
+],
+"344": [
+"___getdirentries64"
+],
+"345": [
+"_statfs",
+"_statfs64"
+],
+"346": [
+"_fstatfs",
+"_fstatfs64"
+],
+"347": [
+"_getfsstat",
+"_getfsstat64"
+],
+"348": [
+"___pthread_chdir"
+],
+"349": [
+"___pthread_fchdir"
+],
+"350": [
+"_audit"
+],
+"351": [
+"_auditon"
+],
+"353": [
+"_getauid"
+],
+"354": [
+"_setauid"
+],
+"357": [
+"_getaudit_addr"
+],
+"358": [
+"_setaudit_addr"
+],
+"359": [
+"_auditctl"
+],
+"360": [
+"___bsdthread_create"
+],
+"361": [
+"___bsdthread_terminate"
+],
+"362": [
+"_kqueue"
+],
+"363": [
+"_kevent"
+],
+"364": [
+"_lchown",
+"___lchown"
+],
+"366": [
+"___bsdthread_register"
+],
+"367": [
+"___workq_open"
+],
+"368": [
+"___workq_kernreturn"
+],
+"369": [
+"_kevent64"
+],
+"370": [
+"___old_semwait_signal"
+],
+"371": [
+"_____old_semwait_signal_nocancel"
+],
+"372": [
+"___thread_selfid"
+],
+"373": [
+"_ledger"
+],
+"374": [
+"_kevent_qos"
+],
+"375": [
+"_kevent_id"
+],
+"380": [
+"___mac_execve",
+"___sandbox_me"
+],
+"381": [
+"___sandbox_ms",
+"___mac_syscall"
+],
+"382": [
+"___mac_get_file"
+],
+"383": [
+"___mac_set_file"
+],
+"384": [
+"___mac_get_link"
+],
+"385": [
+"___mac_set_link"
+],
+"386": [
+"___mac_get_proc"
+],
+"387": [
+"___sandbox_msp",
+"___mac_set_proc"
+],
+"388": [
+"___mac_get_fd"
+],
+"389": [
+"___mac_set_fd"
+],
+"390": [
+"___mac_get_pid"
+],
+"394": [
+"___pselect"
+],
+"395": [
+"___pselect_nocancel"
+],
+"396": [
+"_read$NOCANCEL",
+"___read_nocancel"
+],
+"397": [
+"_write$NOCANCEL",
+"___write_nocancel"
+],
+"398": [
+"___open_nocancel"
+],
+"399": [
+"_close$NOCANCEL",
+"___close_nocancel"
+],
+"400": [
+"_wait4",
+"___wait4_nocancel"
+],
+"401": [
+"_recvmsg$NOCANCEL",
+"___recvmsg_nocancel"
+],
+"402": [
+"_sendmsg$NOCANCEL",
+"___sendmsg_nocancel"
+],
+"403": [
+"_recvfrom$NOCANCEL",
+"___recvfrom_nocancel"
+],
+"404": [
+"_accept$NOCANCEL",
+"___accept_nocancel"
+],
+"405": [
+"_msync$NOCANCEL",
+"___msync_nocancel"
+],
+"406": [
+"___fcntl_nocancel"
+],
+"407": [
+"_select$DARWIN_EXTSN$NOCANCEL",
+"___select_nocancel"
+],
+"408": [
+"_fsync$NOCANCEL",
+"___fsync_nocancel"
+],
+"409": [
+"_connect$NOCANCEL",
+"___connect_nocancel"
+],
+"410": [
+"___sigsuspend_nocancel"
+],
+"411": [
+"_readv$NOCANCEL",
+"___readv_nocancel"
+],
+"412": [
+"_writev$NOCANCEL",
+"___writev_nocancel"
+],
+"413": [
+"_sendto$NOCANCEL",
+"___sendto_nocancel"
+],
+"414": [
+"_pread$NOCANCEL",
+"___pread_nocancel"
+],
+"415": [
+"_pwrite$NOCANCEL",
+"___pwrite_nocancel"
+],
+"416": [
+"_waitid$NOCANCEL",
+"___waitid_nocancel"
+],
+"417": [
+"_poll$NOCANCEL",
+"___poll_nocancel"
+],
+"418": [
+"_msgsnd$NOCANCEL",
+"___msgsnd_nocancel"
+],
+"419": [
+"_msgrcv$NOCANCEL",
+"___msgrcv_nocancel"
+],
+"420": [
+"_sem_wait$NOCANCEL",
+"___sem_wait_nocancel"
+],
+"421": [
+"_aio_suspend$NOCANCEL",
+"___aio_suspend_nocancel"
+],
+"422": [
+"_____sigwait_nocancel"
+],
+"423": [
+"___semwait_signal_nocancel"
+],
+"424": [
+"___mac_mount",
+"___sandbox_mm"
+],
+"425": [
+"___mac_get_mount"
+],
+"426": [
+"___mac_getfsstat"
+],
+"427": [
+"_fsgetpath"
+],
+"428": [
+"_audit_session_self"
+],
+"429": [
+"_audit_session_join"
+],
+"430": [
+"_fileport_makeport"
+],
+"431": [
+"_fileport_makefd"
+],
+"432": [
+"_audit_session_port"
+],
+"433": [
+"_pid_suspend"
+],
+"434": [
+"_pid_resume"
+],
+"435": [
+"_pid_hibernate"
+],
+"436": [
+"_pid_shutdown_sockets"
+],
+"438": [
+"___shared_region_map_and_slide_np"
+],
+"439": [
+"_kas_info"
+],
+"440": [
+"_memorystatus_control"
+],
+"441": [
+"___guarded_open_np"
+],
+"442": [
+"_guarded_close_np"
+],
+"443": [
+"_guarded_kqueue_np"
+],
+"444": [
+"_change_fdguard_np"
+],
+"445": [
+"_usrctl"
+],
+"446": [
+"_proc_rlimit_control"
+],
+"447": [
+"_connectx"
+],
+"448": [
+"_disconnectx"
+],
+"449": [
+"_peeloff"
+],
+"450": [
+"_socket_delegate"
+],
+"451": [
+"___telemetry"
+],
+"452": [
+"_proc_uuid_policy"
+],
+"453": [
+"_memorystatus_get_level"
+],
+"454": [
+"_system_override"
+],
+"455": [
+"_vfs_purge"
+],
+"456": [
+"___sfi_ctl"
+],
+"457": [
+"___sfi_pidctl"
+],
+"458": [
+"___coalition"
+],
+"459": [
+"___coalition_info"
+],
+"460": [
+"_necp_match_policy"
+],
+"461": [
+"_getattrlistbulk"
+],
+"462": [
+"_clonefileat"
+],
+"463": [
+"___openat"
+],
+"464": [
+"___openat_nocancel"
+],
+"465": [
+"___renameat"
+],
+"466": [
+"_faccessat"
+],
+"467": [
+"_fchmodat"
+],
+"468": [
+"_fchownat"
+],
+"470": [
+"_fstatat",
+"_fstatat64"
+],
+"471": [
+"_linkat"
+],
+"472": [
+"___unlinkat"
+],
+"473": [
+"_readlinkat"
+],
+"474": [
+"_symlinkat"
+],
+"475": [
+"_mkdirat"
+],
+"476": [
+"_getattrlistat"
+],
+"477": [
+"_proc_trace_log"
+],
+"478": [
+"___bsdthread_ctl"
+],
+"479": [
+"_openbyid_np"
+],
+"480": [
+"_recvmsg_x"
+],
+"481": [
+"_sendmsg_x"
+],
+"482": [
+"___thread_selfusage"
+],
+"483": [
+"___csrctl"
+],
+"484": [
+"___guarded_open_dprotected_np"
+],
+"485": [
+"_guarded_write_np"
+],
+"486": [
+"_guarded_pwrite_np"
+],
+"487": [
+"_guarded_writev_np"
+],
+"488": [
+"___renameatx_np"
+],
+"489": [
+"_mremap_encrypted"
+],
+"490": [
+"_netagent_trigger"
+],
+"491": [
+"___stack_snapshot_with_config"
+],
+"492": [
+"___microstackshot"
+],
+"493": [
+"_grab_pgo_data"
+],
+"494": [
+"___persona"
+],
+"496": [
+"___mach_eventlink_signal"
+],
+"497": [
+"___mach_eventlink_wait_until"
+],
+"498": [
+"___mach_eventlink_signal_wait_until"
+],
+"499": [
+"___work_interval_ctl"
+],
+"500": [
+"_getentropy"
+],
+"501": [
+"_necp_open"
+],
+"502": [
+"_necp_client_action"
+],
+"503": [
+"___nexus_open"
+],
+"504": [
+"___nexus_register"
+],
+"505": [
+"___nexus_deregister"
+],
+"506": [
+"___nexus_create"
+],
+"507": [
+"___nexus_destroy"
+],
+"508": [
+"___nexus_get_opt"
+],
+"509": [
+"___nexus_set_opt"
+],
+"510": [
+"___channel_open"
+],
+"511": [
+"___channel_get_info"
+],
+"512": [
+"___channel_sync"
+],
+"513": [
+"___channel_get_opt"
+],
+"514": [
+"___channel_set_opt"
+],
+"515": [
+"___ulock_wait"
+],
+"516": [
+"___ulock_wake"
+],
+"517": [
+"_fclonefileat"
+],
+"518": [
+"___fs_snapshot"
+],
+"520": [
+"___terminate_with_payload"
+],
+"521": [
+"___abort_with_payload"
+],
+"522": [
+"_necp_session_open"
+],
+"523": [
+"_necp_session_action"
+],
+"524": [
+"_setattrlistat"
+],
+"525": [
+"_net_qos_guideline"
+],
+"526": [
+"_fmount"
+],
+"527": [
+"_ntp_adjtime"
+],
+"528": [
+"_ntp_gettime"
+],
+"529": [
+"_os_fault_with_payload"
+],
+"530": [
+"___kqueue_workloop_ctl"
+],
+"531": [
+"___mach_bridge_remote_time"
+],
+"532": [
+"___coalition_ledger"
+],
+"533": [
+"___log_data"
+],
+"534": [
+"___memorystatus_available_memory"
+],
+"536": [
+"___shared_region_map_and_slide_2_np"
+],
+"537": [
+"_pivot_root"
+],
+"538": [
+"_task_inspect_for_pid"
+],
+"539": [
+"_task_read_for_pid"
+],
+"540": [
+"_preadv"
+],
+"541": [
+"_pwritev"
+],
+"542": [
+"_preadv$NOCANCEL",
+"___preadv_nocancel"
+],
+"543": [
+"_pwritev$NOCANCEL",
+"___pwritev_nocancel"
+],
+"544": [
+"___ulock_wait2"
+],
+"545": [
+"___proc_info_extended_id"
+]
+}

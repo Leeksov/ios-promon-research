@@ -1,0 +1,6603 @@
+{
+ "generated_by": "research/rasp-integrity/scripts/build_integrity.py",
+ "samples": {
+  "laserx": {
+   "app": "Brawl Stars 70.888",
+   "dylib_uuid": "E3027A77-7839-3465-BB83-8328DA7031A3",
+   "text_section": [
+    "0x6340",
+    "0x8cabf0"
+   ],
+   "ostekake": {
+    "addr": "0x9abfb0",
+    "bytes": "01080101030000010000000000000000"
+   },
+   "text_xxh64": {
+    "hash_entry": "0x1c0660",
+    "range": [
+     "0x6340",
+     "0x8cabf0"
+    ],
+    "n_checks": 16,
+    "n_distinct": 12,
+    "all_verified": true,
+    "checks": [
+     {
+      "site": "0x126698",
+      "function": "0x1254e0",
+      "slot": "0x995f00",
+      "key_fn": "0x4d95cc",
+      "key": "0x149a5ad7",
+      "descriptor": "0x995ec8",
+      "seed": "0xe4e51d4688ec3c9f",
+      "expected": "0x27b484a8357ac9c2",
+      "verified": true
+     },
+     {
+      "site": "0x126aa0",
+      "function": "0x1254e0",
+      "slot": "0x995f00",
+      "key_fn": "0x4d95cc",
+      "key": "0x149a5ad7",
+      "descriptor": "0x995ec8",
+      "seed": "0xe4e51d4688ec3c9f",
+      "expected": "0x27b484a8357ac9c2",
+      "verified": true
+     },
+     {
+      "site": "0x1272ec",
+      "function": "0x126e10",
+      "slot": "0x995f40",
+      "key_fn": "0x4d9680",
+      "key": "0x5a09fc0",
+      "descriptor": "0x995f08",
+      "seed": "0x3ebb681c2ca248a9",
+      "expected": "0x28d827003c5f09d5",
+      "verified": true
+     },
+     {
+      "site": "0x128f5c",
+      "function": "0x127dc0",
+      "slot": "0x995f90",
+      "key_fn": "0x4da6ac",
+      "key": "0x322d4474",
+      "descriptor": "0x995f58",
+      "seed": "0x6a47cb966ca9d48a",
+      "expected": "0xdfdefcfd6967594d",
+      "verified": true
+     },
+     {
+      "site": "0x13144c",
+      "function": "0x12f280",
+      "slot": "0x996010",
+      "key_fn": "0x4daa30",
+      "key": "0x3729e9d",
+      "descriptor": "0x995fd8",
+      "seed": "0x6f4dddda9ee45cce",
+      "expected": "0x921940590322b3d7",
+      "verified": true
+     },
+     {
+      "site": "0x131ce4",
+      "function": "0x131a58",
+      "slot": "0x996060",
+      "key_fn": "0x4daf1c",
+      "key": "0x7f27850",
+      "descriptor": "0x996028",
+      "seed": "0x716c288c72c21128",
+      "expected": "0x10f602e20b3ee7c7",
+      "verified": true
+     },
+     {
+      "site": "0x132698",
+      "function": "0x1324e4",
+      "slot": "0x995ec0",
+      "key_fn": "0x4d9464",
+      "key": "0xafcd4b1",
+      "descriptor": "0x995e88",
+      "seed": "0x318b11526554ab8e",
+      "expected": "0xa366718102cb5c7f",
+      "verified": true
+     },
+     {
+      "site": "0x136310",
+      "function": "0x135c20",
+      "slot": "0x995fd0",
+      "key_fn": "0x4da760",
+      "key": "0x1654369e",
+      "descriptor": "0x995f98",
+      "seed": "0x7f2a6872d8441b3a",
+      "expected": "0xafa50c7831da4250",
+      "verified": true
+     },
+     {
+      "site": "0x1364ec",
+      "function": "0x135c20",
+      "slot": "0x995fd0",
+      "key_fn": "0x4da760",
+      "key": "0x1654369e",
+      "descriptor": "0x995f98",
+      "seed": "0x7f2a6872d8441b3a",
+      "expected": "0xafa50c7831da4250",
+      "verified": true
+     },
+     {
+      "site": "0x386e10",
+      "function": "0x386ae4",
+      "slot": "0x99b710",
+      "key_fn": "0x4f1744",
+      "key": "0x206b65bb",
+      "descriptor": "0x99b6d8",
+      "seed": "0x35cadfe554f90947",
+      "expected": "0x2353f5f8781838e3",
+      "verified": true
+     },
+     {
+      "site": "0x38c508",
+      "function": "0x38c13c",
+      "slot": "0x99b620",
+      "key_fn": "0x4eee7c",
+      "key": "0x2b28320f",
+      "descriptor": "0x99b5b0",
+      "seed": "0xbc31b1dca6862ff7",
+      "expected": "0x6fdc6eaf322aa3ca",
+      "verified": true
+     },
+     {
+      "site": "0x39078c",
+      "function": "0x38d468",
+      "slot": "0x99b6a8",
+      "key_fn": "0x4efdf4",
+      "key": "0xdafb42d",
+      "descriptor": "0x99b670",
+      "seed": "0x386a26273ac86110",
+      "expected": "0x678919bb2d359eb7",
+      "verified": true
+     },
+     {
+      "site": "0x39423c",
+      "function": "0x38d468",
+      "slot": "0x99b6a8",
+      "key_fn": "0x4efdf4",
+      "key": "0xdafb42d",
+      "descriptor": "0x99b670",
+      "seed": "0x386a26273ac86110",
+      "expected": "0x678919bb2d359eb7",
+      "verified": true
+     },
+     {
+      "site": "0x3a8f50",
+      "function": "0x3a8c5c",
+      "slot": "0x99b7f8",
+      "key_fn": "0x55709c",
+      "key": "0x1997181",
+      "descriptor": "0x99b7c0",
+      "seed": "0x6519fd4fbd22746f",
+      "expected": "0x855990817ed77e31",
+      "verified": true
+     },
+     {
+      "site": "0x3a934c",
+      "function": "0x3a8c5c",
+      "slot": "0x99b7f8",
+      "key_fn": "0x55709c",
+      "key": "0x1997181",
+      "descriptor": "0x99b7c0",
+      "seed": "0x6519fd4fbd22746f",
+      "expected": "0x855990817ed77e31",
+      "verified": true
+     },
+     {
+      "site": "0x5f6828",
+      "function": "0x5f5bc8",
+      "slot": "0x9a8c90",
+      "key_fn": "0x1f3688",
+      "key": "0x8c322d0",
+      "descriptor": "0x9a8c58",
+      "seed": "0x93f869a25e27ccf3",
+      "expected": "0xe0d7a22c910b5774",
+      "verified": true
+     }
+    ]
+   },
+   "encrypted_direct_calls": [
+    {
+     "site": "0x126828",
+     "function": "0x1254e0",
+     "slot": "0x995c90",
+     "key_fn": "0x4d9518",
+     "key": "0x1f678a66",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x127264",
+     "function": "0x126e10",
+     "slot": "0x995c90",
+     "key_fn": "0x4d9518",
+     "key": "0x1f678a66",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x12fbac",
+     "function": "0x12f280",
+     "slot": "0x996020",
+     "key_fn": "0x4dad00",
+     "key": "0x2fa5ea9a",
+     "target": "0x12ef6c"
+    },
+    {
+     "site": "0x12fd18",
+     "function": "0x12f280",
+     "slot": "0x995c90",
+     "key_fn": "0x4d9518",
+     "key": "0x1f678a66",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x12fd90",
+     "function": "0x12f280",
+     "slot": "0x995c98",
+     "key_fn": "0x4da97c",
+     "key": "0x367bacd2",
+     "target": "0x124b44"
+    },
+    {
+     "site": "0x130208",
+     "function": "0x12f280",
+     "slot": "0x995e70",
+     "key_fn": "0x4dae68",
+     "key": "0x28dd8d1a",
+     "target": "0x672d5c"
+    },
+    {
+     "site": "0x130594",
+     "function": "0x12f280",
+     "slot": "0x996018",
+     "key_fn": "0x4dac4c",
+     "key": "0xd41e9fa",
+     "target": "0x127dbc"
+    },
+    {
+     "site": "0x130764",
+     "function": "0x12f280",
+     "slot": "0x996020",
+     "key_fn": "0x4dad00",
+     "key": "0x2fa5ea9a",
+     "target": "0x12ef6c"
+    },
+    {
+     "site": "0x130d10",
+     "function": "0x12f280",
+     "slot": "0x995c98",
+     "key_fn": "0x4da97c",
+     "key": "0x367bacd2",
+     "target": "0x124b44"
+    },
+    {
+     "site": "0x1316ac",
+     "function": "0x13167c",
+     "slot": "0x995c90",
+     "key_fn": "0x4d9518",
+     "key": "0x1f678a66",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x131970",
+     "function": "0x131708",
+     "slot": "0x996070",
+     "key_fn": "0x4dafd0",
+     "key": "0x240eadfe",
+     "target": "0x13167c"
+    },
+    {
+     "site": "0x1319c0",
+     "function": "0x131708",
+     "slot": "0x996068",
+     "key_fn": "0x4db084",
+     "key": "0x247676ea",
+     "target": "0x12f27c"
+    },
+    {
+     "site": "0x132610",
+     "function": "0x1324e4",
+     "slot": "0x995c90",
+     "key_fn": "0x4d93b0",
+     "key": "0x1f678a66",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x1328b0",
+     "function": "0x1324e4",
+     "slot": "0x995c90",
+     "key_fn": "0x4d9518",
+     "key": "0x1f678a66",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x1328f4",
+     "function": "0x1324e4",
+     "slot": "0x995c90",
+     "key_fn": "0x4d9518",
+     "key": "0x1f678a66",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x135e60",
+     "function": "0x135c20",
+     "slot": "0x995c90",
+     "key_fn": "0x4d9518",
+     "key": "0x1f678a66",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x379858",
+     "function": "0x379848",
+     "slot": "0x99b2b8",
+     "key_fn": "0x6614b4",
+     "key": "0xce3e888",
+     "target": "0x3793d8"
+    },
+    {
+     "site": "0x3798e8",
+     "function": "0x3798d8",
+     "slot": "0x99b2b8",
+     "key_fn": "0x6614b4",
+     "key": "0xce3e888",
+     "target": "0x3793d8"
+    },
+    {
+     "site": "0x379978",
+     "function": "0x379968",
+     "slot": "0x99b2b8",
+     "key_fn": "0x6614b4",
+     "key": "0xce3e888",
+     "target": "0x3793d8"
+    },
+    {
+     "site": "0x379a08",
+     "function": "0x3799e8",
+     "slot": "0x99b2b8",
+     "key_fn": "0x6614b4",
+     "key": "0xce3e888",
+     "target": "0x3793d8"
+    },
+    {
+     "site": "0x383f04",
+     "function": "0x383750",
+     "slot": "0x99b390",
+     "key_fn": "0x4f10f0",
+     "key": "0x2506adea",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x3859dc",
+     "function": "0x383750",
+     "slot": "0x99b390",
+     "key_fn": "0x4f10f0",
+     "key": "0x2506adea",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x386668",
+     "function": "0x385e00",
+     "slot": "0x99b390",
+     "key_fn": "0x4f10f0",
+     "key": "0x2506adea",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x3868b8",
+     "function": "0x385e00",
+     "slot": "0x99b390",
+     "key_fn": "0x4f10f0",
+     "key": "0x2506adea",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x3872c8",
+     "function": "0x386ae4",
+     "slot": "0x99b390",
+     "key_fn": "0x4f10f0",
+     "key": "0x2506adea",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x395600",
+     "function": "0x3953f8",
+     "slot": "0x99b390",
+     "key_fn": "0x4f10f0",
+     "key": "0x2506adea",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x395654",
+     "function": "0x3953f8",
+     "slot": "0x99b390",
+     "key_fn": "0x4f10f0",
+     "key": "0x2506adea",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x39571c",
+     "function": "0x395708",
+     "slot": "0x99b6b8",
+     "key_fn": "0x4f11a4",
+     "key": "0x2e50c5ba",
+     "target": "0x3953f4"
+    },
+    {
+     "site": "0x410e68",
+     "function": "0x410c60",
+     "slot": "0x99be00",
+     "key_fn": "0x39ea44",
+     "key": "0x213b5744",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x411010",
+     "function": "0x410f9c",
+     "slot": "0x99be00",
+     "key_fn": "0x39ea44",
+     "key": "0x213b5744",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x5f6294",
+     "function": "0x5f5bc8",
+     "slot": "0x9a8c28",
+     "key_fn": "0x1f373c",
+     "key": "0x363c3ec0",
+     "target": "0x5f3e80"
+    },
+    {
+     "site": "0x5f69f8",
+     "function": "0x5f6970",
+     "slot": "0x9a8ca0",
+     "key_fn": "0x1f3ac0",
+     "key": "0x21d463b6",
+     "target": "0x5f49c8"
+    },
+    {
+     "site": "0x5f6a34",
+     "function": "0x5f6970",
+     "slot": "0x9a8c98",
+     "key_fn": "0x1f3b74",
+     "key": "0x1772eec8",
+     "target": "0x5f5bc4"
+    },
+    {
+     "site": "0x605704",
+     "function": "0x6049d8",
+     "slot": "0x9a8d10",
+     "key_fn": "0x887158",
+     "key": "0x2eeb6956",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x60573c",
+     "function": "0x6049d8",
+     "slot": "0x9a8d18",
+     "key_fn": "0x88801c",
+     "key": "0x10783c3c",
+     "target": "0x3334d0"
+    },
+    {
+     "site": "0x605850",
+     "function": "0x605824",
+     "slot": "0x9a8d20",
+     "key_fn": "0x8880d0",
+     "key": "0x3d659c54",
+     "target": "0x605690"
+    },
+    {
+     "site": "0x6063a8",
+     "function": "0x606394",
+     "slot": "0x9a8d20",
+     "key_fn": "0x8880d0",
+     "key": "0x3d659c54",
+     "target": "0x605690"
+    },
+    {
+     "site": "0x607c28",
+     "function": "0x607c18",
+     "slot": "0x9a8d10",
+     "key_fn": "0x887158",
+     "key": "0x2eeb6956",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x6080e0",
+     "function": "0x6080c0",
+     "slot": "0x9a8d10",
+     "key_fn": "0x887158",
+     "key": "0x2eeb6956",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x608200",
+     "function": "0x6081f0",
+     "slot": "0x9a8d10",
+     "key_fn": "0x887158",
+     "key": "0x2eeb6956",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x77f1e4",
+     "function": "0x77f194",
+     "slot": "0x9a9840",
+     "key_fn": "0x3413c8",
+     "key": "0x30915d4e",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x818848",
+     "function": "0x8184a8",
+     "slot": "0x9ab2e8",
+     "key_fn": "0x649c44",
+     "key": "0x1533e766",
+     "target": "0x77e008"
+    },
+    {
+     "site": "0x845630",
+     "function": "0x8455f0",
+     "slot": "0x9ab7c8",
+     "key_fn": "0x5363cc",
+     "key": "0x32a5d11a",
+     "target": "0x77e008"
+    }
+   ],
+   "other_encrypted_descriptors": [
+    {
+     "site": "0x344c8c",
+     "function": "0x344458",
+     "slot": "0x99b060",
+     "descriptor": "0x9b0108"
+    },
+    {
+     "site": "0x34523c",
+     "function": "0x344458",
+     "slot": "0x99b060",
+     "descriptor": "0x9b0108"
+    },
+    {
+     "site": "0x3456a0",
+     "function": "0x345548",
+     "slot": "0x99b060",
+     "descriptor": "0x9b0108"
+    },
+    {
+     "site": "0x38675c",
+     "function": "0x385e00",
+     "slot": "0x99b5a8",
+     "descriptor": "0x99b5a0"
+    },
+    {
+     "site": "0x38c6f0",
+     "function": "0x38c13c",
+     "slot": "0x99b5a8",
+     "descriptor": "0x99b5a0"
+    }
+   ],
+   "bi_txt": {
+    "sample": "laserx",
+    "cipher": {
+     "keyfn": "0x2c81c4",
+     "noncefn": "0x2c8278",
+     "initfn": "0x5feb88",
+     "xorfn": "0x5fefb4",
+     "bi_ctor_callsite": "0x3b0198",
+     "key": "77a31bcf49868322bf5c8d37b424d1bcabf689d50f44fd09e6f9f1d32da24434",
+     "nonce": "a4610ee8994a04ea",
+     "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+    },
+    "header": {
+     "magic": "BI1\\n",
+     "nA": 1,
+     "nB": 2
+    },
+    "A_records": [
+     {
+      "type": 4,
+      "file_off": 79432,
+      "size": 29,
+      "hex": "010000000816529ff36e864ccb8e4a31d0ed5fec8c004b000001000000"
+     }
+    ],
+    "images": [
+     {
+      "uuid": "E3027A77-7839-3465-BB83-8328DA7031A3",
+      "image": "dylib",
+      "records": [
+       {
+        "type": 6,
+        "file_off": 104,
+        "size": 9355,
+        "count": 364,
+        "verified_against_dylib_binds": 364,
+        "first": [
+         [
+          "0x968000",
+          "_CFBundleGetInfoDictionary"
+         ],
+         [
+          "0x968008",
+          "_CFBundleGetMainBundle"
+         ],
+         [
+          "0x968010",
+          "_CFBundleGetValueForInfoDictionaryKey"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "uuid": "16529FF3-6E86-4CCB-8E4A-31D0ED5FEC8C",
+      "image": "main_executable",
+      "records": [
+       {
+        "type": 2,
+        "file_off": 9459,
+        "size": 69973,
+        "count": 1412,
+        "parsed_bytes": 69973,
+        "slots_zero_in_exe": 1412,
+        "sections": {
+         "__got": 1412
+        },
+        "top_libraries": [
+         [
+          "/usr/lib/libSystem.B.dylib",
+          335
+         ],
+         [
+          "/usr/lib/swift/libswiftCore.dylib",
+          281
+         ],
+         [
+          "/usr/lib/swift/libswiftFoundation.dylib",
+          179
+         ],
+         [
+          "/usr/lib/libc++.1.dylib",
+          165
+         ],
+         [
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          64
+         ],
+         [
+          "/usr/lib/libobjc.A.dylib",
+          61
+         ]
+        ],
+        "first": [
+         [
+          "0x1010bc4e8",
+          2,
+          0,
+          "_$sS2SycfC"
+         ],
+         [
+          "0x1010bc4f0",
+          2,
+          0,
+          "_$sSD11descriptionSSvg"
+         ],
+         [
+          "0x1010bc4f8",
+          2,
+          0,
+          "_$sSD15minimumCapacitySDyxq_GSi_tcfC"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "private_import_table": {
+    "setup": "0x2def6c",
+    "resolver": "0x1c6ca4",
+    "syscall_ptr": "0x9b0108",
+    "see": "research/crypto/REPORT.md, research/crypto/imports_laserx.json"
+   },
+   "functions": {
+    "objc_trampolines": {
+     "0x333f28": [
+      "/usr/lib/libobjc-trampolines.dylib"
+     ]
+    },
+    "text_names": {
+     "0x152680": [
+      "__TEXT",
+      "__text"
+     ],
+     "0x344458": [
+      "__TEXT",
+      "__text"
+     ]
+    },
+    "whitelist": {
+     "0x5e71bc": [
+      "whitelist",
+      "whitelist-anyroot"
+     ]
+    },
+    "dsc_path": {
+     "0x764cfc": [
+      "/System/Library/Caches/com.apple.dyld/dyld_share",
+      "/System/Library/dyld/dyld_shared_cache_%s"
+     ]
+    },
+    "self_image_ostekake": {
+     "0x764f4c": [
+      "__ostekake"
+     ]
+    },
+    "syscall_gadget": {
+     "0x7e130": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ],
+     "0x344458": [
+      "/usr/lib/system/libsystem_kernel.dylib",
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x345548": [
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x3a6f7c": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ]
+    },
+    "config_files": {
+     "0x3afc34": [
+      "%s/%s.txt"
+     ],
+     "0x410c60": [
+      "/config-encrypt.txt"
+     ]
+    },
+    "codesign_allocate": {
+     "0x4c6c54": [
+      "/usr/bin/codesign_allocate"
+     ]
+    },
+    "dopamine_dyld": {
+     "0x4c9a48": [
+      "__ZN5dyld413ProcessConfig8Security7getAMFIERKNS0",
+      "antihook_stub_q"
+     ]
+    },
+    "dyld_env": {
+     "0x32c970": [
+      "DYLD_IMAGE_SUFFIX"
+     ],
+     "0x32eb50": [
+      "DYLD_LIBRARY_PATH"
+     ]
+    },
+    "dyld4_internals": {
+     "0x7e130": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x15cc1c": [
+      "/usr/lib/system/libdyld.dylib",
+      "__dyld4"
+     ],
+     "0x163070": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x163ad8": [
+      "__objc_nlcatlist",
+      "__objc_nlclslist"
+     ]
+    },
+    "codesign_cert": {
+     "0x3540bc": [
+      "Apple iPhone Certification Authority",
+      "Apple iPhone OS Application Signing"
+     ]
+    },
+    "bi_store_ctor": {
+     "0x3afe8c": [
+      "bi"
+     ],
+     "0x3b00f8": [
+      "bi"
+     ],
+     "0x3b0164": [
+      "bi"
+     ]
+    },
+    "bi_parser": {
+     "0x3b0284": [
+      "BI1\n"
+     ]
+    },
+    "hook_framework_names": {
+     "0x8745bc": [
+      "FridaAgent",
+      "MSHookFunction",
+      "MobileSubstrate",
+      "SubHookFunction",
+      "SubstrateLoader",
+      "systemhook"
+     ]
+    },
+    "sysfunc_dladdr_check": {
+     "0x1e2b94": [
+      "SecKeyVerifySignature",
+      "_dyld_get_image_header",
+      "_dyld_register_func_for_add_image",
+      "dladdr",
+      "dlsym",
+      "ptrace",
+      "vm_region_64"
+     ]
+    },
+    "report_selectors": {
+     "0x3d7644": [
+      "systemIntegrityProtectionStatus:"
+     ],
+     "0x3d7760": [
+      "repackagingStatus:"
+     ],
+     "0x3d7934": [
+      "hookingFrameworksDetected"
+     ]
+    },
+    "dyld_stub_binder": {
+     "0x878ef4": [
+      "dyld_stub_binder"
+     ]
+    },
+    "stub_library": {
+     "0x842f74": [
+      "bool* IsStubLibrary"
+     ]
+    },
+    "shhash": {
+     "0x6049d8": [
+      "&shhash="
+     ]
+    },
+    "mig_vm_protect": {
+     "0xaaf38": [
+      "mig_id_vm_protect_4802"
+     ],
+     "0x30e65c": [
+      "mig_id_vm_protect_4802"
+     ]
+    },
+    "xxhash_impl": {
+     "0x1be820": [
+      "xxh64_P5"
+     ],
+     "0x1bfc08": [
+      "xxh64_P5"
+     ]
+    },
+    "mig_vm_write": {
+     "0x357aac": [
+      "mig_id_vm_write_4806"
+     ]
+    },
+    "objc_imp_dladdr_check": {
+     "0x2018e4": [
+      "method_getImplementation+dladdr"
+     ]
+    },
+    "objc_imp_lookup": {
+     "0x14742c": [
+      "method_getImplementation"
+     ],
+     "0x200b98": [
+      "method_getImplementation"
+     ],
+     "0x200c88": [
+      "method_getImplementation"
+     ],
+     "0x203b80": [
+      "method_getImplementation"
+     ],
+     "0x2051a4": [
+      "method_getImplementation"
+     ]
+    },
+    "vm_exec_region_scanner": {
+     "0x3342e4": [
+      "vm_region_64+dladdr"
+     ]
+    },
+    "vm_region_64_user": {
+     "0x4c8924": [
+      "vm_region_64"
+     ]
+    },
+    "vm_region_recurse_user": {
+     "0x3a061c": [
+      "vm_region_recurse_64"
+     ],
+     "0x7637a8": [
+      "vm_region_recurse_64"
+     ],
+     "0x76b3a4": [
+      "vm_region_recurse_64"
+     ]
+    },
+    "objc_swizzle_installer": {
+     "0x202e60": [
+      "method_exchangeImplementations"
+     ]
+    },
+    "private_import_setup": {
+     "0x2def6c": [
+      "resolver=0x1c6ca4"
+     ]
+    }
+   }
+  },
+  "scrollx": {
+   "app": "Clash Royale 17.456.261206",
+   "dylib_uuid": "7CB8408E-3F59-3176-95FF-EE48002ACB27",
+   "text_section": [
+    "0x7c80",
+    "0x9611e4"
+   ],
+   "ostekake": {
+    "addr": "0xa43fb0",
+    "bytes": "01080102030000010000000000000000"
+   },
+   "text_xxh64": {
+    "hash_entry": "0x1234d8",
+    "range": [
+     "0x7c80",
+     "0x9611e4"
+    ],
+    "n_checks": 15,
+    "n_distinct": 12,
+    "all_verified": true,
+    "checks": [
+     {
+      "site": "0x55d1a8",
+      "function": "0x55d0c8",
+      "slot": "0xa3ca30",
+      "key_fn": "0x3ade44",
+      "key": "0x1e28974e",
+      "descriptor": "0xa3c9f8",
+      "seed": "0xa8f8d55339a028e1",
+      "expected": "0x25ac0b7e00f135de",
+      "verified": true
+     },
+     {
+      "site": "0x561f54",
+      "function": "0x561c08",
+      "slot": "0xa3c940",
+      "key_fn": "0x3ab57c",
+      "key": "0x2010c58b",
+      "descriptor": "0xa3c8d0",
+      "seed": "0xe22f8b47418f4b79",
+      "expected": "0xa8799bb37129c82b",
+      "verified": true
+     },
+     {
+      "site": "0x5623c0",
+      "function": "0x561c08",
+      "slot": "0xa3c940",
+      "key_fn": "0x3ab57c",
+      "key": "0x2010c58b",
+      "descriptor": "0xa3c8d0",
+      "seed": "0xe22f8b47418f4b79",
+      "expected": "0xa8799bb37129c82b",
+      "verified": true
+     },
+     {
+      "site": "0x569458",
+      "function": "0x563bbc",
+      "slot": "0xa3c9c8",
+      "key_fn": "0x3ac4f4",
+      "key": "0x25a6b2f4",
+      "descriptor": "0xa3c990",
+      "seed": "0x4ee8c1c34c77b810",
+      "expected": "0x1cdc63839b531df5",
+      "verified": true
+     },
+     {
+      "site": "0x8b3100",
+      "function": "0x8b2e30",
+      "slot": "0xa3ff20",
+      "key_fn": "0x40bcfc",
+      "key": "0x3e4d0354",
+      "descriptor": "0xa3fee8",
+      "seed": "0x59afcfc4e9aee51a",
+      "expected": "0xfb4c55c701b56218",
+      "verified": true
+     },
+     {
+      "site": "0x8b46ac",
+      "function": "0x8b3da4",
+      "slot": "0xa3ff60",
+      "key_fn": "0x40bdb0",
+      "key": "0x5f2a9ab",
+      "descriptor": "0xa3ff28",
+      "seed": "0x8e2f525d1d64b459",
+      "expected": "0x17821c7ba5c87584",
+      "verified": true
+     },
+     {
+      "site": "0x8b5c70",
+      "function": "0x8b4880",
+      "slot": "0xa3ffb0",
+      "key_fn": "0x40cddc",
+      "key": "0x384c5de6",
+      "descriptor": "0xa3ff78",
+      "seed": "0x19b13087354feb0a",
+      "expected": "0x30490102c4801485",
+      "verified": true
+     },
+     {
+      "site": "0x8bce88",
+      "function": "0x8bb2f8",
+      "slot": "0xa40030",
+      "key_fn": "0x40d160",
+      "key": "0x30044085",
+      "descriptor": "0xa3fff8",
+      "seed": "0xe0348834518cf4c3",
+      "expected": "0xa91a7c9a528d881d",
+      "verified": true
+     },
+     {
+      "site": "0x8bd22c",
+      "function": "0x8bb2f8",
+      "slot": "0xa40030",
+      "key_fn": "0x40d160",
+      "key": "0x30044085",
+      "descriptor": "0xa3fff8",
+      "seed": "0xe0348834518cf4c3",
+      "expected": "0xa91a7c9a528d881d",
+      "verified": true
+     },
+     {
+      "site": "0x8bdab4",
+      "function": "0x8bd714",
+      "slot": "0xa40080",
+      "key_fn": "0x40d64c",
+      "key": "0x14d5cb68",
+      "descriptor": "0xa40048",
+      "seed": "0x11de558329731a9b",
+      "expected": "0x9486486f6692de73",
+      "verified": true
+     },
+     {
+      "site": "0x8bea18",
+      "function": "0x8be614",
+      "slot": "0xa3fee0",
+      "key_fn": "0x40bb94",
+      "key": "0x16e28eb2",
+      "descriptor": "0xa3fea8",
+      "seed": "0x4b63169d51544ed9",
+      "expected": "0x6078dc815b8daba1",
+      "verified": true
+     },
+     {
+      "site": "0x8c079c",
+      "function": "0x8c04cc",
+      "slot": "0xa3fff0",
+      "key_fn": "0x40ce90",
+      "key": "0x72be8c",
+      "descriptor": "0xa3ffb8",
+      "seed": "0x925693add4ad98f7",
+      "expected": "0xd6dcc246ca9ef693",
+      "verified": true
+     },
+     {
+      "site": "0x8ff2e4",
+      "function": "0x8fe4dc",
+      "slot": "0xa42c70",
+      "key_fn": "0x73020c",
+      "key": "0x197e33f2",
+      "descriptor": "0xa42c38",
+      "seed": "0x797dcfde63b55402",
+      "expected": "0xff1b1139f19bfe09",
+      "verified": true
+     },
+     {
+      "site": "0x8ff54c",
+      "function": "0x8fe4dc",
+      "slot": "0xa42c70",
+      "key_fn": "0x73020c",
+      "key": "0x197e33f2",
+      "descriptor": "0xa42c38",
+      "seed": "0x797dcfde63b55402",
+      "expected": "0xff1b1139f19bfe09",
+      "verified": true
+     },
+     {
+      "site": "0x902658",
+      "function": "0x9024ec",
+      "slot": "0xa42cc0",
+      "key_fn": "0x6d08d8",
+      "key": "0x2f74ea71",
+      "descriptor": "0xa42c88",
+      "seed": "0x8caf95665126936c",
+      "expected": "0x3e4fcacfe7544e86",
+      "verified": true
+     }
+    ]
+   },
+   "encrypted_direct_calls": [
+    {
+     "site": "0x55c298",
+     "function": "0x55b248",
+     "slot": "0xa3c6b0",
+     "key_fn": "0x3ad7f0",
+     "key": "0x164bb306",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x55c9d4",
+     "function": "0x55c4f4",
+     "slot": "0xa3c6b0",
+     "key_fn": "0x3ad7f0",
+     "key": "0x164bb306",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x55d51c",
+     "function": "0x55d0c8",
+     "slot": "0xa3c6b0",
+     "key_fn": "0x3ad7f0",
+     "key": "0x164bb306",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x56bc50",
+     "function": "0x56bb3c",
+     "slot": "0xa3c6b0",
+     "key_fn": "0x3ad7f0",
+     "key": "0x164bb306",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x56bdd4",
+     "function": "0x56bdc0",
+     "slot": "0xa3c9d8",
+     "key_fn": "0x3ad8a4",
+     "key": "0x3609a404",
+     "target": "0x56bb3c"
+    },
+    {
+     "site": "0x6e6280",
+     "function": "0x6e5554",
+     "slot": "0xa3e798",
+     "key_fn": "0x7d91cc",
+     "key": "0x2069d5fc",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x6e62b8",
+     "function": "0x6e5554",
+     "slot": "0xa3e7a0",
+     "key_fn": "0x7da090",
+     "key": "0x17b33974",
+     "target": "0x742b64"
+    },
+    {
+     "site": "0x6e63cc",
+     "function": "0x6e63a0",
+     "slot": "0xa3e7a8",
+     "key_fn": "0x7da144",
+     "key": "0x33b8bcc0",
+     "target": "0x6e620c"
+    },
+    {
+     "site": "0x6e6f24",
+     "function": "0x6e6f10",
+     "slot": "0xa3e7a8",
+     "key_fn": "0x7da144",
+     "key": "0x33b8bcc0",
+     "target": "0x6e620c"
+    },
+    {
+     "site": "0x6e8828",
+     "function": "0x6e8818",
+     "slot": "0xa3e798",
+     "key_fn": "0x7d91cc",
+     "key": "0x2069d5fc",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x6e8ce0",
+     "function": "0x6e8cc0",
+     "slot": "0xa3e798",
+     "key_fn": "0x7d91cc",
+     "key": "0x2069d5fc",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x6e8e00",
+     "function": "0x6e8df0",
+     "slot": "0xa3e798",
+     "key_fn": "0x7d91cc",
+     "key": "0x2069d5fc",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x710d34",
+     "function": "0x70fcc8",
+     "slot": "0xa3ec08",
+     "key_fn": "0x1832cc",
+     "key": "0x2daf3b8e",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x73d7c0",
+     "function": "0x73d780",
+     "slot": "0xa3ede8",
+     "key_fn": "0x8980e4",
+     "key": "0x3eb8b2dc",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x845cfc",
+     "function": "0x845cec",
+     "slot": "0xa3eec8",
+     "key_fn": "0x164470",
+     "key": "0x7f679d2",
+     "target": "0x84587c"
+    },
+    {
+     "site": "0x845d8c",
+     "function": "0x845d7c",
+     "slot": "0xa3eec8",
+     "key_fn": "0x164470",
+     "key": "0x7f679d2",
+     "target": "0x84587c"
+    },
+    {
+     "site": "0x845e1c",
+     "function": "0x845e0c",
+     "slot": "0xa3eec8",
+     "key_fn": "0x164470",
+     "key": "0x7f679d2",
+     "target": "0x84587c"
+    },
+    {
+     "site": "0x845eac",
+     "function": "0x845e8c",
+     "slot": "0xa3eec8",
+     "key_fn": "0x164470",
+     "key": "0x7f679d2",
+     "target": "0x84587c"
+    },
+    {
+     "site": "0x8b3a24",
+     "function": "0x8b2e30",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8b3afc",
+     "function": "0x8b2e30",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8b3fb0",
+     "function": "0x8b3da4",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8bb8dc",
+     "function": "0x8bb2f8",
+     "slot": "0xa40040",
+     "key_fn": "0x40d430",
+     "key": "0x1e21d0e8",
+     "target": "0x8bb108"
+    },
+    {
+     "site": "0x8bba7c",
+     "function": "0x8bb2f8",
+     "slot": "0xa3fe90",
+     "key_fn": "0x40d598",
+     "key": "0x218b909e",
+     "target": "0x1e121c"
+    },
+    {
+     "site": "0x8bbb74",
+     "function": "0x8bb2f8",
+     "slot": "0xa40040",
+     "key_fn": "0x40d430",
+     "key": "0x1e21d0e8",
+     "target": "0x8bb108"
+    },
+    {
+     "site": "0x8bbbe4",
+     "function": "0x8bb2f8",
+     "slot": "0xa3fcb8",
+     "key_fn": "0x40d0ac",
+     "key": "0x3e8ba538",
+     "target": "0x8b2030"
+    },
+    {
+     "site": "0x8bc004",
+     "function": "0x8bb2f8",
+     "slot": "0xa40038",
+     "key_fn": "0x40d37c",
+     "key": "0x67bba1c",
+     "target": "0x8b487c"
+    },
+    {
+     "site": "0x8bc254",
+     "function": "0x8bb2f8",
+     "slot": "0xa3fe90",
+     "key_fn": "0x40d598",
+     "key": "0x218b909e",
+     "target": "0x1e121c"
+    },
+    {
+     "site": "0x8bc4a0",
+     "function": "0x8bb2f8",
+     "slot": "0xa3fcb8",
+     "key_fn": "0x40d0ac",
+     "key": "0x3e8ba538",
+     "target": "0x8b2030"
+    },
+    {
+     "site": "0x8bc4f4",
+     "function": "0x8bb2f8",
+     "slot": "0xa3fcb8",
+     "key_fn": "0x40d0ac",
+     "key": "0x3e8ba538",
+     "target": "0x8b2030"
+    },
+    {
+     "site": "0x8bc548",
+     "function": "0x8bb2f8",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8bcfdc",
+     "function": "0x8bb2f8",
+     "slot": "0xa3fcb8",
+     "key_fn": "0x40d0ac",
+     "key": "0x3e8ba538",
+     "target": "0x8b2030"
+    },
+    {
+     "site": "0x8bd40c",
+     "function": "0x8bd374",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8bd48c",
+     "function": "0x8bd374",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8bd67c",
+     "function": "0x8bd568",
+     "slot": "0xa40090",
+     "key_fn": "0x40d700",
+     "key": "0xa4e3864",
+     "target": "0x8bd370"
+    },
+    {
+     "site": "0x8bd6b8",
+     "function": "0x8bd568",
+     "slot": "0xa40088",
+     "key_fn": "0x40d7b4",
+     "key": "0x13307ef8",
+     "target": "0x8bb2f4"
+    },
+    {
+     "site": "0x8bdc64",
+     "function": "0x8bdc48",
+     "slot": "0xa40098",
+     "key_fn": "0x40d868",
+     "key": "0x73de34e",
+     "target": "0x8bd710"
+    },
+    {
+     "site": "0x8be8fc",
+     "function": "0x8be614",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8be974",
+     "function": "0x8be614",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bae0",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8bead4",
+     "function": "0x8be614",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8beb28",
+     "function": "0x8be614",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8c0c3c",
+     "function": "0x8c04cc",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8c10e4",
+     "function": "0x8c04cc",
+     "slot": "0xa3fcb0",
+     "key_fn": "0x40bc48",
+     "key": "0x1addc80",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8d90b0",
+     "function": "0x8d9060",
+     "slot": "0xa42940",
+     "key_fn": "0x8faddc",
+     "key": "0x6280f4c",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x8fea24",
+     "function": "0x8fe4dc",
+     "slot": "0xa42c08",
+     "key_fn": "0x7302c0",
+     "key": "0x28d8ceac",
+     "target": "0x8fc950"
+    },
+    {
+     "site": "0x8ff840",
+     "function": "0x8ff7bc",
+     "slot": "0xa42c80",
+     "key_fn": "0x730644",
+     "key": "0x3d004ea4",
+     "target": "0x8fcf3c"
+    },
+    {
+     "site": "0x8ff87c",
+     "function": "0x8ff7bc",
+     "slot": "0xa42c78",
+     "key_fn": "0x7306f8",
+     "key": "0x8e9a148",
+     "target": "0x8fe4d8"
+    },
+    {
+     "site": "0x923b14",
+     "function": "0x92390c",
+     "slot": "0xa42da8",
+     "key_fn": "0x9639bc",
+     "key": "0x11804eda",
+     "target": "0x94f820"
+    },
+    {
+     "site": "0x923cbc",
+     "function": "0x923c48",
+     "slot": "0xa42da8",
+     "key_fn": "0x9639bc",
+     "key": "0x11804eda",
+     "target": "0x94f820"
+    }
+   ],
+   "other_encrypted_descriptors": [
+    {
+     "site": "0x8f4c8",
+     "function": "0x8e6e0",
+     "slot": "0xa2d6b0",
+     "descriptor": "0xa44080"
+    },
+    {
+     "site": "0x8f57c",
+     "function": "0x8e6e0",
+     "slot": "0xa2d6b0",
+     "descriptor": "0xa44080"
+    },
+    {
+     "site": "0x55c608",
+     "function": "0x55c4f4",
+     "slot": "0xa3c8c8",
+     "descriptor": "0xa3c8c0"
+    },
+    {
+     "site": "0x562848",
+     "function": "0x561c08",
+     "slot": "0xa3c8c8",
+     "descriptor": "0xa3c8c0"
+    },
+    {
+     "site": "0x562bcc",
+     "function": "0x561c08",
+     "slot": "0xa3c8c8",
+     "descriptor": "0xa3c8c0"
+    }
+   ],
+   "bi_txt": {
+    "sample": "scrollx",
+    "cipher": {
+     "keyfn": "0x642fac",
+     "noncefn": "0x643060",
+     "initfn": "0x5315ac",
+     "xorfn": "0x5319d8",
+     "bi_ctor_callsite": "0x1b4574",
+     "key": "e876c4b130a4bd7fbb6572900b4db65a7b781a05be1098e62ee807eb7f2079e0",
+     "nonce": "c00fd73b44330c6a",
+     "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+    },
+    "header": {
+     "magic": "BI1\\n",
+     "nA": 1,
+     "nB": 2
+    },
+    "A_records": [
+     {
+      "type": 4,
+      "file_off": 78389,
+      "size": 29,
+      "hex": "0100000008b2f0dad58ccb46aaa271c208c86476357850000001000000"
+     }
+    ],
+    "images": [
+     {
+      "uuid": "7CB8408E-3F59-3176-95FF-EE48002ACB27",
+      "image": "dylib",
+      "records": [
+       {
+        "type": 6,
+        "file_off": 104,
+        "size": 9355,
+        "count": 364,
+        "verified_against_dylib_binds": 364,
+        "first": [
+         [
+          "0xa00000",
+          "_CFBundleGetInfoDictionary"
+         ],
+         [
+          "0xa00008",
+          "_CFBundleGetMainBundle"
+         ],
+         [
+          "0xa00010",
+          "_CFBundleGetValueForInfoDictionaryKey"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "uuid": "B2F0DAD5-8CCB-46AA-A271-C208C8647635",
+      "image": "main_executable",
+      "records": [
+       {
+        "type": 2,
+        "file_off": 9459,
+        "size": 68930,
+        "count": 1395,
+        "parsed_bytes": 68930,
+        "slots_zero_in_exe": 1395,
+        "sections": {
+         "__got": 1395
+        },
+        "top_libraries": [
+         [
+          "/usr/lib/libSystem.B.dylib",
+          362
+         ],
+         [
+          "/usr/lib/swift/libswiftCore.dylib",
+          280
+         ],
+         [
+          "/usr/lib/swift/libswiftFoundation.dylib",
+          179
+         ],
+         [
+          "/usr/lib/libc++.1.dylib",
+          159
+         ],
+         [
+          "/usr/lib/libobjc.A.dylib",
+          69
+         ],
+         [
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          66
+         ]
+        ],
+        "first": [
+         [
+          "0x1016cc828",
+          2,
+          0,
+          "_CTFontCopyFamilyName"
+         ],
+         [
+          "0x1016cc830",
+          2,
+          0,
+          "_CTFontCopyFontDescriptor"
+         ],
+         [
+          "0x1016cc838",
+          2,
+          0,
+          "_CTFontCopyFullName"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "private_import_table": {
+    "setup": "0x8c567c",
+    "resolver": "0x1bdd98",
+    "syscall_ptr": "0xa44080",
+    "see": "research/crypto/REPORT.md, research/crypto/imports_scrollx.json"
+   },
+   "functions": {
+    "syscall_gadget": {
+     "0x8e6e0": [
+      "/usr/lib/system/libsystem_kernel.dylib",
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x8f714": [
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x72422c": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ],
+     "0x900d24": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ]
+    },
+    "dyld4_internals": {
+     "0x443244": [
+      "/usr/lib/system/libdyld.dylib",
+      "__dyld4"
+     ],
+     "0x4480ac": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x44a848": [
+      "__objc_nlcatlist",
+      "__objc_nlclslist"
+     ],
+     "0x72422c": [
+      "/usr/lib/system/libdyld.dylib"
+     ]
+    },
+    "codesign_allocate": {
+     "0x1cd6e4": [
+      "/usr/bin/codesign_allocate"
+     ]
+    },
+    "dopamine_dyld": {
+     "0x1d03b4": [
+      "__ZN5dyld413ProcessConfig8Security7getAMFIERKNS0",
+      "antihook_stub_q"
+     ]
+    },
+    "whitelist": {
+     "0x4570c0": [
+      "whitelist",
+      "whitelist-anyroot"
+     ]
+    },
+    "config_files": {
+     "0x1b4010": [
+      "%s/%s.txt"
+     ],
+     "0x92390c": [
+      "/config-encrypt.txt"
+     ]
+    },
+    "bi_store_ctor": {
+     "0x1b4268": [
+      "bi"
+     ],
+     "0x1b44d4": [
+      "bi"
+     ],
+     "0x1b4540": [
+      "bi"
+     ]
+    },
+    "bi_parser": {
+     "0x1b4660": [
+      "BI1\n"
+     ]
+    },
+    "dyld_env": {
+     "0x7b2bd8": [
+      "DYLD_IMAGE_SUFFIX"
+     ],
+     "0x7b4db8": [
+      "DYLD_LIBRARY_PATH"
+     ]
+    },
+    "sysfunc_dladdr_check": {
+     "0x4f7078": [
+      "SecKeyVerifySignature",
+      "_dyld_get_image_header",
+      "_dyld_register_func_for_add_image",
+      "dladdr",
+      "dlsym",
+      "ptrace",
+      "vm_region_64"
+     ]
+    },
+    "objc_trampolines": {
+     "0x962558": [
+      "/usr/lib/libobjc-trampolines.dylib"
+     ]
+    },
+    "text_names": {
+     "0x8e6e0": [
+      "__TEXT",
+      "__text"
+     ],
+     "0x598dd4": [
+      "__TEXT",
+      "__text"
+     ]
+    },
+    "hook_framework_names": {
+     "0x91e0b0": [
+      "FridaAgent",
+      "MSHookFunction",
+      "MobileSubstrate",
+      "SubHookFunction",
+      "SubstrateLoader",
+      "systemhook"
+     ]
+    },
+    "report_selectors": {
+     "0x8b1b7c": [
+      "systemIntegrityProtectionStatus:"
+     ],
+     "0x8b1c98": [
+      "repackagingStatus:"
+     ],
+     "0x8b1e6c": [
+      "hookingFrameworksDetected"
+     ]
+    },
+    "shhash": {
+     "0x6e5554": [
+      "&shhash="
+     ]
+    },
+    "dsc_path": {
+     "0x4eb610": [
+      "/System/Library/Caches/com.apple.dyld/dyld_share",
+      "/System/Library/dyld/dyld_shared_cache_%s"
+     ]
+    },
+    "self_image_ostekake": {
+     "0x4eb860": [
+      "__ostekake"
+     ]
+    },
+    "codesign_cert": {
+     "0x4077b8": [
+      "Apple iPhone Certification Authority",
+      "Apple iPhone OS Application Signing"
+     ]
+    },
+    "dyld_stub_binder": {
+     "0x406034": [
+      "dyld_stub_binder"
+     ]
+    },
+    "stub_library": {
+     "0xde898": [
+      "bool* IsStubLibrary"
+     ]
+    },
+    "xxhash_impl": {
+     "0x121698": [
+      "xxh64_P5"
+     ],
+     "0x122a80": [
+      "xxh64_P5"
+     ]
+    },
+    "mig_vm_protect": {
+     "0x448ddc": [
+      "mig_id_vm_protect_4802"
+     ],
+     "0x65cd6c": [
+      "mig_id_vm_protect_4802"
+     ]
+    },
+    "mig_vm_write": {
+     "0x7d2dc4": [
+      "mig_id_vm_write_4806"
+     ]
+    },
+    "objc_imp_dladdr_check": {
+     "0x3f3788": [
+      "method_getImplementation+dladdr"
+     ]
+    },
+    "objc_imp_lookup": {
+     "0xdce48": [
+      "method_getImplementation"
+     ],
+     "0x3f2c3c": [
+      "method_getImplementation"
+     ],
+     "0x3f2d2c": [
+      "method_getImplementation"
+     ],
+     "0x3f5a24": [
+      "method_getImplementation"
+     ],
+     "0x3f72ac": [
+      "method_getImplementation"
+     ]
+    },
+    "vm_exec_region_scanner": {
+     "0x962938": [
+      "vm_region_64+dladdr"
+     ]
+    },
+    "vm_region_64_user": {
+     "0x1cf4ec": [
+      "vm_region_64"
+     ]
+    },
+    "vm_region_recurse_user": {
+     "0x4ea050": [
+      "vm_region_recurse_64"
+     ],
+     "0x65ac1c": [
+      "vm_region_recurse_64"
+     ],
+     "0x6b41bc": [
+      "vm_region_recurse_64"
+     ]
+    },
+    "objc_swizzle_installer": {
+     "0x3f4d04": [
+      "method_exchangeImplementations"
+     ]
+    },
+    "private_import_setup": {
+     "0x8c567c": [
+      "resolver=0x1bdd98"
+     ]
+    }
+   }
+  },
+  "magicx": {
+   "app": "Clash of Clans 19.32.18",
+   "dylib_uuid": "D64CF537-41BD-3D05-A3EF-35C9A7A8E6FF",
+   "text_section": [
+    "0x4680",
+    "0x8a7da4"
+   ],
+   "ostekake": {
+    "addr": "0x987fa8",
+    "bytes": "01080104030000010000000000000000"
+   },
+   "text_xxh64": {
+    "hash_entry": "0x64779c",
+    "range": [
+     "0x4680",
+     "0x8a7da4"
+    ],
+    "n_checks": 16,
+    "n_distinct": 12,
+    "all_verified": true,
+    "checks": [
+     {
+      "site": "0x143620",
+      "function": "0x14324c",
+      "slot": "0x972168",
+      "key_fn": "0x257ab0",
+      "key": "0x1c2075d5",
+      "descriptor": "0x972130",
+      "seed": "0x417d8169e042adc4",
+      "expected": "0x81b29437a3dd539b",
+      "verified": true
+     },
+     {
+      "site": "0x143e5c",
+      "function": "0x14324c",
+      "slot": "0x972168",
+      "key_fn": "0x257ab0",
+      "key": "0x1c2075d5",
+      "descriptor": "0x972130",
+      "seed": "0x417d8169e042adc4",
+      "expected": "0x81b29437a3dd539b",
+      "verified": true
+     },
+     {
+      "site": "0x144710",
+      "function": "0x144090",
+      "slot": "0x9721a8",
+      "key_fn": "0x257b64",
+      "key": "0x152d88a5",
+      "descriptor": "0x972170",
+      "seed": "0xc873d984ecbee220",
+      "expected": "0xfba2b7a9de4730a0",
+      "verified": true
+     },
+     {
+      "site": "0x148af8",
+      "function": "0x14531c",
+      "slot": "0x9721f8",
+      "key_fn": "0x258b90",
+      "key": "0xedd9eef",
+      "descriptor": "0x9721c0",
+      "seed": "0x7c87cd1654ce9eab",
+      "expected": "0x73c34f66233c18d5",
+      "verified": true
+     },
+     {
+      "site": "0x14a1c4",
+      "function": "0x14531c",
+      "slot": "0x9721f8",
+      "key_fn": "0x258b90",
+      "key": "0xedd9eef",
+      "descriptor": "0x9721c0",
+      "seed": "0x7c87cd1654ce9eab",
+      "expected": "0x73c34f66233c18d5",
+      "verified": true
+     },
+     {
+      "site": "0x14d660",
+      "function": "0x14bd7c",
+      "slot": "0x972278",
+      "key_fn": "0x258f14",
+      "key": "0x3ef7fad4",
+      "descriptor": "0x972240",
+      "seed": "0xa9dd9acfc000ce",
+      "expected": "0xe31bb7c97b82f649",
+      "verified": true
+     },
+     {
+      "site": "0x14e52c",
+      "function": "0x14e334",
+      "slot": "0x9722c8",
+      "key_fn": "0x259400",
+      "key": "0x19078884",
+      "descriptor": "0x972290",
+      "seed": "0xc98b18c19c8409b0",
+      "expected": "0xd92aaf25de016912",
+      "verified": true
+     },
+     {
+      "site": "0x1515c4",
+      "function": "0x150e28",
+      "slot": "0x972128",
+      "key_fn": "0x257948",
+      "key": "0x20e839e7",
+      "descriptor": "0x9720f0",
+      "seed": "0x90ee5407e3d13236",
+      "expected": "0xa3a0ed0295bb2377",
+      "verified": true
+     },
+     {
+      "site": "0x151a28",
+      "function": "0x150e28",
+      "slot": "0x972128",
+      "key_fn": "0x257948",
+      "key": "0x20e839e7",
+      "descriptor": "0x9720f0",
+      "seed": "0x90ee5407e3d13236",
+      "expected": "0xa3a0ed0295bb2377",
+      "verified": true
+     },
+     {
+      "site": "0x156150",
+      "function": "0x155120",
+      "slot": "0x972238",
+      "key_fn": "0x258c44",
+      "key": "0x30d276bd",
+      "descriptor": "0x972200",
+      "seed": "0x8c8486c86409264",
+      "expected": "0x94e2ca7ceaf143f5",
+      "verified": true
+     },
+     {
+      "site": "0x374854",
+      "function": "0x3742d4",
+      "slot": "0x974f00",
+      "key_fn": "0x64f87c",
+      "key": "0x2fb968be",
+      "descriptor": "0x974ec8",
+      "seed": "0x99eb1e8a853e97fd",
+      "expected": "0xbc7d7a8736eea1e0",
+      "verified": true
+     },
+     {
+      "site": "0x378d44",
+      "function": "0x378858",
+      "slot": "0x974e10",
+      "key_fn": "0x64cfb4",
+      "key": "0x2e7892c7",
+      "descriptor": "0x974da0",
+      "seed": "0xaf03fbc57dc822a0",
+      "expected": "0x606069980ccfa48",
+      "verified": true
+     },
+     {
+      "site": "0x3816f8",
+      "function": "0x379b34",
+      "slot": "0x974e98",
+      "key_fn": "0x64df2c",
+      "key": "0x10f0db34",
+      "descriptor": "0x974e60",
+      "seed": "0x9a64437f42be769e",
+      "expected": "0x891590c64ce8bb7c",
+      "verified": true
+     },
+     {
+      "site": "0x3b3fac",
+      "function": "0x3b3d74",
+      "slot": "0x9753f8",
+      "key_fn": "0x3e4e28",
+      "key": "0x384dbc86",
+      "descriptor": "0x9753c0",
+      "seed": "0x65dddab43583a9d2",
+      "expected": "0x706f2eb47a81ed64",
+      "verified": true
+     },
+     {
+      "site": "0x3b4690",
+      "function": "0x3b3d74",
+      "slot": "0x9753f8",
+      "key_fn": "0x3e4e28",
+      "key": "0x384dbc86",
+      "descriptor": "0x9753c0",
+      "seed": "0x65dddab43583a9d2",
+      "expected": "0x706f2eb47a81ed64",
+      "verified": true
+     },
+     {
+      "site": "0x573608",
+      "function": "0x572b5c",
+      "slot": "0x9849a0",
+      "key_fn": "0x3eab5c",
+      "key": "0x2bd78b7c",
+      "descriptor": "0x984968",
+      "seed": "0xb9d5a4e04763a1ef",
+      "expected": "0xbb6afaa1298c6668",
+      "verified": true
+     }
+    ]
+   },
+   "encrypted_direct_calls": [
+    {
+     "site": "0x14332c",
+     "function": "0x14324c",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x14491c",
+     "function": "0x144090",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x14c2bc",
+     "function": "0x14bd7c",
+     "slot": "0x972288",
+     "key_fn": "0x2591e4",
+     "key": "0x2a57ad2a",
+     "target": "0x14bb1c"
+    },
+    {
+     "site": "0x14cc3c",
+     "function": "0x14bd7c",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x14ce00",
+     "function": "0x14bd7c",
+     "slot": "0x9720d8",
+     "key_fn": "0x25934c",
+     "key": "0x6ccc032",
+     "target": "0x67e334"
+    },
+    {
+     "site": "0x14d098",
+     "function": "0x14bd7c",
+     "slot": "0x972280",
+     "key_fn": "0x259130",
+     "key": "0xba0ef4a",
+     "target": "0x145318"
+    },
+    {
+     "site": "0x14d13c",
+     "function": "0x14bd7c",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x14d278",
+     "function": "0x14bd7c",
+     "slot": "0x971f00",
+     "key_fn": "0x258e60",
+     "key": "0x26cd94ba",
+     "target": "0x142288"
+    },
+    {
+     "site": "0x14dadc",
+     "function": "0x14bd7c",
+     "slot": "0x971f00",
+     "key_fn": "0x258e60",
+     "key": "0x26cd94ba",
+     "target": "0x142288"
+    },
+    {
+     "site": "0x14db88",
+     "function": "0x14bd7c",
+     "slot": "0x972288",
+     "key_fn": "0x2591e4",
+     "key": "0x2a57ad2a",
+     "target": "0x14bb1c"
+    },
+    {
+     "site": "0x14df84",
+     "function": "0x14df54",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x14e09c",
+     "function": "0x14dfe0",
+     "slot": "0x9722d8",
+     "key_fn": "0x2594b4",
+     "key": "0x1785bd94",
+     "target": "0x14df54"
+    },
+    {
+     "site": "0x14e0d4",
+     "function": "0x14dfe0",
+     "slot": "0x9722d0",
+     "key_fn": "0x259568",
+     "key": "0x1cbd57b2",
+     "target": "0x14bd78"
+    },
+    {
+     "site": "0x14e7ac",
+     "function": "0x14e790",
+     "slot": "0x9722e0",
+     "key_fn": "0x25961c",
+     "key": "0x967547e",
+     "target": "0x14e330"
+    },
+    {
+     "site": "0x150f0c",
+     "function": "0x150e28",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x150fb4",
+     "function": "0x150e28",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x151864",
+     "function": "0x150e28",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x151c40",
+     "function": "0x150e28",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x151f68",
+     "function": "0x150e28",
+     "slot": "0x971ef8",
+     "key_fn": "0x257894",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x155240",
+     "function": "0x155120",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x167d40",
+     "function": "0x167d00",
+     "slot": "0x972910",
+     "key_fn": "0x46d348",
+     "key": "0x1fbbf9bc",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x313408",
+     "function": "0x313200",
+     "slot": "0x9743a0",
+     "key_fn": "0x82635c",
+     "key": "0x13c5b514",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x3135b0",
+     "function": "0x31353c",
+     "slot": "0x9743a0",
+     "key_fn": "0x82635c",
+     "key": "0x13c5b514",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x37320c",
+     "function": "0x3720ac",
+     "slot": "0x974b80",
+     "key_fn": "0x64f228",
+     "key": "0x38dc916",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x373b38",
+     "function": "0x37369c",
+     "slot": "0x974b80",
+     "key_fn": "0x64f228",
+     "key": "0x38dc916",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x374a0c",
+     "function": "0x3742d4",
+     "slot": "0x974b80",
+     "key_fn": "0x64f228",
+     "key": "0x38dc916",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x382e3c",
+     "function": "0x382c8c",
+     "slot": "0x974b80",
+     "key_fn": "0x64f228",
+     "key": "0x38dc916",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x382f34",
+     "function": "0x382f20",
+     "slot": "0x974ea8",
+     "key_fn": "0x64f2dc",
+     "key": "0x2241e1d8",
+     "target": "0x382c88"
+    },
+    {
+     "site": "0x3f0340",
+     "function": "0x3ef614",
+     "slot": "0x975578",
+     "key_fn": "0x2acb40",
+     "key": "0x255b0668",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x3f0378",
+     "function": "0x3ef614",
+     "slot": "0x975580",
+     "key_fn": "0x2ada04",
+     "key": "0x1ecc80d4",
+     "target": "0x2ca914"
+    },
+    {
+     "site": "0x3f048c",
+     "function": "0x3f0460",
+     "slot": "0x975588",
+     "key_fn": "0x2adab8",
+     "key": "0x23078fec",
+     "target": "0x3f02cc"
+    },
+    {
+     "site": "0x3f0fe4",
+     "function": "0x3f0fd0",
+     "slot": "0x975588",
+     "key_fn": "0x2adab8",
+     "key": "0x23078fec",
+     "target": "0x3f02cc"
+    },
+    {
+     "site": "0x3f2820",
+     "function": "0x3f2810",
+     "slot": "0x975578",
+     "key_fn": "0x2acb40",
+     "key": "0x255b0668",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x3f2cd8",
+     "function": "0x3f2cb8",
+     "slot": "0x975578",
+     "key_fn": "0x2acb40",
+     "key": "0x255b0668",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x3f2df8",
+     "function": "0x3f2de8",
+     "slot": "0x975578",
+     "key_fn": "0x2acb40",
+     "key": "0x255b0668",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x42c73c",
+     "function": "0x42be78",
+     "slot": "0x975e50",
+     "key_fn": "0x7674f0",
+     "key": "0x3e92bc18",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x561654",
+     "function": "0x561604",
+     "slot": "0x982fc0",
+     "key_fn": "0x7d0c3c",
+     "key": "0x34f48a54",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x5730ac",
+     "function": "0x572b5c",
+     "slot": "0x984938",
+     "key_fn": "0x3eac10",
+     "key": "0x3aa6b530",
+     "target": "0x570d04"
+    },
+    {
+     "site": "0x573374",
+     "function": "0x572b5c",
+     "slot": "0x984938",
+     "key_fn": "0x3eac10",
+     "key": "0x3aa6b530",
+     "target": "0x570d04"
+    },
+    {
+     "site": "0x5737ec",
+     "function": "0x5737d4",
+     "slot": "0x9849b0",
+     "key_fn": "0x3eaf94",
+     "key": "0xd38ba52",
+     "target": "0x571248"
+    },
+    {
+     "site": "0x573824",
+     "function": "0x5737d4",
+     "slot": "0x9849a8",
+     "key_fn": "0x3eb048",
+     "key": "0x282f84bc",
+     "target": "0x572b58"
+    },
+    {
+     "site": "0x84fcb4",
+     "function": "0x84fca4",
+     "slot": "0x987dc0",
+     "key_fn": "0x3d96d8",
+     "key": "0xa0c1ab8",
+     "target": "0x84f834"
+    },
+    {
+     "site": "0x84fd44",
+     "function": "0x84fd34",
+     "slot": "0x987dc0",
+     "key_fn": "0x3d96d8",
+     "key": "0xa0c1ab8",
+     "target": "0x84f834"
+    },
+    {
+     "site": "0x84fdd4",
+     "function": "0x84fdc4",
+     "slot": "0x987dc0",
+     "key_fn": "0x3d96d8",
+     "key": "0xa0c1ab8",
+     "target": "0x84f834"
+    },
+    {
+     "site": "0x84fe64",
+     "function": "0x84fe44",
+     "slot": "0x987dc0",
+     "key_fn": "0x3d96d8",
+     "key": "0xa0c1ab8",
+     "target": "0x84f834"
+    }
+   ],
+   "other_encrypted_descriptors": [
+    {
+     "site": "0x373a88",
+     "function": "0x37369c",
+     "slot": "0x974d98",
+     "descriptor": "0x974d90"
+    },
+    {
+     "site": "0x378e00",
+     "function": "0x378858",
+     "slot": "0x974d98",
+     "descriptor": "0x974d90"
+    },
+    {
+     "site": "0x851368",
+     "function": "0x850724",
+     "slot": "0x987de0",
+     "descriptor": "0x9a1fa8"
+    },
+    {
+     "site": "0x851888",
+     "function": "0x8517c0",
+     "slot": "0x987de0",
+     "descriptor": "0x9a1fa8"
+    }
+   ],
+   "bi_txt": {
+    "sample": "magicx",
+    "cipher": {
+     "keyfn": "0x618af8",
+     "noncefn": "0x618bac",
+     "initfn": "0x8525e4",
+     "xorfn": "0x852a10",
+     "bi_ctor_callsite": "0x1e4f68",
+     "key": "7dc2bf833df0a734750af7e0b6247bc9df7196c24ebb8525f49ee1994f8b136e",
+     "nonce": "cf771f2201272dbd",
+     "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+    },
+    "header": {
+     "magic": "BI1\\n",
+     "nA": 0,
+     "nB": 2
+    },
+    "A_records": [],
+    "images": [
+     {
+      "uuid": "D64CF537-41BD-3D05-A3EF-35C9A7A8E6FF",
+      "image": "dylib",
+      "records": [
+       {
+        "type": 6,
+        "file_off": 92,
+        "size": 9355,
+        "count": 364,
+        "verified_against_dylib_binds": 364,
+        "first": [
+         [
+          "0x944000",
+          "_CFBundleGetInfoDictionary"
+         ],
+         [
+          "0x944008",
+          "_CFBundleGetMainBundle"
+         ],
+         [
+          "0x944010",
+          "_CFBundleGetValueForInfoDictionaryKey"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "uuid": "881EE1D3-EAA3-3268-AB81-FBD6B703510C",
+      "image": "main_executable",
+      "records": [
+       {
+        "type": 2,
+        "file_off": 9447,
+        "size": 86099,
+        "count": 1676,
+        "parsed_bytes": 86099,
+        "slots_zero_in_exe": 1676,
+        "sections": {
+         "__got": 1676
+        },
+        "top_libraries": [
+         [
+          "/usr/lib/swift/libswiftCore.dylib",
+          445
+         ],
+         [
+          "/usr/lib/libSystem.B.dylib",
+          357
+         ],
+         [
+          "/usr/lib/swift/libswiftFoundation.dylib",
+          267
+         ],
+         [
+          "/usr/lib/libc++.1.dylib",
+          158
+         ],
+         [
+          "/usr/lib/libobjc.A.dylib",
+          63
+         ],
+         [
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          63
+         ]
+        ],
+        "first": [
+         [
+          "0x1024fd188",
+          2,
+          0,
+          "_CTFontCopyFamilyName"
+         ],
+         [
+          "0x1024fd190",
+          2,
+          0,
+          "_CTFontCopyFontDescriptor"
+         ],
+         [
+          "0x1024fd198",
+          2,
+          0,
+          "_CTFontCopyFullName"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "private_import_table": {
+    "setup": "0x69cb54",
+    "resolver": "0x8acbd4",
+    "syscall_ptr": "0x9a1fa8",
+    "see": "research/crypto/REPORT.md, research/crypto/imports_magicx.json"
+   },
+   "functions": {
+    "syscall_gadget": {
+     "0x3b2300": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ],
+     "0x63c36c": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ],
+     "0x850724": [
+      "/usr/lib/system/libsystem_kernel.dylib",
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x8517c0": [
+      "RET_insn",
+      "SVC_0x80"
+     ]
+    },
+    "dyld4_internals": {
+     "0x63c36c": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x774fec": [
+      "/usr/lib/system/libdyld.dylib",
+      "__dyld4"
+     ],
+     "0x77a9fc": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x77d144": [
+      "__objc_nlcatlist",
+      "__objc_nlclslist"
+     ]
+    },
+    "codesign_allocate": {
+     "0x22e26c": [
+      "/usr/bin/codesign_allocate"
+     ]
+    },
+    "dopamine_dyld": {
+     "0x230440": [
+      "__ZN5dyld413ProcessConfig8Security7getAMFIERKNS0",
+      "antihook_stub_q"
+     ]
+    },
+    "shhash": {
+     "0x3ef614": [
+      "&shhash="
+     ]
+    },
+    "whitelist": {
+     "0xa8bcc": [
+      "whitelist",
+      "whitelist-anyroot"
+     ]
+    },
+    "sysfunc_dladdr_check": {
+     "0x7dd8dc": [
+      "SecKeyVerifySignature",
+      "_dyld_get_image_header",
+      "_dyld_register_func_for_add_image",
+      "dladdr",
+      "dlsym",
+      "ptrace",
+      "vm_region_64"
+     ]
+    },
+    "codesign_cert": {
+     "0x7ea284": [
+      "Apple iPhone Certification Authority",
+      "Apple iPhone OS Application Signing"
+     ]
+    },
+    "dsc_path": {
+     "0x199fc8": [
+      "/System/Library/Caches/com.apple.dyld/dyld_share",
+      "/System/Library/dyld/dyld_shared_cache_%s"
+     ]
+    },
+    "self_image_ostekake": {
+     "0x19a218": [
+      "__ostekake"
+     ]
+    },
+    "stub_library": {
+     "0x745858": [
+      "bool* IsStubLibrary"
+     ]
+    },
+    "config_files": {
+     "0x1e49a4": [
+      "%s/%s.txt"
+     ],
+     "0x313200": [
+      "/config-encrypt.txt"
+     ]
+    },
+    "bi_store_ctor": {
+     "0x1e4c5c": [
+      "bi"
+     ],
+     "0x1e4ec8": [
+      "bi"
+     ],
+     "0x1e4f34": [
+      "bi"
+     ]
+    },
+    "bi_parser": {
+     "0x1e5054": [
+      "BI1\n"
+     ]
+    },
+    "text_names": {
+     "0x1e84b0": [
+      "__TEXT",
+      "__text"
+     ],
+     "0x850724": [
+      "__TEXT",
+      "__text"
+     ]
+    },
+    "objc_trampolines": {
+     "0x41db84": [
+      "/usr/lib/libobjc-trampolines.dylib"
+     ]
+    },
+    "dyld_env": {
+     "0x250d18": [
+      "DYLD_IMAGE_SUFFIX"
+     ],
+     "0x253038": [
+      "DYLD_LIBRARY_PATH"
+     ]
+    },
+    "hook_framework_names": {
+     "0x7f626c": [
+      "FridaAgent",
+      "MSHookFunction",
+      "MobileSubstrate",
+      "SubHookFunction",
+      "SubstrateLoader",
+      "systemhook"
+     ]
+    },
+    "report_selectors": {
+     "0x294e90": [
+      "systemIntegrityProtectionStatus:"
+     ],
+     "0x294fac": [
+      "repackagingStatus:"
+     ],
+     "0x295180": [
+      "hookingFrameworksDetected"
+     ]
+    },
+    "dyld_stub_binder": {
+     "0x35f71c": [
+      "dyld_stub_binder"
+     ]
+    },
+    "mig_vm_write": {
+     "0x1eabc0": [
+      "mig_id_vm_write_4806"
+     ],
+     "0x1f8a04": [
+      "mig_id_vm_write_4806"
+     ]
+    },
+    "mig_vm_protect": {
+     "0x39e09c": [
+      "mig_id_vm_protect_4802"
+     ],
+     "0x5caf6c": [
+      "mig_id_vm_protect_4802"
+     ]
+    },
+    "xxhash_impl": {
+     "0x64595c": [
+      "xxh64_P5"
+     ],
+     "0x646d44": [
+      "xxh64_P5"
+     ]
+    },
+    "objc_imp_dladdr_check": {
+     "0x22872c": [
+      "method_getImplementation+dladdr"
+     ]
+    },
+    "objc_imp_lookup": {
+     "0x2279e0": [
+      "method_getImplementation"
+     ],
+     "0x227ad0": [
+      "method_getImplementation"
+     ],
+     "0x22a9c8": [
+      "method_getImplementation"
+     ],
+     "0x22c1ec": [
+      "method_getImplementation"
+     ],
+     "0x2cbfc0": [
+      "method_getImplementation"
+     ]
+    },
+    "vm_exec_region_scanner": {
+     "0x41e118": [
+      "vm_region_64+dladdr"
+     ]
+    },
+    "vm_region_64_user": {
+     "0x22f3b4": [
+      "vm_region_64"
+     ]
+    },
+    "vm_region_recurse_user": {
+     "0x198a08": [
+      "vm_region_recurse_64"
+     ],
+     "0x2ea71c": [
+      "vm_region_recurse_64"
+     ],
+     "0x841c14": [
+      "vm_region_recurse_64"
+     ]
+    },
+    "objc_swizzle_installer": {
+     "0x229ca8": [
+      "method_exchangeImplementations"
+     ]
+    },
+    "private_import_setup": {
+     "0x69cb54": [
+      "resolver=0x8acbd4"
+     ]
+    }
+   }
+  },
+  "soilx": {
+   "app": "Hay Day 1.74.99",
+   "dylib_uuid": "D64CF537-41BD-3D05-A3EF-35C9A7A8E6FF",
+   "text_section": [
+    "0x4680",
+    "0x8a7da4"
+   ],
+   "ostekake": {
+    "addr": "0x987fa8",
+    "bytes": "01080104030000010000000000000000"
+   },
+   "text_xxh64": {
+    "hash_entry": "0x64779c",
+    "range": [
+     "0x4680",
+     "0x8a7da4"
+    ],
+    "n_checks": 16,
+    "n_distinct": 12,
+    "all_verified": true,
+    "checks": [
+     {
+      "site": "0x143620",
+      "function": "0x14324c",
+      "slot": "0x972168",
+      "key_fn": "0x257ab0",
+      "key": "0x1c2075d5",
+      "descriptor": "0x972130",
+      "seed": "0x417d8169e042adc4",
+      "expected": "0x81b29437a3dd539b",
+      "verified": true
+     },
+     {
+      "site": "0x143e5c",
+      "function": "0x14324c",
+      "slot": "0x972168",
+      "key_fn": "0x257ab0",
+      "key": "0x1c2075d5",
+      "descriptor": "0x972130",
+      "seed": "0x417d8169e042adc4",
+      "expected": "0x81b29437a3dd539b",
+      "verified": true
+     },
+     {
+      "site": "0x144710",
+      "function": "0x144090",
+      "slot": "0x9721a8",
+      "key_fn": "0x257b64",
+      "key": "0x152d88a5",
+      "descriptor": "0x972170",
+      "seed": "0xc873d984ecbee220",
+      "expected": "0xfba2b7a9de4730a0",
+      "verified": true
+     },
+     {
+      "site": "0x148af8",
+      "function": "0x14531c",
+      "slot": "0x9721f8",
+      "key_fn": "0x258b90",
+      "key": "0xedd9eef",
+      "descriptor": "0x9721c0",
+      "seed": "0x7c87cd1654ce9eab",
+      "expected": "0x73c34f66233c18d5",
+      "verified": true
+     },
+     {
+      "site": "0x14a1c4",
+      "function": "0x14531c",
+      "slot": "0x9721f8",
+      "key_fn": "0x258b90",
+      "key": "0xedd9eef",
+      "descriptor": "0x9721c0",
+      "seed": "0x7c87cd1654ce9eab",
+      "expected": "0x73c34f66233c18d5",
+      "verified": true
+     },
+     {
+      "site": "0x14d660",
+      "function": "0x14bd7c",
+      "slot": "0x972278",
+      "key_fn": "0x258f14",
+      "key": "0x3ef7fad4",
+      "descriptor": "0x972240",
+      "seed": "0xa9dd9acfc000ce",
+      "expected": "0xe31bb7c97b82f649",
+      "verified": true
+     },
+     {
+      "site": "0x14e52c",
+      "function": "0x14e334",
+      "slot": "0x9722c8",
+      "key_fn": "0x259400",
+      "key": "0x19078884",
+      "descriptor": "0x972290",
+      "seed": "0xc98b18c19c8409b0",
+      "expected": "0xd92aaf25de016912",
+      "verified": true
+     },
+     {
+      "site": "0x1515c4",
+      "function": "0x150e28",
+      "slot": "0x972128",
+      "key_fn": "0x257948",
+      "key": "0x20e839e7",
+      "descriptor": "0x9720f0",
+      "seed": "0x90ee5407e3d13236",
+      "expected": "0xa3a0ed0295bb2377",
+      "verified": true
+     },
+     {
+      "site": "0x151a28",
+      "function": "0x150e28",
+      "slot": "0x972128",
+      "key_fn": "0x257948",
+      "key": "0x20e839e7",
+      "descriptor": "0x9720f0",
+      "seed": "0x90ee5407e3d13236",
+      "expected": "0xa3a0ed0295bb2377",
+      "verified": true
+     },
+     {
+      "site": "0x156150",
+      "function": "0x155120",
+      "slot": "0x972238",
+      "key_fn": "0x258c44",
+      "key": "0x30d276bd",
+      "descriptor": "0x972200",
+      "seed": "0x8c8486c86409264",
+      "expected": "0x94e2ca7ceaf143f5",
+      "verified": true
+     },
+     {
+      "site": "0x374854",
+      "function": "0x3742d4",
+      "slot": "0x974f00",
+      "key_fn": "0x64f87c",
+      "key": "0x2fb968be",
+      "descriptor": "0x974ec8",
+      "seed": "0x99eb1e8a853e97fd",
+      "expected": "0xbc7d7a8736eea1e0",
+      "verified": true
+     },
+     {
+      "site": "0x378d44",
+      "function": "0x378858",
+      "slot": "0x974e10",
+      "key_fn": "0x64cfb4",
+      "key": "0x2e7892c7",
+      "descriptor": "0x974da0",
+      "seed": "0xaf03fbc57dc822a0",
+      "expected": "0x606069980ccfa48",
+      "verified": true
+     },
+     {
+      "site": "0x3816f8",
+      "function": "0x379b34",
+      "slot": "0x974e98",
+      "key_fn": "0x64df2c",
+      "key": "0x10f0db34",
+      "descriptor": "0x974e60",
+      "seed": "0x9a64437f42be769e",
+      "expected": "0x891590c64ce8bb7c",
+      "verified": true
+     },
+     {
+      "site": "0x3b3fac",
+      "function": "0x3b3d74",
+      "slot": "0x9753f8",
+      "key_fn": "0x3e4e28",
+      "key": "0x384dbc86",
+      "descriptor": "0x9753c0",
+      "seed": "0x65dddab43583a9d2",
+      "expected": "0x706f2eb47a81ed64",
+      "verified": true
+     },
+     {
+      "site": "0x3b4690",
+      "function": "0x3b3d74",
+      "slot": "0x9753f8",
+      "key_fn": "0x3e4e28",
+      "key": "0x384dbc86",
+      "descriptor": "0x9753c0",
+      "seed": "0x65dddab43583a9d2",
+      "expected": "0x706f2eb47a81ed64",
+      "verified": true
+     },
+     {
+      "site": "0x573608",
+      "function": "0x572b5c",
+      "slot": "0x9849a0",
+      "key_fn": "0x3eab5c",
+      "key": "0x2bd78b7c",
+      "descriptor": "0x984968",
+      "seed": "0xb9d5a4e04763a1ef",
+      "expected": "0xbb6afaa1298c6668",
+      "verified": true
+     }
+    ]
+   },
+   "encrypted_direct_calls": [
+    {
+     "site": "0x14332c",
+     "function": "0x14324c",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x14491c",
+     "function": "0x144090",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x14c2bc",
+     "function": "0x14bd7c",
+     "slot": "0x972288",
+     "key_fn": "0x2591e4",
+     "key": "0x2a57ad2a",
+     "target": "0x14bb1c"
+    },
+    {
+     "site": "0x14cc3c",
+     "function": "0x14bd7c",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x14ce00",
+     "function": "0x14bd7c",
+     "slot": "0x9720d8",
+     "key_fn": "0x25934c",
+     "key": "0x6ccc032",
+     "target": "0x67e334"
+    },
+    {
+     "site": "0x14d098",
+     "function": "0x14bd7c",
+     "slot": "0x972280",
+     "key_fn": "0x259130",
+     "key": "0xba0ef4a",
+     "target": "0x145318"
+    },
+    {
+     "site": "0x14d13c",
+     "function": "0x14bd7c",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x14d278",
+     "function": "0x14bd7c",
+     "slot": "0x971f00",
+     "key_fn": "0x258e60",
+     "key": "0x26cd94ba",
+     "target": "0x142288"
+    },
+    {
+     "site": "0x14dadc",
+     "function": "0x14bd7c",
+     "slot": "0x971f00",
+     "key_fn": "0x258e60",
+     "key": "0x26cd94ba",
+     "target": "0x142288"
+    },
+    {
+     "site": "0x14db88",
+     "function": "0x14bd7c",
+     "slot": "0x972288",
+     "key_fn": "0x2591e4",
+     "key": "0x2a57ad2a",
+     "target": "0x14bb1c"
+    },
+    {
+     "site": "0x14df84",
+     "function": "0x14df54",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x14e09c",
+     "function": "0x14dfe0",
+     "slot": "0x9722d8",
+     "key_fn": "0x2594b4",
+     "key": "0x1785bd94",
+     "target": "0x14df54"
+    },
+    {
+     "site": "0x14e0d4",
+     "function": "0x14dfe0",
+     "slot": "0x9722d0",
+     "key_fn": "0x259568",
+     "key": "0x1cbd57b2",
+     "target": "0x14bd78"
+    },
+    {
+     "site": "0x14e7ac",
+     "function": "0x14e790",
+     "slot": "0x9722e0",
+     "key_fn": "0x25961c",
+     "key": "0x967547e",
+     "target": "0x14e330"
+    },
+    {
+     "site": "0x150f0c",
+     "function": "0x150e28",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x150fb4",
+     "function": "0x150e28",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x151864",
+     "function": "0x150e28",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x151c40",
+     "function": "0x150e28",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x151f68",
+     "function": "0x150e28",
+     "slot": "0x971ef8",
+     "key_fn": "0x257894",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x155240",
+     "function": "0x155120",
+     "slot": "0x971ef8",
+     "key_fn": "0x2579fc",
+     "key": "0x47bf030",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x167d40",
+     "function": "0x167d00",
+     "slot": "0x972910",
+     "key_fn": "0x46d348",
+     "key": "0x1fbbf9bc",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x313408",
+     "function": "0x313200",
+     "slot": "0x9743a0",
+     "key_fn": "0x82635c",
+     "key": "0x13c5b514",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x3135b0",
+     "function": "0x31353c",
+     "slot": "0x9743a0",
+     "key_fn": "0x82635c",
+     "key": "0x13c5b514",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x37320c",
+     "function": "0x3720ac",
+     "slot": "0x974b80",
+     "key_fn": "0x64f228",
+     "key": "0x38dc916",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x373b38",
+     "function": "0x37369c",
+     "slot": "0x974b80",
+     "key_fn": "0x64f228",
+     "key": "0x38dc916",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x374a0c",
+     "function": "0x3742d4",
+     "slot": "0x974b80",
+     "key_fn": "0x64f228",
+     "key": "0x38dc916",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x382e3c",
+     "function": "0x382c8c",
+     "slot": "0x974b80",
+     "key_fn": "0x64f228",
+     "key": "0x38dc916",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x382f34",
+     "function": "0x382f20",
+     "slot": "0x974ea8",
+     "key_fn": "0x64f2dc",
+     "key": "0x2241e1d8",
+     "target": "0x382c88"
+    },
+    {
+     "site": "0x3f0340",
+     "function": "0x3ef614",
+     "slot": "0x975578",
+     "key_fn": "0x2acb40",
+     "key": "0x255b0668",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x3f0378",
+     "function": "0x3ef614",
+     "slot": "0x975580",
+     "key_fn": "0x2ada04",
+     "key": "0x1ecc80d4",
+     "target": "0x2ca914"
+    },
+    {
+     "site": "0x3f048c",
+     "function": "0x3f0460",
+     "slot": "0x975588",
+     "key_fn": "0x2adab8",
+     "key": "0x23078fec",
+     "target": "0x3f02cc"
+    },
+    {
+     "site": "0x3f0fe4",
+     "function": "0x3f0fd0",
+     "slot": "0x975588",
+     "key_fn": "0x2adab8",
+     "key": "0x23078fec",
+     "target": "0x3f02cc"
+    },
+    {
+     "site": "0x3f2820",
+     "function": "0x3f2810",
+     "slot": "0x975578",
+     "key_fn": "0x2acb40",
+     "key": "0x255b0668",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x3f2cd8",
+     "function": "0x3f2cb8",
+     "slot": "0x975578",
+     "key_fn": "0x2acb40",
+     "key": "0x255b0668",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x3f2df8",
+     "function": "0x3f2de8",
+     "slot": "0x975578",
+     "key_fn": "0x2acb40",
+     "key": "0x255b0668",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x42c73c",
+     "function": "0x42be78",
+     "slot": "0x975e50",
+     "key_fn": "0x7674f0",
+     "key": "0x3e92bc18",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x561654",
+     "function": "0x561604",
+     "slot": "0x982fc0",
+     "key_fn": "0x7d0c3c",
+     "key": "0x34f48a54",
+     "target": "0x1f7bb0"
+    },
+    {
+     "site": "0x5730ac",
+     "function": "0x572b5c",
+     "slot": "0x984938",
+     "key_fn": "0x3eac10",
+     "key": "0x3aa6b530",
+     "target": "0x570d04"
+    },
+    {
+     "site": "0x573374",
+     "function": "0x572b5c",
+     "slot": "0x984938",
+     "key_fn": "0x3eac10",
+     "key": "0x3aa6b530",
+     "target": "0x570d04"
+    },
+    {
+     "site": "0x5737ec",
+     "function": "0x5737d4",
+     "slot": "0x9849b0",
+     "key_fn": "0x3eaf94",
+     "key": "0xd38ba52",
+     "target": "0x571248"
+    },
+    {
+     "site": "0x573824",
+     "function": "0x5737d4",
+     "slot": "0x9849a8",
+     "key_fn": "0x3eb048",
+     "key": "0x282f84bc",
+     "target": "0x572b58"
+    },
+    {
+     "site": "0x84fcb4",
+     "function": "0x84fca4",
+     "slot": "0x987dc0",
+     "key_fn": "0x3d96d8",
+     "key": "0xa0c1ab8",
+     "target": "0x84f834"
+    },
+    {
+     "site": "0x84fd44",
+     "function": "0x84fd34",
+     "slot": "0x987dc0",
+     "key_fn": "0x3d96d8",
+     "key": "0xa0c1ab8",
+     "target": "0x84f834"
+    },
+    {
+     "site": "0x84fdd4",
+     "function": "0x84fdc4",
+     "slot": "0x987dc0",
+     "key_fn": "0x3d96d8",
+     "key": "0xa0c1ab8",
+     "target": "0x84f834"
+    },
+    {
+     "site": "0x84fe64",
+     "function": "0x84fe44",
+     "slot": "0x987dc0",
+     "key_fn": "0x3d96d8",
+     "key": "0xa0c1ab8",
+     "target": "0x84f834"
+    }
+   ],
+   "other_encrypted_descriptors": [
+    {
+     "site": "0x373a88",
+     "function": "0x37369c",
+     "slot": "0x974d98",
+     "descriptor": "0x974d90"
+    },
+    {
+     "site": "0x378e00",
+     "function": "0x378858",
+     "slot": "0x974d98",
+     "descriptor": "0x974d90"
+    },
+    {
+     "site": "0x851368",
+     "function": "0x850724",
+     "slot": "0x987de0",
+     "descriptor": "0x9a1fa8"
+    },
+    {
+     "site": "0x851888",
+     "function": "0x8517c0",
+     "slot": "0x987de0",
+     "descriptor": "0x9a1fa8"
+    }
+   ],
+   "bi_txt": {
+    "sample": "soilx",
+    "cipher": {
+     "keyfn": "0x618af8",
+     "noncefn": "0x618bac",
+     "initfn": "0x8525e4",
+     "xorfn": "0x852a10",
+     "bi_ctor_callsite": "0x1e4f68",
+     "key": "7dc2bf833df0a734750af7e0b6247bc9df7196c24ebb8525f49ee1994f8b136e",
+     "nonce": "cf771f2201272dbd",
+     "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+    },
+    "header": {
+     "magic": "BI1\\n",
+     "nA": 0,
+     "nB": 2
+    },
+    "A_records": [],
+    "images": [
+     {
+      "uuid": "D64CF537-41BD-3D05-A3EF-35C9A7A8E6FF",
+      "image": "dylib",
+      "records": [
+       {
+        "type": 6,
+        "file_off": 92,
+        "size": 9355,
+        "count": 364,
+        "verified_against_dylib_binds": 364,
+        "first": [
+         [
+          "0x944000",
+          "_CFBundleGetInfoDictionary"
+         ],
+         [
+          "0x944008",
+          "_CFBundleGetMainBundle"
+         ],
+         [
+          "0x944010",
+          "_CFBundleGetValueForInfoDictionaryKey"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "uuid": "8F2F71E9-645D-37ED-BF60-5910B433FA5E",
+      "image": "main_executable",
+      "records": [
+       {
+        "type": 2,
+        "file_off": 9447,
+        "size": 91940,
+        "count": 1811,
+        "parsed_bytes": 91940,
+        "slots_zero_in_exe": 1811,
+        "sections": {
+         "__got": 1811
+        },
+        "top_libraries": [
+         [
+          "/usr/lib/swift/libswiftCore.dylib",
+          409
+         ],
+         [
+          "/usr/lib/libSystem.B.dylib",
+          370
+         ],
+         [
+          "/usr/lib/swift/libswiftFoundation.dylib",
+          293
+         ],
+         [
+          "/usr/lib/libc++.1.dylib",
+          144
+         ],
+         [
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          97
+         ],
+         [
+          "/usr/lib/libobjc.A.dylib",
+          90
+         ]
+        ],
+        "first": [
+         [
+          "0x102106338",
+          2,
+          0,
+          "_CTFontCopyFamilyName"
+         ],
+         [
+          "0x102106340",
+          2,
+          0,
+          "_CTFontCopyFontDescriptor"
+         ],
+         [
+          "0x102106348",
+          2,
+          0,
+          "_CTFontCopyFullName"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "private_import_table": {
+    "setup": "0x67dd9c",
+    "resolver": "0x1d6678",
+    "syscall_ptr": "0x9a1fa8",
+    "see": "research/crypto/REPORT.md, research/crypto/imports_soilx.json"
+   },
+   "functions": {
+    "syscall_gadget": {
+     "0x3b2300": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ],
+     "0x63c36c": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ],
+     "0x850724": [
+      "/usr/lib/system/libsystem_kernel.dylib",
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x8517c0": [
+      "RET_insn",
+      "SVC_0x80"
+     ]
+    },
+    "dyld4_internals": {
+     "0x63c36c": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x774fec": [
+      "/usr/lib/system/libdyld.dylib",
+      "__dyld4"
+     ],
+     "0x77a9fc": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x77d144": [
+      "__objc_nlcatlist",
+      "__objc_nlclslist"
+     ]
+    },
+    "codesign_allocate": {
+     "0x22e26c": [
+      "/usr/bin/codesign_allocate"
+     ]
+    },
+    "dopamine_dyld": {
+     "0x230440": [
+      "__ZN5dyld413ProcessConfig8Security7getAMFIERKNS0",
+      "antihook_stub_q"
+     ]
+    },
+    "shhash": {
+     "0x3ef614": [
+      "&shhash="
+     ]
+    },
+    "whitelist": {
+     "0xa8bcc": [
+      "whitelist",
+      "whitelist-anyroot"
+     ]
+    },
+    "sysfunc_dladdr_check": {
+     "0x7dd8dc": [
+      "SecKeyVerifySignature",
+      "_dyld_get_image_header",
+      "_dyld_register_func_for_add_image",
+      "dladdr",
+      "dlsym",
+      "ptrace",
+      "vm_region_64"
+     ]
+    },
+    "codesign_cert": {
+     "0x7ea284": [
+      "Apple iPhone Certification Authority",
+      "Apple iPhone OS Application Signing"
+     ]
+    },
+    "dsc_path": {
+     "0x199fc8": [
+      "/System/Library/Caches/com.apple.dyld/dyld_share",
+      "/System/Library/dyld/dyld_shared_cache_%s"
+     ]
+    },
+    "self_image_ostekake": {
+     "0x19a218": [
+      "__ostekake"
+     ]
+    },
+    "stub_library": {
+     "0x745858": [
+      "bool* IsStubLibrary"
+     ]
+    },
+    "config_files": {
+     "0x1e49a4": [
+      "%s/%s.txt"
+     ],
+     "0x313200": [
+      "/config-encrypt.txt"
+     ]
+    },
+    "bi_store_ctor": {
+     "0x1e4c5c": [
+      "bi"
+     ],
+     "0x1e4ec8": [
+      "bi"
+     ],
+     "0x1e4f34": [
+      "bi"
+     ]
+    },
+    "bi_parser": {
+     "0x1e5054": [
+      "BI1\n"
+     ]
+    },
+    "text_names": {
+     "0x1e84b0": [
+      "__TEXT",
+      "__text"
+     ],
+     "0x850724": [
+      "__TEXT",
+      "__text"
+     ]
+    },
+    "objc_trampolines": {
+     "0x41db84": [
+      "/usr/lib/libobjc-trampolines.dylib"
+     ]
+    },
+    "dyld_env": {
+     "0x250d18": [
+      "DYLD_IMAGE_SUFFIX"
+     ],
+     "0x253038": [
+      "DYLD_LIBRARY_PATH"
+     ]
+    },
+    "hook_framework_names": {
+     "0x7f626c": [
+      "FridaAgent",
+      "MSHookFunction",
+      "MobileSubstrate",
+      "SubHookFunction",
+      "SubstrateLoader",
+      "systemhook"
+     ]
+    },
+    "report_selectors": {
+     "0x294e90": [
+      "systemIntegrityProtectionStatus:"
+     ],
+     "0x294fac": [
+      "repackagingStatus:"
+     ],
+     "0x295180": [
+      "hookingFrameworksDetected"
+     ]
+    },
+    "dyld_stub_binder": {
+     "0x35f71c": [
+      "dyld_stub_binder"
+     ]
+    },
+    "mig_vm_write": {
+     "0x1eabc0": [
+      "mig_id_vm_write_4806"
+     ],
+     "0x1f8a04": [
+      "mig_id_vm_write_4806"
+     ]
+    },
+    "mig_vm_protect": {
+     "0x39e09c": [
+      "mig_id_vm_protect_4802"
+     ],
+     "0x5caf6c": [
+      "mig_id_vm_protect_4802"
+     ]
+    },
+    "xxhash_impl": {
+     "0x64595c": [
+      "xxh64_P5"
+     ],
+     "0x646d44": [
+      "xxh64_P5"
+     ]
+    },
+    "objc_imp_dladdr_check": {
+     "0x22872c": [
+      "method_getImplementation+dladdr"
+     ]
+    },
+    "objc_imp_lookup": {
+     "0x2279e0": [
+      "method_getImplementation"
+     ],
+     "0x227ad0": [
+      "method_getImplementation"
+     ],
+     "0x22a9c8": [
+      "method_getImplementation"
+     ],
+     "0x22c1ec": [
+      "method_getImplementation"
+     ],
+     "0x2cbfc0": [
+      "method_getImplementation"
+     ]
+    },
+    "vm_exec_region_scanner": {
+     "0x41e118": [
+      "vm_region_64+dladdr"
+     ]
+    },
+    "vm_region_64_user": {
+     "0x22f3b4": [
+      "vm_region_64"
+     ]
+    },
+    "vm_region_recurse_user": {
+     "0x198a08": [
+      "vm_region_recurse_64"
+     ],
+     "0x2ea71c": [
+      "vm_region_recurse_64"
+     ],
+     "0x841c14": [
+      "vm_region_recurse_64"
+     ]
+    },
+    "objc_swizzle_installer": {
+     "0x229ca8": [
+      "method_exchangeImplementations"
+     ]
+    },
+    "private_import_setup": {
+     "0x67dd9c": [
+      "resolver=0x1d6678"
+     ]
+    }
+   }
+  },
+  "reefx": {
+   "app": "Boom Beach 64.109",
+   "dylib_uuid": "63FC991E-C897-37DF-9932-89DBBF92BDD0",
+   "text_section": [
+    "0x4080",
+    "0x88813c"
+   ],
+   "ostekake": {
+    "addr": "0x967fb0",
+    "bytes": "01080103030000010000000000000000"
+   },
+   "text_xxh64": {
+    "hash_entry": "0x44f374",
+    "range": [
+     "0x4080",
+     "0x88813c"
+    ],
+    "n_checks": 18,
+    "n_distinct": 12,
+    "all_verified": true,
+    "checks": [
+     {
+      "site": "0x1442ac",
+      "function": "0x143ec8",
+      "slot": "0x9522c8",
+      "key_fn": "0x758288",
+      "key": "0x11c23c4",
+      "descriptor": "0x952290",
+      "seed": "0x4f2b9de021e1399e",
+      "expected": "0xdc67a8b58abab99a",
+      "verified": true
+     },
+     {
+      "site": "0x144818",
+      "function": "0x143ec8",
+      "slot": "0x9522c8",
+      "key_fn": "0x758288",
+      "key": "0x11c23c4",
+      "descriptor": "0x952290",
+      "seed": "0x4f2b9de021e1399e",
+      "expected": "0xdc67a8b58abab99a",
+      "verified": true
+     },
+     {
+      "site": "0x3f6b68",
+      "function": "0x3f6428",
+      "slot": "0x9546e8",
+      "key_fn": "0x4a4364",
+      "key": "0x3df97462",
+      "descriptor": "0x9546b0",
+      "seed": "0x2b7291e45ea179f9",
+      "expected": "0xf813c2cb7831170d",
+      "verified": true
+     },
+     {
+      "site": "0x3f72f8",
+      "function": "0x3f6428",
+      "slot": "0x9546e8",
+      "key_fn": "0x4a4364",
+      "key": "0x3df97462",
+      "descriptor": "0x9546b0",
+      "seed": "0x2b7291e45ea179f9",
+      "expected": "0xf813c2cb7831170d",
+      "verified": true
+     },
+     {
+      "site": "0x3f7908",
+      "function": "0x3f75b8",
+      "slot": "0x954728",
+      "key_fn": "0x4a4418",
+      "key": "0x87e8ee4",
+      "descriptor": "0x9546f0",
+      "seed": "0x52c2f79afea8f9c6",
+      "expected": "0x9776b8d2f51b0dd3",
+      "verified": true
+     },
+     {
+      "site": "0x3fe100",
+      "function": "0x3f7f78",
+      "slot": "0x954778",
+      "key_fn": "0x4a5444",
+      "key": "0x34e5478b",
+      "descriptor": "0x954740",
+      "seed": "0xe1ed57003e462927",
+      "expected": "0x120fb13738f7433",
+      "verified": true
+     },
+     {
+      "site": "0x3feb04",
+      "function": "0x3f7f78",
+      "slot": "0x954778",
+      "key_fn": "0x4a5444",
+      "key": "0x34e5478b",
+      "descriptor": "0x954740",
+      "seed": "0xe1ed57003e462927",
+      "expected": "0x120fb13738f7433",
+      "verified": true
+     },
+     {
+      "site": "0x40209c",
+      "function": "0x400714",
+      "slot": "0x9547f8",
+      "key_fn": "0x4a57c8",
+      "key": "0x218570a7",
+      "descriptor": "0x9547c0",
+      "seed": "0xc1844917c265ffe7",
+      "expected": "0x46171def83d6e8ee",
+      "verified": true
+     },
+     {
+      "site": "0x403258",
+      "function": "0x402f8c",
+      "slot": "0x954848",
+      "key_fn": "0x4a5cb4",
+      "key": "0x12387c0",
+      "descriptor": "0x954810",
+      "seed": "0xc97832c191c6f653",
+      "expected": "0xe565cf5a0987693c",
+      "verified": true
+     },
+     {
+      "site": "0x404e78",
+      "function": "0x40412c",
+      "slot": "0x9546a8",
+      "key_fn": "0x4a41fc",
+      "key": "0x3c92f8ab",
+      "descriptor": "0x954670",
+      "seed": "0x75f44c5fc2ee515b",
+      "expected": "0x86d6bb08f8a59258",
+      "verified": true
+     },
+     {
+      "site": "0x4050c0",
+      "function": "0x40412c",
+      "slot": "0x9546a8",
+      "key_fn": "0x4a41fc",
+      "key": "0x3c92f8ab",
+      "descriptor": "0x954670",
+      "seed": "0x75f44c5fc2ee515b",
+      "expected": "0x86d6bb08f8a59258",
+      "verified": true
+     },
+     {
+      "site": "0x408270",
+      "function": "0x4076e0",
+      "slot": "0x9547b8",
+      "key_fn": "0x4a54f8",
+      "key": "0xecd130",
+      "descriptor": "0x954780",
+      "seed": "0xa716ad2837532443",
+      "expected": "0x6ee2056d6d58b106",
+      "verified": true
+     },
+     {
+      "site": "0x53bf84",
+      "function": "0x53bd54",
+      "slot": "0x957da8",
+      "key_fn": "0x59a754",
+      "key": "0x3c7ca081",
+      "descriptor": "0x957d70",
+      "seed": "0xb91179d5ae4358e5",
+      "expected": "0x245ddfbfcaca0883",
+      "verified": true
+     },
+     {
+      "site": "0x53c314",
+      "function": "0x53bd54",
+      "slot": "0x957da8",
+      "key_fn": "0x59a754",
+      "key": "0x3c7ca081",
+      "descriptor": "0x957d70",
+      "seed": "0xb91179d5ae4358e5",
+      "expected": "0x245ddfbfcaca0883",
+      "verified": true
+     },
+     {
+      "site": "0x650a78",
+      "function": "0x64d8a8",
+      "slot": "0x9581c8",
+      "key_fn": "0x2c8640",
+      "key": "0x27f4d2d5",
+      "descriptor": "0x958190",
+      "seed": "0xc2fa37a1e76b1d39",
+      "expected": "0xac5095db28911c7b",
+      "verified": true
+     },
+     {
+      "site": "0x652268",
+      "function": "0x6521b4",
+      "slot": "0x9580d8",
+      "key_fn": "0x2c5d78",
+      "key": "0x11ada49e",
+      "descriptor": "0x958068",
+      "seed": "0x6e7f3fc3f13cfafc",
+      "expected": "0x2fa8925895cf0230",
+      "verified": true
+     },
+     {
+      "site": "0x659890",
+      "function": "0x653314",
+      "slot": "0x958160",
+      "key_fn": "0x2c6cf0",
+      "key": "0x1806dea2",
+      "descriptor": "0x958128",
+      "seed": "0x7511d27a097ac7ed",
+      "expected": "0x5ad45652b3d3c52d",
+      "verified": true
+     },
+     {
+      "site": "0x65a360",
+      "function": "0x653314",
+      "slot": "0x958160",
+      "key_fn": "0x2c6cf0",
+      "key": "0x1806dea2",
+      "descriptor": "0x958128",
+      "seed": "0x7511d27a097ac7ed",
+      "expected": "0x5ad45652b3d3c52d",
+      "verified": true
+     }
+    ]
+   },
+   "encrypted_direct_calls": [
+    {
+     "site": "0xbd4dc",
+     "function": "0xbd468",
+     "slot": "0x951500",
+     "key_fn": "0x1d9bd4",
+     "key": "0x3f24f710",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0xbd514",
+     "function": "0xbd468",
+     "slot": "0x951508",
+     "key_fn": "0x1daa98",
+     "key": "0x3a5bd864",
+     "target": "0xb2bc4"
+    },
+    {
+     "site": "0xbd628",
+     "function": "0xbd5fc",
+     "slot": "0x951510",
+     "key_fn": "0x1dab4c",
+     "key": "0x74268c6",
+     "target": "0xbd468"
+    },
+    {
+     "site": "0xbe180",
+     "function": "0xbe16c",
+     "slot": "0x951510",
+     "key_fn": "0x1dab4c",
+     "key": "0x74268c6",
+     "target": "0xbd468"
+    },
+    {
+     "site": "0xbffb4",
+     "function": "0xbffa4",
+     "slot": "0x951500",
+     "key_fn": "0x1d9bd4",
+     "key": "0x3f24f710",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0xc046c",
+     "function": "0xc044c",
+     "slot": "0x951500",
+     "key_fn": "0x1d9bd4",
+     "key": "0x3f24f710",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0xc058c",
+     "function": "0xc057c",
+     "slot": "0x951500",
+     "key_fn": "0x1d9bd4",
+     "key": "0x3f24f710",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0xddce0",
+     "function": "0xdd3d0",
+     "slot": "0x951560",
+     "key_fn": "0x69b8dc",
+     "key": "0x4b2048c",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0xfb7f8",
+     "function": "0xfb7e8",
+     "slot": "0x9515f8",
+     "key_fn": "0x96a84",
+     "key": "0xac49c06",
+     "target": "0xfb378"
+    },
+    {
+     "site": "0xfb888",
+     "function": "0xfb878",
+     "slot": "0x9515f8",
+     "key_fn": "0x96a84",
+     "key": "0xac49c06",
+     "target": "0xfb378"
+    },
+    {
+     "site": "0xfb918",
+     "function": "0xfb908",
+     "slot": "0x9515f8",
+     "key_fn": "0x96a84",
+     "key": "0xac49c06",
+     "target": "0xfb378"
+    },
+    {
+     "site": "0xfb9a8",
+     "function": "0xfb988",
+     "slot": "0x9515f8",
+     "key_fn": "0x96a84",
+     "key": "0xac49c06",
+     "target": "0xfb378"
+    },
+    {
+     "site": "0x144b48",
+     "function": "0x143ec8",
+     "slot": "0x952260",
+     "key_fn": "0x75833c",
+     "key": "0x285cffbe",
+     "target": "0x141edc"
+    },
+    {
+     "site": "0x144fa0",
+     "function": "0x143ec8",
+     "slot": "0x952260",
+     "key_fn": "0x75833c",
+     "key": "0x285cffbe",
+     "target": "0x141edc"
+    },
+    {
+     "site": "0x145130",
+     "function": "0x145118",
+     "slot": "0x9522d8",
+     "key_fn": "0x7586c0",
+     "key": "0x1bfe860e",
+     "target": "0x142870"
+    },
+    {
+     "site": "0x145178",
+     "function": "0x145118",
+     "slot": "0x9522d0",
+     "key_fn": "0x758774",
+     "key": "0x1223cc1e",
+     "target": "0x143ec4"
+    },
+    {
+     "site": "0x1b1db0",
+     "function": "0x1b1ba8",
+     "slot": "0x952b80",
+     "key_fn": "0x2bf520",
+     "key": "0x2551eac4",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x1b1f58",
+     "function": "0x1b1ee4",
+     "slot": "0x952b80",
+     "key_fn": "0x2bf520",
+     "key": "0x2551eac4",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x3f6940",
+     "function": "0x3f6428",
+     "slot": "0x954478",
+     "key_fn": "0x4a42b0",
+     "key": "0x11cc586c",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x3f7ad0",
+     "function": "0x3f75b8",
+     "slot": "0x954478",
+     "key_fn": "0x4a42b0",
+     "key": "0x11cc586c",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x400820",
+     "function": "0x400714",
+     "slot": "0x954480",
+     "key_fn": "0x4a5714",
+     "key": "0xdfd4a98",
+     "target": "0x3f5924"
+    },
+    {
+     "site": "0x400f1c",
+     "function": "0x400714",
+     "slot": "0x954478",
+     "key_fn": "0x4a42b0",
+     "key": "0x11cc586c",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x401740",
+     "function": "0x400714",
+     "slot": "0x954658",
+     "key_fn": "0x4a5c00",
+     "key": "0x10b772ca",
+     "target": "0x5a955c"
+    },
+    {
+     "site": "0x401800",
+     "function": "0x400714",
+     "slot": "0x954808",
+     "key_fn": "0x4a5a98",
+     "key": "0x2bc5d4d0",
+     "target": "0x4003e4"
+    },
+    {
+     "site": "0x401a74",
+     "function": "0x400714",
+     "slot": "0x954480",
+     "key_fn": "0x4a5714",
+     "key": "0xdfd4a98",
+     "target": "0x3f5924"
+    },
+    {
+     "site": "0x4026ac",
+     "function": "0x400714",
+     "slot": "0x954480",
+     "key_fn": "0x4a5714",
+     "key": "0xdfd4a98",
+     "target": "0x3f5924"
+    },
+    {
+     "site": "0x4028d0",
+     "function": "0x400714",
+     "slot": "0x954808",
+     "key_fn": "0x4a5a98",
+     "key": "0x2bc5d4d0",
+     "target": "0x4003e4"
+    },
+    {
+     "site": "0x402afc",
+     "function": "0x400714",
+     "slot": "0x954800",
+     "key_fn": "0x4a59e4",
+     "key": "0xe3da75e",
+     "target": "0x3f7f74"
+    },
+    {
+     "site": "0x402c60",
+     "function": "0x402c30",
+     "slot": "0x954478",
+     "key_fn": "0x4a42b0",
+     "key": "0x11cc586c",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x402e68",
+     "function": "0x402cbc",
+     "slot": "0x954858",
+     "key_fn": "0x4a5d68",
+     "key": "0x3570fa2e",
+     "target": "0x402c30"
+    },
+    {
+     "site": "0x402ea4",
+     "function": "0x402cbc",
+     "slot": "0x954850",
+     "key_fn": "0x4a5e1c",
+     "key": "0x1b9c77e",
+     "target": "0x400710"
+    },
+    {
+     "site": "0x4034ec",
+     "function": "0x4034d0",
+     "slot": "0x954860",
+     "key_fn": "0x4a5ed0",
+     "key": "0x9af8ba2",
+     "target": "0x402f88"
+    },
+    {
+     "site": "0x4042b4",
+     "function": "0x40412c",
+     "slot": "0x954478",
+     "key_fn": "0x4a42b0",
+     "key": "0x11cc586c",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x404438",
+     "function": "0x40412c",
+     "slot": "0x954478",
+     "key_fn": "0x4a42b0",
+     "key": "0x11cc586c",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x404de0",
+     "function": "0x40412c",
+     "slot": "0x954478",
+     "key_fn": "0x4a4148",
+     "key": "0x11cc586c",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x404e24",
+     "function": "0x40412c",
+     "slot": "0x954478",
+     "key_fn": "0x4a42b0",
+     "key": "0x11cc586c",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x407dc4",
+     "function": "0x4076e0",
+     "slot": "0x954478",
+     "key_fn": "0x4a42b0",
+     "key": "0x11cc586c",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x64bc44",
+     "function": "0x64ad08",
+     "slot": "0x957e48",
+     "key_fn": "0x2c7fec",
+     "key": "0x37123cd2",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x64cef4",
+     "function": "0x64c24c",
+     "slot": "0x957e48",
+     "key_fn": "0x2c7fec",
+     "key": "0x37123cd2",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x64d330",
+     "function": "0x64c24c",
+     "slot": "0x957e48",
+     "key_fn": "0x2c7fec",
+     "key": "0x37123cd2",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x64dd04",
+     "function": "0x64d8a8",
+     "slot": "0x957e48",
+     "key_fn": "0x2c7fec",
+     "key": "0x37123cd2",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x6509ac",
+     "function": "0x64d8a8",
+     "slot": "0x957e48",
+     "key_fn": "0x2c7fec",
+     "key": "0x37123cd2",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x65c830",
+     "function": "0x65c64c",
+     "slot": "0x957e48",
+     "key_fn": "0x2c7fec",
+     "key": "0x37123cd2",
+     "target": "0xb9a8c"
+    },
+    {
+     "site": "0x65c8d8",
+     "function": "0x65c8c4",
+     "slot": "0x958170",
+     "key_fn": "0x2c80a0",
+     "key": "0x2e1511da",
+     "target": "0x65c648"
+    }
+   ],
+   "other_encrypted_descriptors": [
+    {
+     "site": "0x33872c",
+     "function": "0x337ac4",
+     "slot": "0x953ac0",
+     "descriptor": "0x96c110"
+    },
+    {
+     "site": "0x338d90",
+     "function": "0x338bf8",
+     "slot": "0x953ac0",
+     "descriptor": "0x96c110"
+    },
+    {
+     "site": "0x64c934",
+     "function": "0x64c24c",
+     "slot": "0x958060",
+     "descriptor": "0x958058"
+    },
+    {
+     "site": "0x652484",
+     "function": "0x6521b4",
+     "slot": "0x958060",
+     "descriptor": "0x958058"
+    }
+   ],
+   "bi_txt": {
+    "sample": "reefx",
+    "cipher": {
+     "keyfn": "0x81aa2c",
+     "noncefn": "0x81aae0",
+     "initfn": "0x4db008",
+     "xorfn": "0x4db434",
+     "bi_ctor_callsite": "0x88437c",
+     "key": "da6098dd71f80b653fa90a75f0236d513b1b9b88a34bd5c1dbd3fd5b8247ca48",
+     "nonce": "1ba9ed8c1de71c50",
+     "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+    },
+    "header": {
+     "magic": "BI1\\n",
+     "nA": 0,
+     "nB": 2
+    },
+    "A_records": [],
+    "images": [
+     {
+      "uuid": "63FC991E-C897-37DF-9932-89DBBF92BDD0",
+      "image": "dylib",
+      "records": [
+       {
+        "type": 6,
+        "file_off": 92,
+        "size": 9355,
+        "count": 364,
+        "verified_against_dylib_binds": 364,
+        "first": [
+         [
+          "0x924000",
+          "_CFBundleGetInfoDictionary"
+         ],
+         [
+          "0x924008",
+          "_CFBundleGetMainBundle"
+         ],
+         [
+          "0x924010",
+          "_CFBundleGetValueForInfoDictionaryKey"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "uuid": "E842624E-87F5-3DA3-89C3-CFB4D8E2E5F2",
+      "image": "main_executable",
+      "records": [
+       {
+        "type": 2,
+        "file_off": 9447,
+        "size": 90208,
+        "count": 1754,
+        "parsed_bytes": 90208,
+        "slots_zero_in_exe": 1754,
+        "sections": {
+         "__got": 1754
+        },
+        "top_libraries": [
+         [
+          "/usr/lib/swift/libswiftCore.dylib",
+          429
+         ],
+         [
+          "/usr/lib/libSystem.B.dylib",
+          357
+         ],
+         [
+          "/usr/lib/swift/libswiftFoundation.dylib",
+          306
+         ],
+         [
+          "/usr/lib/libc++.1.dylib",
+          143
+         ],
+         [
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          86
+         ],
+         [
+          "/usr/lib/libobjc.A.dylib",
+          72
+         ]
+        ],
+        "first": [
+         [
+          "0x101836410",
+          2,
+          0,
+          "_$sS2SycfC"
+         ],
+         [
+          "0x101836418",
+          2,
+          0,
+          "_$sS2ayxGycfC"
+         ],
+         [
+          "0x101836420",
+          2,
+          0,
+          "_$sSD11descriptionSSvg"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "private_import_table": {
+    "setup": "0x4330a4",
+    "resolver": "0xa6414",
+    "syscall_ptr": "0x96c110",
+    "see": "research/crypto/REPORT.md, research/crypto/imports_reefx.json"
+   },
+   "functions": {
+    "stub_library": {
+     "0x375e84": [
+      "bool* IsStubLibrary"
+     ]
+    },
+    "dyld_stub_binder": {
+     "0x378f9c": [
+      "dyld_stub_binder"
+     ]
+    },
+    "syscall_gadget": {
+     "0x1bcb30": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ],
+     "0x337ac4": [
+      "/usr/lib/system/libsystem_kernel.dylib",
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x338bf8": [
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x53a63c": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ]
+    },
+    "dyld4_internals": {
+     "0x122d74": [
+      "/usr/lib/system/libdyld.dylib",
+      "__dyld4"
+     ],
+     "0x128b24": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x129888": [
+      "__objc_nlcatlist",
+      "__objc_nlclslist"
+     ],
+     "0x1bcb30": [
+      "/usr/lib/system/libdyld.dylib"
+     ]
+    },
+    "dsc_path": {
+     "0x8507e0": [
+      "/System/Library/Caches/com.apple.dyld/dyld_share",
+      "/System/Library/dyld/dyld_shared_cache_%s"
+     ]
+    },
+    "self_image_ostekake": {
+     "0x850a30": [
+      "__ostekake"
+     ]
+    },
+    "config_files": {
+     "0x1b1ba8": [
+      "/config-encrypt.txt"
+     ],
+     "0x883e18": [
+      "%s/%s.txt"
+     ]
+    },
+    "bi_store_ctor": {
+     "0x884070": [
+      "bi"
+     ],
+     "0x8842dc": [
+      "bi"
+     ],
+     "0x884348": [
+      "bi"
+     ]
+    },
+    "bi_parser": {
+     "0x884468": [
+      "BI1\n"
+     ]
+    },
+    "shhash": {
+     "0xbc794": [
+      "&shhash="
+     ]
+    },
+    "codesign_allocate": {
+     "0x3251c8": [
+      "/usr/bin/codesign_allocate"
+     ]
+    },
+    "dopamine_dyld": {
+     "0x327984": [
+      "__ZN5dyld413ProcessConfig8Security7getAMFIERKNS0",
+      "antihook_stub_q"
+     ]
+    },
+    "dyld_env": {
+     "0x4b8d68": [
+      "DYLD_IMAGE_SUFFIX"
+     ],
+     "0x4baee4": [
+      "DYLD_LIBRARY_PATH"
+     ]
+    },
+    "text_names": {
+     "0x337ac4": [
+      "__TEXT",
+      "__text"
+     ],
+     "0x74d11c": [
+      "__TEXT",
+      "__text"
+     ]
+    },
+    "objc_trampolines": {
+     "0x698810": [
+      "/usr/lib/libobjc-trampolines.dylib"
+     ]
+    },
+    "codesign_cert": {
+     "0x6a4344": [
+      "Apple iPhone Certification Authority",
+      "Apple iPhone OS Application Signing"
+     ]
+    },
+    "report_selectors": {
+     "0xfade4": [
+      "systemIntegrityProtectionStatus:"
+     ],
+     "0xfaf00": [
+      "repackagingStatus:"
+     ],
+     "0xfb0d4": [
+      "hookingFrameworksDetected"
+     ]
+    },
+    "whitelist": {
+     "0x3c5d00": [
+      "whitelist",
+      "whitelist-anyroot"
+     ]
+    },
+    "hook_framework_names": {
+     "0x4d2120": [
+      "FridaAgent",
+      "MSHookFunction",
+      "MobileSubstrate",
+      "SubHookFunction",
+      "SubstrateLoader",
+      "systemhook"
+     ]
+    },
+    "sysfunc_dladdr_check": {
+     "0x1a4de4": [
+      "SecKeyVerifySignature",
+      "_dyld_get_image_header",
+      "_dyld_register_func_for_add_image",
+      "dladdr",
+      "dlsym",
+      "ptrace",
+      "vm_region_64"
+     ]
+    },
+    "mig_vm_protect": {
+     "0x15206c": [
+      "mig_id_vm_protect_4802"
+     ],
+     "0x603064": [
+      "mig_id_vm_protect_4802"
+     ]
+    },
+    "mig_vm_write": {
+     "0x1553b8": [
+      "mig_id_vm_write_4806"
+     ]
+    },
+    "xxhash_impl": {
+     "0x44d534": [
+      "xxh64_P5"
+     ],
+     "0x44e91c": [
+      "xxh64_P5"
+     ]
+    },
+    "objc_imp_dladdr_check": {
+     "0x174760": [
+      "method_getImplementation+dladdr"
+     ]
+    },
+    "objc_imp_lookup": {
+     "0x173a14": [
+      "method_getImplementation"
+     ],
+     "0x173b04": [
+      "method_getImplementation"
+     ],
+     "0x1769fc": [
+      "method_getImplementation"
+     ],
+     "0x178230": [
+      "method_getImplementation"
+     ],
+     "0x6ab264": [
+      "method_getImplementation"
+     ]
+    },
+    "vm_exec_region_scanner": {
+     "0x698c20": [
+      "vm_region_64+dladdr"
+     ]
+    },
+    "vm_region_64_user": {
+     "0x326798": [
+      "vm_region_64"
+     ]
+    },
+    "vm_region_recurse_user": {
+     "0x15870c": [
+      "vm_region_recurse_64"
+     ],
+     "0x37513c": [
+      "vm_region_recurse_64"
+     ],
+     "0x84f220": [
+      "vm_region_recurse_64"
+     ]
+    },
+    "objc_swizzle_installer": {
+     "0x175cdc": [
+      "method_exchangeImplementations"
+     ]
+    },
+    "private_import_setup": {
+     "0x4330a4": [
+      "resolver=0xa6414"
+     ]
+    }
+   }
+  },
+  "mobileappx": {
+   "app": "myRaiffeisen 26.27.0",
+   "dylib_uuid": "6C0D057C-9A43-37EB-8B6C-0150B9FE926D",
+   "text_section": [
+    "0x6ee0",
+    "0x8fad9c"
+   ],
+   "ostekake": {
+    "addr": "0x9d5a18",
+    "bytes": "01090002030000010000000000000000"
+   },
+   "text_xxh64": {
+    "hash_entry": "0x723b90",
+    "range": [
+     "0x6ee0",
+     "0x8fad9c"
+    ],
+    "n_checks": 12,
+    "n_distinct": 11,
+    "all_verified": true,
+    "checks": [
+     {
+      "site": "0xf7c9c",
+      "function": "0xf7ba0",
+      "slot": "0x9c5ab8",
+      "key_fn": "0x5022c8",
+      "key": "0x659121e",
+      "descriptor": "0x9c5a80",
+      "seed": "0xa49d0b215a38323e",
+      "expected": "0x86b4edce28c72408",
+      "verified": true
+     },
+     {
+      "site": "0xfb934",
+      "function": "0xfb4c8",
+      "slot": "0x9c59c8",
+      "key_fn": "0x4ff898",
+      "key": "0x194ea1de",
+      "descriptor": "0x9c5958",
+      "seed": "0x4b2a2580dda06969",
+      "expected": "0xbb95d22dd08b95c2",
+      "verified": true
+     },
+     {
+      "site": "0x103e34",
+      "function": "0xfc9a8",
+      "slot": "0x9c5a50",
+      "key_fn": "0x5008c4",
+      "key": "0x3372f1fe",
+      "descriptor": "0x9c5a18",
+      "seed": "0xb84a950a6c89505b",
+      "expected": "0x18f7159b4cb3d514",
+      "verified": true
+     },
+     {
+      "site": "0x107a04",
+      "function": "0xfc9a8",
+      "slot": "0x9c5a50",
+      "key_fn": "0x5008c4",
+      "key": "0x3372f1fe",
+      "descriptor": "0x9c5a18",
+      "seed": "0xb84a950a6c89505b",
+      "expected": "0x18f7159b4cb3d514",
+      "verified": true
+     },
+     {
+      "site": "0x41e660",
+      "function": "0x41ddf4",
+      "slot": "0x9c5df8",
+      "key_fn": "0x5ec464",
+      "key": "0x11d3908a",
+      "descriptor": "0x9c5dc0",
+      "seed": "0xd767e56e95251a83",
+      "expected": "0x663da96712a72586",
+      "verified": true
+     },
+     {
+      "site": "0x54d760",
+      "function": "0x54d374",
+      "slot": "0x9c6470",
+      "key_fn": "0x6aaac4",
+      "key": "0x3c6a45b7",
+      "descriptor": "0x9c6438",
+      "seed": "0xb434a97d60032259",
+      "expected": "0xb32d38a850fd579a",
+      "verified": true
+     },
+     {
+      "site": "0x54db98",
+      "function": "0x54dac8",
+      "slot": "0x9c64b0",
+      "key_fn": "0x6aab78",
+      "key": "0x1bd5e8ed",
+      "descriptor": "0x9c6478",
+      "seed": "0x43d0883ec73eb894",
+      "expected": "0xba10216b4acd5b7a",
+      "verified": true
+     },
+     {
+      "site": "0x551b68",
+      "function": "0x54e294",
+      "slot": "0x9c6500",
+      "key_fn": "0x6abba4",
+      "key": "0x3b4f29b0",
+      "descriptor": "0x9c64c8",
+      "seed": "0x766bb92cfcd20e0c",
+      "expected": "0xa0c08a35f3a0a837",
+      "verified": true
+     },
+     {
+      "site": "0x553a14",
+      "function": "0x5535ac",
+      "slot": "0x9c6580",
+      "key_fn": "0x6abf28",
+      "key": "0x4e4765c",
+      "descriptor": "0x9c6548",
+      "seed": "0xb6efbb9e323c556a",
+      "expected": "0x3a101ddf2b3899f9",
+      "verified": true
+     },
+     {
+      "site": "0x554d10",
+      "function": "0x554c40",
+      "slot": "0x9c65d0",
+      "key_fn": "0x6ac414",
+      "key": "0x16aeefb1",
+      "descriptor": "0x9c6598",
+      "seed": "0x2165e5a9e87a8e93",
+      "expected": "0x2d6f11e8c5530bc",
+      "verified": true
+     },
+     {
+      "site": "0x555540",
+      "function": "0x55549c",
+      "slot": "0x9c6430",
+      "key_fn": "0x6aa95c",
+      "key": "0x34bf23be",
+      "descriptor": "0x9c63f8",
+      "seed": "0xfe7df3aa62599f65",
+      "expected": "0xa7e7123b6abd27fc",
+      "verified": true
+     },
+     {
+      "site": "0x5588a0",
+      "function": "0x55818c",
+      "slot": "0x9c6540",
+      "key_fn": "0x6abc58",
+      "key": "0x163a050a",
+      "descriptor": "0x9c6508",
+      "seed": "0xe30879dc037a1021",
+      "expected": "0x344853f73ae7c323",
+      "verified": true
+     }
+    ]
+   },
+   "encrypted_direct_calls": [
+    {
+     "site": "0xa1bfc",
+     "function": "0xa1bec",
+     "slot": "0x9c56a0",
+     "key_fn": "0x5f4d04",
+     "key": "0x1a062ba6",
+     "target": "0xa16c0"
+    },
+    {
+     "site": "0xa1c8c",
+     "function": "0xa1c7c",
+     "slot": "0x9c56a0",
+     "key_fn": "0x5f4d04",
+     "key": "0x1a062ba6",
+     "target": "0xa16c0"
+    },
+    {
+     "site": "0xa1d1c",
+     "function": "0xa1d0c",
+     "slot": "0x9c56a0",
+     "key_fn": "0x5f4d04",
+     "key": "0x1a062ba6",
+     "target": "0xa16c0"
+    },
+    {
+     "site": "0xa1dac",
+     "function": "0xa1d8c",
+     "slot": "0x9c56a0",
+     "key_fn": "0x5f4d04",
+     "key": "0x1a062ba6",
+     "target": "0xa16c0"
+    },
+    {
+     "site": "0xf6400",
+     "function": "0xf62b4",
+     "slot": "0x9c5728",
+     "key_fn": "0x501d28",
+     "key": "0x21249cd6",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0xf7614",
+     "function": "0xf755c",
+     "slot": "0x9c5728",
+     "key_fn": "0x501d28",
+     "key": "0x21249cd6",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0xfa670",
+     "function": "0xf7ba0",
+     "slot": "0x9c5728",
+     "key_fn": "0x501d28",
+     "key": "0x21249cd6",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x109e7c",
+     "function": "0x109e68",
+     "slot": "0x9c5a60",
+     "key_fn": "0x501ddc",
+     "key": "0x1a21a9f0",
+     "target": "0x109cb8"
+    },
+    {
+     "site": "0x11d158",
+     "function": "0x11c440",
+     "slot": "0x9c5b00",
+     "key_fn": "0x8c4a74",
+     "key": "0x32f95c70",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x11d190",
+     "function": "0x11c440",
+     "slot": "0x9c5b08",
+     "key_fn": "0x8c5938",
+     "key": "0x18f278e6",
+     "target": "0x36092c"
+    },
+    {
+     "site": "0x11d2a4",
+     "function": "0x11d278",
+     "slot": "0x9c5b10",
+     "key_fn": "0x8c59ec",
+     "key": "0x2a1cf174",
+     "target": "0x11d0e4"
+    },
+    {
+     "site": "0x11ddfc",
+     "function": "0x11dde8",
+     "slot": "0x9c5b10",
+     "key_fn": "0x8c59ec",
+     "key": "0x2a1cf174",
+     "target": "0x11d0e4"
+    },
+    {
+     "site": "0x12014c",
+     "function": "0x12013c",
+     "slot": "0x9c5b00",
+     "key_fn": "0x8c4a74",
+     "key": "0x32f95c70",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x120604",
+     "function": "0x1205e4",
+     "slot": "0x9c5b00",
+     "key_fn": "0x8c4a74",
+     "key": "0x32f95c70",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x120724",
+     "function": "0x120714",
+     "slot": "0x9c5b00",
+     "key_fn": "0x8c4a74",
+     "key": "0x32f95c70",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x41e380",
+     "function": "0x41ddf4",
+     "slot": "0x9c5d90",
+     "key_fn": "0x5ec518",
+     "key": "0x383e604e",
+     "target": "0x41d238"
+    },
+    {
+     "site": "0x41e934",
+     "function": "0x41e91c",
+     "slot": "0x9c5e08",
+     "key_fn": "0x5ec89c",
+     "key": "0xffc46cc",
+     "target": "0x41d864"
+    },
+    {
+     "site": "0x41e97c",
+     "function": "0x41e91c",
+     "slot": "0x9c5e00",
+     "key_fn": "0x5ec950",
+     "key": "0x168c43cc",
+     "target": "0x41ddf0"
+    },
+    {
+     "site": "0x438398",
+     "function": "0x437bb4",
+     "slot": "0x9c5ee8",
+     "key_fn": "0x3088a4",
+     "key": "0xb629a2a",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x4384a8",
+     "function": "0x437bb4",
+     "slot": "0x9c5ee8",
+     "key_fn": "0x3088a4",
+     "key": "0xb629a2a",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x4be3bc",
+     "function": "0x4be36c",
+     "slot": "0x9c6100",
+     "key_fn": "0xc1cb4",
+     "key": "0xf80e54e",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x54d92c",
+     "function": "0x54d374",
+     "slot": "0x9c6210",
+     "key_fn": "0x6aaa10",
+     "key": "0x1d3c660c",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x54e124",
+     "function": "0x54dac8",
+     "slot": "0x9c6210",
+     "key_fn": "0x6aaa10",
+     "key": "0x1d3c660c",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x5536bc",
+     "function": "0x5535ac",
+     "slot": "0x9c63e0",
+     "key_fn": "0x6ac360",
+     "key": "0x1a3703d6",
+     "target": "0x1652c4"
+    },
+    {
+     "site": "0x5537f8",
+     "function": "0x5535ac",
+     "slot": "0x9c6218",
+     "key_fn": "0x6abe74",
+     "key": "0x18c827ac",
+     "target": "0x54c990"
+    },
+    {
+     "site": "0x553bd8",
+     "function": "0x5535ac",
+     "slot": "0x9c6218",
+     "key_fn": "0x6abe74",
+     "key": "0x18c827ac",
+     "target": "0x54c990"
+    },
+    {
+     "site": "0x5542f8",
+     "function": "0x5535ac",
+     "slot": "0x9c6588",
+     "key_fn": "0x6ac144",
+     "key": "0x206a6b12",
+     "target": "0x54e290"
+    },
+    {
+     "site": "0x554374",
+     "function": "0x5535ac",
+     "slot": "0x9c6210",
+     "key_fn": "0x6aaa10",
+     "key": "0x1d3c660c",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x554434",
+     "function": "0x5535ac",
+     "slot": "0x9c6590",
+     "key_fn": "0x6ac1f8",
+     "key": "0x376d93c",
+     "target": "0x553344"
+    },
+    {
+     "site": "0x5544ac",
+     "function": "0x5535ac",
+     "slot": "0x9c6588",
+     "key_fn": "0x6ac144",
+     "key": "0x206a6b12",
+     "target": "0x54e290"
+    },
+    {
+     "site": "0x5545c4",
+     "function": "0x5535ac",
+     "slot": "0x9c6210",
+     "key_fn": "0x6aaa10",
+     "key": "0x1d3c660c",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x5546a4",
+     "function": "0x5535ac",
+     "slot": "0x9c63e0",
+     "key_fn": "0x6ac360",
+     "key": "0x1a3703d6",
+     "target": "0x1652c4"
+    },
+    {
+     "site": "0x554b98",
+     "function": "0x554b40",
+     "slot": "0x9c65e0",
+     "key_fn": "0x6ac4c8",
+     "key": "0x2df32302",
+     "target": "0x554a08"
+    },
+    {
+     "site": "0x554be4",
+     "function": "0x554b40",
+     "slot": "0x9c65d8",
+     "key_fn": "0x6ac57c",
+     "key": "0xe4af882",
+     "target": "0x5535a8"
+    },
+    {
+     "site": "0x554f68",
+     "function": "0x554f4c",
+     "slot": "0x9c65e8",
+     "key_fn": "0x6ac630",
+     "key": "0x349cb15a",
+     "target": "0x554c3c"
+    },
+    {
+     "site": "0x5556d4",
+     "function": "0x55549c",
+     "slot": "0x9c6210",
+     "key_fn": "0x6aa8a8",
+     "key": "0x1d3c660c",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x555948",
+     "function": "0x55549c",
+     "slot": "0x9c6210",
+     "key_fn": "0x6aaa10",
+     "key": "0x1d3c660c",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x55598c",
+     "function": "0x55549c",
+     "slot": "0x9c6210",
+     "key_fn": "0x6aaa10",
+     "key": "0x1d3c660c",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x558844",
+     "function": "0x55818c",
+     "slot": "0x9c6210",
+     "key_fn": "0x6aaa10",
+     "key": "0x1d3c660c",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x724374",
+     "function": "0x724164",
+     "slot": "0x9d4cb0",
+     "key_fn": "0x351020",
+     "key": "0x29f57172",
+     "target": "0x15a3cc"
+    },
+    {
+     "site": "0x72451c",
+     "function": "0x7244a8",
+     "slot": "0x9d4cb0",
+     "key_fn": "0x351020",
+     "key": "0x29f57172",
+     "target": "0x15a3cc"
+    }
+   ],
+   "other_encrypted_descriptors": [
+    {
+     "site": "0xf7924",
+     "function": "0xf755c",
+     "slot": "0x9c5950",
+     "descriptor": "0x9c5948"
+    },
+    {
+     "site": "0xfbb30",
+     "function": "0xfb4c8",
+     "slot": "0x9c5950",
+     "descriptor": "0x9c5948"
+    },
+    {
+     "site": "0x5a5920",
+     "function": "0x5a5478",
+     "slot": "0x9d21c8",
+     "descriptor": "0x9df6c8"
+    },
+    {
+     "site": "0x5a5b24",
+     "function": "0x5a5478",
+     "slot": "0x9d21c8",
+     "descriptor": "0x9df6c8"
+    },
+    {
+     "site": "0x5a61dc",
+     "function": "0x5a60ac",
+     "slot": "0x9d21c8",
+     "descriptor": "0x9df6c8"
+    }
+   ],
+   "bi_txt": {
+    "sample": "mobileappx",
+    "cipher": {
+     "keyfn": "0x872448",
+     "noncefn": "0x8724fc",
+     "initfn": "0xf5748",
+     "xorfn": "0xf5b90",
+     "bi_ctor_callsite": "0x611d4c",
+     "key": "e0949c8ca667a2071221bfe4fa2cd7ffe8dd7f08f21f8766fd6b504daf9dc484",
+     "nonce": "24de02d7e0e8715b",
+     "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+    },
+    "header": {
+     "magic": "BI1\\n",
+     "nA": 0,
+     "nB": 3
+    },
+    "A_records": [],
+    "images": [
+     {
+      "uuid": "6C0D057C-9A43-37EB-8B6C-0150B9FE926D",
+      "image": "dylib",
+      "records": [
+       {
+        "type": 6,
+        "file_off": 144,
+        "size": 9141,
+        "count": 356,
+        "verified_against_dylib_binds": 356,
+        "first": [
+         [
+          "0x994000",
+          "_CFBundleGetInfoDictionary"
+         ],
+         [
+          "0x994008",
+          "_CFBundleGetMainBundle"
+         ],
+         [
+          "0x994010",
+          "_CFBundleGetValueForInfoDictionaryKey"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "uuid": "B44D0EEB-3510-360D-AF28-BC81BAC06126",
+      "image": "unknown",
+      "records": [
+       {
+        "type": 6,
+        "file_off": 9285,
+        "size": 9157,
+        "count": 357,
+        "verified_against_dylib_binds": 0,
+        "first": [
+         [
+          "0xdd8000",
+          "_CFBundleGetInfoDictionary"
+         ],
+         [
+          "0xdd8008",
+          "_CFBundleGetMainBundle"
+         ],
+         [
+          "0xdd8010",
+          "_CFBundleGetValueForInfoDictionaryKey"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "uuid": "F5285567-F87A-3611-BE05-B5E0F7EF5F9C",
+      "image": "main_executable",
+      "records": [
+       {
+        "type": 5,
+        "file_off": 18442,
+        "size": 358405,
+        "hex_head": "d11000000000000000000000d0c90000310000000000000008ca0000580000000000000036ca0000a5000000000000008aca0000cc00000000000000b8ca0000650100000000000058cb0000bf01000000000000b9cb00000002000000000000"
+       },
+       {
+        "type": 3,
+        "file_off": 376847,
+        "size": 1733,
+        "count": 108,
+        "word": 8,
+        "patches": [
+         [
+          "0x102565ad0",
+          "0x101d8f838",
+          "0000000000000000",
+          "__mod_init_func",
+          "__text"
+         ],
+         [
+          "0x102565ad8",
+          "0x101d8f868",
+          "0000000000000000",
+          "__mod_init_func",
+          "__text"
+         ],
+         [
+          "0x102565ae0",
+          "0x101d8f8a0",
+          "0000000000000000",
+          "__mod_init_func",
+          "__text"
+         ],
+         [
+          "0x102565ae8",
+          "0x101d8f8d0",
+          "0000000000000000",
+          "__mod_init_func",
+          "__text"
+         ],
+         [
+          "0x102565af0",
+          "0x101d8f900",
+          "0000000000000000",
+          "__mod_init_func",
+          "__text"
+         ],
+         [
+          "0x102565af8",
+          "0x101d8f930",
+          "0000000000000000",
+          "__mod_init_func",
+          "__text"
+         ],
+         [
+          "0x102565b00",
+          "0x101d8f960",
+          "0000000000000000",
+          "__mod_init_func",
+          "__text"
+         ],
+         [
+          "0x102565b08",
+          "0x101d8f990",
+          "0000000000000000",
+          "__mod_init_func",
+          "__text"
+         ]
+        ],
+        "patches_note": "first 8 of 108 shown"
+       }
+      ]
+     }
+    ]
+   },
+   "private_import_table": {
+    "setup": "0x5d9260",
+    "resolver": "0x5c73b8",
+    "syscall_ptr": "0x9df6c8",
+    "see": "research/crypto/REPORT.md, research/crypto/imports_mobileappx.json"
+   },
+   "functions": {
+    "dyld_env": {
+     "0x741c4c": [
+      "DYLD_IMAGE_SUFFIX"
+     ],
+     "0x743768": [
+      "DYLD_LIBRARY_PATH"
+     ]
+    },
+    "whitelist": {
+     "0x4df4e4": [
+      "whitelist",
+      "whitelist-anyroot"
+     ]
+    },
+    "dyld4_internals": {
+     "0x5fd9e4": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x8edf5c": [
+      "/usr/lib/system/libdyld.dylib",
+      "__dyld4"
+     ],
+     "0x8f2598": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x8f2c9c": [
+      "__objc_nlcatlist",
+      "__objc_nlclslist"
+     ]
+    },
+    "report_selectors": {
+     "0x4bda08": [
+      "systemIntegrityProtectionStatus:"
+     ],
+     "0x4bdb74": [
+      "repackagingStatus:"
+     ],
+     "0x4bddc8": [
+      "hookingFrameworksDetected"
+     ]
+    },
+    "objc_trampolines": {
+     "0x684710": [
+      "/usr/lib/libobjc-trampolines.dylib"
+     ]
+    },
+    "syscall_gadget": {
+     "0x5a5478": [
+      "/usr/lib/system/libsystem_kernel.dylib",
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x5a60ac": [
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x5fd9e4": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ],
+     "0x8e8b58": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ]
+    },
+    "config_files": {
+     "0x6117e8": [
+      "%s/%s.txt"
+     ],
+     "0x724164": [
+      "/config-encrypt.txt"
+     ]
+    },
+    "codesign_allocate": {
+     "0x7750bc": [
+      "/usr/bin/codesign_allocate"
+     ]
+    },
+    "dopamine_dyld": {
+     "0x7767d4": [
+      "__ZN5dyld413ProcessConfig8Security7getAMFIERKNS0",
+      "antihook_stub_q"
+     ]
+    },
+    "bi_store_ctor": {
+     "0x611a40": [
+      "bi"
+     ],
+     "0x611cac": [
+      "bi"
+     ],
+     "0x611d18": [
+      "bi"
+     ]
+    },
+    "bi_parser": {
+     "0x611e38": [
+      "BI1\n"
+     ]
+    },
+    "stub_library": {
+     "0x11ab70": [
+      "bool* IsStubLibrary"
+     ]
+    },
+    "hook_framework_names": {
+     "0x387ad4": [
+      "FridaAgent",
+      "MSHookFunction",
+      "MobileSubstrate",
+      "SubHookFunction",
+      "SubstrateLoader",
+      "systemhook"
+     ]
+    },
+    "sysfunc_dladdr_check": {
+     "0x299c98": [
+      "SecKeyVerifySignature",
+      "_dyld_get_image_header",
+      "_dyld_register_func_for_add_image",
+      "dladdr",
+      "dlsym",
+      "ptrace",
+      "vm_region_64"
+     ]
+    },
+    "text_names": {
+     "0x5a5478": [
+      "__TEXT",
+      "__text"
+     ],
+     "0x609a70": [
+      "__TEXT",
+      "__text"
+     ]
+    },
+    "dyld_stub_binder": {
+     "0x2971a8": [
+      "dyld_stub_binder"
+     ]
+    },
+    "dsc_path": {
+     "0x26c454": [
+      "/System/Library/Caches/com.apple.dyld/dyld_share",
+      "/System/Library/dyld/dyld_shared_cache_%s"
+     ]
+    },
+    "self_image_ostekake": {
+     "0x26c6a4": [
+      "__ostekake"
+     ]
+    },
+    "codesign_cert": {
+     "0x251eb0": [
+      "Apple iPhone Certification Authority",
+      "Apple iPhone OS Application Signing"
+     ]
+    },
+    "shhash": {
+     "0x11c440": [
+      "&shhash="
+     ]
+    },
+    "mig_vm_protect": {
+     "0x15a400": [
+      "mig_id_vm_protect_4802"
+     ],
+     "0x788ee4": [
+      "mig_id_vm_protect_4802"
+     ],
+     "0x823350": [
+      "mig_id_vm_protect_4802"
+     ]
+    },
+    "sha256": {
+     "0x3283f8": [
+      "sha256_K0"
+     ]
+    },
+    "mig_vm_write": {
+     "0x565404": [
+      "mig_id_vm_write_4806"
+     ]
+    },
+    "xxhash_impl": {
+     "0x721d0c": [
+      "xxh64_P5"
+     ],
+     "0x723100": [
+      "xxh64_P5"
+     ]
+    },
+    "codesig_parser": {
+     "0x88f664": [
+      "CSMAGIC_EMBEDDED_SIG"
+     ],
+     "0x88f6d8": [
+      "CSMAGIC_CODEDIRECTORY"
+     ]
+    },
+    "objc_imp_lookup": {
+     "0x424670": [
+      "method_getImplementation"
+     ],
+     "0x70f2cc": [
+      "method_getImplementation"
+     ],
+     "0x710168": [
+      "method_getImplementation"
+     ]
+    },
+    "vm_exec_region_scanner": {
+     "0x68470c": [
+      "vm_region_64+dladdr"
+     ]
+    },
+    "vm_region_64_user": {
+     "0x775d1c": [
+      "vm_region_64"
+     ]
+    },
+    "vm_region_recurse_user": {
+     "0x26af4c": [
+      "vm_region_recurse_64"
+     ],
+     "0x447c90": [
+      "vm_region_recurse_64"
+     ],
+     "0x5fc85c": [
+      "vm_region_recurse_64"
+     ]
+    },
+    "objc_swizzle_installer": {
+     "0x70e5a0": [
+      "method_exchangeImplementations"
+     ]
+    },
+    "private_import_setup": {
+     "0x5d9260": [
+      "resolver=0x5c73b8"
+     ]
+    }
+   }
+  },
+  "newstatex": {
+   "app": "PUBG New State 0.9.99",
+   "dylib_uuid": "46CDFE2E-EFEB-3F64-9D89-12454703D415",
+   "text_section": [
+    "0x6a80",
+    "0x8f9ab0"
+   ],
+   "ostekake": {
+    "addr": "0x9dbec0",
+    "bytes": "01080104030000010000000000000000"
+   },
+   "text_xxh64": {
+    "hash_entry": "0x1a902c",
+    "range": [
+     "0x6a80",
+     "0x8f9ab0"
+    ],
+    "n_checks": 15,
+    "n_distinct": 12,
+    "all_verified": true,
+    "checks": [
+     {
+      "site": "0xb5d64",
+      "function": "0xb5c28",
+      "slot": "0x9c5a28",
+      "key_fn": "0x7651c4",
+      "key": "0x184fdde8",
+      "descriptor": "0x9c59f0",
+      "seed": "0x9f22f0e4f3e826f9",
+      "expected": "0xbd25e5d21867c188",
+      "verified": true
+     },
+     {
+      "site": "0xb6140",
+      "function": "0xb5c28",
+      "slot": "0x9c5a28",
+      "key_fn": "0x7651c4",
+      "key": "0x184fdde8",
+      "descriptor": "0x9c59f0",
+      "seed": "0x9f22f0e4f3e826f9",
+      "expected": "0xbd25e5d21867c188",
+      "verified": true
+     },
+     {
+      "site": "0x376bf4",
+      "function": "0x3765e4",
+      "slot": "0x9c78a8",
+      "key_fn": "0x1ce4f4",
+      "key": "0xb8fc435",
+      "descriptor": "0x9c7870",
+      "seed": "0xb77601f6172e3161",
+      "expected": "0xb8431017dc010af1",
+      "verified": true
+     },
+     {
+      "site": "0x377410",
+      "function": "0x3765e4",
+      "slot": "0x9c78a8",
+      "key_fn": "0x1ce4f4",
+      "key": "0xb8fc435",
+      "descriptor": "0x9c7870",
+      "seed": "0xb77601f6172e3161",
+      "expected": "0xb8431017dc010af1",
+      "verified": true
+     },
+     {
+      "site": "0x41d764",
+      "function": "0x41d52c",
+      "slot": "0x9c81a8",
+      "key_fn": "0x81194",
+      "key": "0x1fad8ccc",
+      "descriptor": "0x9c8170",
+      "seed": "0x75802ab8ee4ca569",
+      "expected": "0x2b7e46752ff9a5c5",
+      "verified": true
+     },
+     {
+      "site": "0x42285c",
+      "function": "0x422590",
+      "slot": "0x9c80b8",
+      "key_fn": "0x7e8cc",
+      "key": "0x4dfc2b6",
+      "descriptor": "0x9c8048",
+      "seed": "0xe1b3b5b488bd910d",
+      "expected": "0x1d743769e9d38e1c",
+      "verified": true
+     },
+     {
+      "site": "0x426418",
+      "function": null,
+      "slot": "0x9c8140",
+      "key_fn": "0x7f844",
+      "key": "0x25709404",
+      "descriptor": "0x9c8108",
+      "seed": "0x997bb8f08471ab5c",
+      "expected": "0xb658e642815d6788",
+      "verified": true
+     },
+     {
+      "site": "0x67aa84",
+      "function": "0x67a78c",
+      "slot": "0x9c8e38",
+      "key_fn": "0x8e4ae0",
+      "key": "0x1e447c8c",
+      "descriptor": "0x9c8e00",
+      "seed": "0x8d405083f0013301",
+      "expected": "0xe0ba35a707a0707e",
+      "verified": true
+     },
+     {
+      "site": "0x67add8",
+      "function": "0x67a78c",
+      "slot": "0x9c8e38",
+      "key_fn": "0x8e4ae0",
+      "key": "0x1e447c8c",
+      "descriptor": "0x9c8e00",
+      "seed": "0x8d405083f0013301",
+      "expected": "0xe0ba35a707a0707e",
+      "verified": true
+     },
+     {
+      "site": "0x67b5fc",
+      "function": "0x67b12c",
+      "slot": "0x9c8e78",
+      "key_fn": "0x8e4b94",
+      "key": "0x3c5a3ef",
+      "descriptor": "0x9c8e40",
+      "seed": "0x2dc7683da6b16a3a",
+      "expected": "0x4eeb5eb1eb9bc840",
+      "verified": true
+     },
+     {
+      "site": "0x67ff18",
+      "function": "0x67b934",
+      "slot": "0x9c8ec8",
+      "key_fn": "0x8e5bc0",
+      "key": "0xbf6f808",
+      "descriptor": "0x9c8e90",
+      "seed": "0x5da318d0bdc4186c",
+      "expected": "0x8f6913433592c234",
+      "verified": true
+     },
+     {
+      "site": "0x6826a8",
+      "function": "0x681650",
+      "slot": "0x9c8f48",
+      "key_fn": "0x8e5f44",
+      "key": "0x8464972",
+      "descriptor": "0x9c8f10",
+      "seed": "0xffba603f4648111d",
+      "expected": "0xbed39b19e5e8a060",
+      "verified": true
+     },
+     {
+      "site": "0x68370c",
+      "function": "0x68345c",
+      "slot": "0x9c8f98",
+      "key_fn": "0x8e6430",
+      "key": "0x1f80166a",
+      "descriptor": "0x9c8f60",
+      "seed": "0x77e596790f4a814a",
+      "expected": "0xcab79b13a68214f3",
+      "verified": true
+     },
+     {
+      "site": "0x684554",
+      "function": "0x6843f4",
+      "slot": "0x9c8df8",
+      "key_fn": "0x8e4978",
+      "key": "0x117d13d9",
+      "descriptor": "0x9c8dc0",
+      "seed": "0x798c090da8ee3b9",
+      "expected": "0xa61c8d72a5b46802",
+      "verified": true
+     },
+     {
+      "site": "0x687f28",
+      "function": "0x687274",
+      "slot": "0x9c8f08",
+      "key_fn": "0x8e5c74",
+      "key": "0x3df4c225",
+      "descriptor": "0x9c8ed0",
+      "seed": "0x3d3da6cfad78544e",
+      "expected": "0x8691d577b1c42051",
+      "verified": true
+     }
+    ]
+   },
+   "encrypted_direct_calls": [
+    {
+     "site": "0x1a9d78",
+     "function": "0x1a9610",
+     "slot": "0x9c67f0",
+     "key_fn": "0x27f71c",
+     "key": "0x2308c79a",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x1aa150",
+     "function": "0x1a9610",
+     "slot": "0x9c67f0",
+     "key_fn": "0x27f71c",
+     "key": "0x2308c79a",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x236a58",
+     "function": "0x236a18",
+     "slot": "0x9c7110",
+     "key_fn": "0x7c65ec",
+     "key": "0x1167ef78",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x3770ec",
+     "function": "0x3765e4",
+     "slot": "0x9c7840",
+     "key_fn": "0x1ce5a8",
+     "key": "0xba9dad0",
+     "target": "0x374b34"
+    },
+    {
+     "site": "0x41c248",
+     "function": "0x41af90",
+     "slot": "0x9c7e28",
+     "key_fn": "0x80b40",
+     "key": "0xdfe18ce",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x41d2a0",
+     "function": "0x41c998",
+     "slot": "0x9c7e28",
+     "key_fn": "0x80b40",
+     "key": "0xdfe18ce",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x41d380",
+     "function": "0x41c998",
+     "slot": "0x9c7e28",
+     "key_fn": "0x80b40",
+     "key": "0xdfe18ce",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x41d69c",
+     "function": "0x41d52c",
+     "slot": "0x9c7e28",
+     "key_fn": "0x80b40",
+     "key": "0xdfe18ce",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x4311d4",
+     "function": "0x4310b4",
+     "slot": "0x9c7e28",
+     "key_fn": "0x80b40",
+     "key": "0xdfe18ce",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x4312b0",
+     "function": "0x43129c",
+     "slot": "0x9c8150",
+     "key_fn": "0x80bf4",
+     "key": "0x2abfed08",
+     "target": "0x4310b0"
+    },
+    {
+     "site": "0x4bd1b8",
+     "function": "0x4bd1a8",
+     "slot": "0x9c8358",
+     "key_fn": "0xfaf40",
+     "key": "0x21a20a5c",
+     "target": "0x4bcd38"
+    },
+    {
+     "site": "0x4bd248",
+     "function": "0x4bd238",
+     "slot": "0x9c8358",
+     "key_fn": "0xfaf40",
+     "key": "0x21a20a5c",
+     "target": "0x4bcd38"
+    },
+    {
+     "site": "0x4bd2d8",
+     "function": "0x4bd2c8",
+     "slot": "0x9c8358",
+     "key_fn": "0xfaf40",
+     "key": "0x21a20a5c",
+     "target": "0x4bcd38"
+    },
+    {
+     "site": "0x4bd368",
+     "function": "0x4bd348",
+     "slot": "0x9c8358",
+     "key_fn": "0xfaf40",
+     "key": "0x21a20a5c",
+     "target": "0x4bcd38"
+    },
+    {
+     "site": "0x67acb8",
+     "function": "0x67a78c",
+     "slot": "0x9c8bc8",
+     "key_fn": "0x8e4a2c",
+     "key": "0x18ef6356",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x67afc0",
+     "function": "0x67a78c",
+     "slot": "0x9c8bc8",
+     "key_fn": "0x8e4a2c",
+     "key": "0x18ef6356",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x67b4cc",
+     "function": "0x67b12c",
+     "slot": "0x9c8bc8",
+     "key_fn": "0x8e4a2c",
+     "key": "0x18ef6356",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x6817d0",
+     "function": "0x681650",
+     "slot": "0x9c8bd0",
+     "key_fn": "0x8e5e90",
+     "key": "0x2ce01032",
+     "target": "0x679db0"
+    },
+    {
+     "site": "0x681878",
+     "function": "0x681650",
+     "slot": "0x9c8da8",
+     "key_fn": "0x8e637c",
+     "key": "0x33c15580",
+     "target": "0x527294"
+    },
+    {
+     "site": "0x681cc0",
+     "function": "0x681650",
+     "slot": "0x9c8bd0",
+     "key_fn": "0x8e5e90",
+     "key": "0x2ce01032",
+     "target": "0x679db0"
+    },
+    {
+     "site": "0x681ddc",
+     "function": "0x681650",
+     "slot": "0x9c8f58",
+     "key_fn": "0x8e6214",
+     "key": "0xa7f3d86",
+     "target": "0x6812f8"
+    },
+    {
+     "site": "0x682214",
+     "function": "0x681650",
+     "slot": "0x9c8da8",
+     "key_fn": "0x8e637c",
+     "key": "0x33c15580",
+     "target": "0x527294"
+    },
+    {
+     "site": "0x682544",
+     "function": "0x681650",
+     "slot": "0x9c8bc8",
+     "key_fn": "0x8e4a2c",
+     "key": "0x18ef6356",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x682598",
+     "function": "0x681650",
+     "slot": "0x9c8bd0",
+     "key_fn": "0x8e5e90",
+     "key": "0x2ce01032",
+     "target": "0x679db0"
+    },
+    {
+     "site": "0x682b98",
+     "function": "0x681650",
+     "slot": "0x9c8f50",
+     "key_fn": "0x8e6160",
+     "key": "0x3d4543d2",
+     "target": "0x67b930"
+    },
+    {
+     "site": "0x682c58",
+     "function": "0x681650",
+     "slot": "0x9c8f50",
+     "key_fn": "0x8e6160",
+     "key": "0x3d4543d2",
+     "target": "0x67b930"
+    },
+    {
+     "site": "0x683128",
+     "function": "0x6830f8",
+     "slot": "0x9c8bc8",
+     "key_fn": "0x8e4a2c",
+     "key": "0x18ef6356",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x683318",
+     "function": "0x683184",
+     "slot": "0x9c8fa8",
+     "key_fn": "0x8e64e4",
+     "key": "0x2a6845c2",
+     "target": "0x6830f8"
+    },
+    {
+     "site": "0x683360",
+     "function": "0x683184",
+     "slot": "0x9c8fa0",
+     "key_fn": "0x8e6598",
+     "key": "0x296db164",
+     "target": "0x68164c"
+    },
+    {
+     "site": "0x683960",
+     "function": "0x683944",
+     "slot": "0x9c8fb0",
+     "key_fn": "0x8e664c",
+     "key": "0x36122a04",
+     "target": "0x683458"
+    },
+    {
+     "site": "0x6844e0",
+     "function": "0x6843f4",
+     "slot": "0x9c8bc8",
+     "key_fn": "0x8e4a2c",
+     "key": "0x18ef6356",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x6848dc",
+     "function": "0x6843f4",
+     "slot": "0x9c8bc8",
+     "key_fn": "0x8e4a2c",
+     "key": "0x18ef6356",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x6849b0",
+     "function": "0x6843f4",
+     "slot": "0x9c8bc8",
+     "key_fn": "0x8e48c4",
+     "key": "0x18ef6356",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x6877a8",
+     "function": "0x687274",
+     "slot": "0x9c8bc8",
+     "key_fn": "0x8e4a2c",
+     "key": "0x18ef6356",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x6912cc",
+     "function": "0x6905a0",
+     "slot": "0x9c9078",
+     "key_fn": "0x4ceb7c",
+     "key": "0xfb800b8",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x691304",
+     "function": "0x6905a0",
+     "slot": "0x9c9080",
+     "key_fn": "0x4cfa40",
+     "key": "0x2632717e",
+     "target": "0x4f9084"
+    },
+    {
+     "site": "0x691418",
+     "function": "0x6913ec",
+     "slot": "0x9c9088",
+     "key_fn": "0x4cfaf4",
+     "key": "0x82aafa8",
+     "target": "0x691258"
+    },
+    {
+     "site": "0x691f70",
+     "function": "0x691f5c",
+     "slot": "0x9c9088",
+     "key_fn": "0x4cfaf4",
+     "key": "0x82aafa8",
+     "target": "0x691258"
+    },
+    {
+     "site": "0x6937a8",
+     "function": "0x693798",
+     "slot": "0x9c9078",
+     "key_fn": "0x4ceb7c",
+     "key": "0xfb800b8",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x693c60",
+     "function": "0x693c40",
+     "slot": "0x9c9078",
+     "key_fn": "0x4ceb7c",
+     "key": "0xfb800b8",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x693d80",
+     "function": "0x693d70",
+     "slot": "0x9c9078",
+     "key_fn": "0x4ceb7c",
+     "key": "0xfb800b8",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x6960a4",
+     "function": "0x696054",
+     "slot": "0x9c90d0",
+     "key_fn": "0x74d2c8",
+     "key": "0x20c53884",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x7c4dfc",
+     "function": "0x7c4bf4",
+     "slot": "0x9d97f0",
+     "key_fn": "0x7b68bc",
+     "key": "0x3cf2b4e0",
+     "target": "0x1f1374"
+    },
+    {
+     "site": "0x7c4fa4",
+     "function": "0x7c4f30",
+     "slot": "0x9d97f0",
+     "key_fn": "0x7b68bc",
+     "key": "0x3cf2b4e0",
+     "target": "0x1f1374"
+    }
+   ],
+   "other_encrypted_descriptors": [
+    {
+     "site": "0x41d424",
+     "function": "0x41c998",
+     "slot": "0x9c8040",
+     "descriptor": "0x9c8038"
+    },
+    {
+     "site": "0x42290c",
+     "function": "0x422590",
+     "slot": "0x9c8040",
+     "descriptor": "0x9c8038"
+    },
+    {
+     "site": "0x46af00",
+     "function": "0x46a4f4",
+     "slot": "0x9c8290",
+     "descriptor": "0x9dfff0"
+    },
+    {
+     "site": "0x46b1fc",
+     "function": "0x46a4f4",
+     "slot": "0x9c8290",
+     "descriptor": "0x9dfff0"
+    }
+   ],
+   "bi_txt": {
+    "sample": "newstatex",
+    "cipher": {
+     "keyfn": "0x871f30",
+     "noncefn": "0x871fe4",
+     "initfn": "0x63e014",
+     "xorfn": "0x63e440",
+     "bi_ctor_callsite": "0x7bc130",
+     "key": "5ed406c92460a75ba4feebe83abe0da97ca6ca719958676b0b3e83a63913320b",
+     "nonce": "0f305eeed810c604",
+     "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+    },
+    "header": {
+     "magic": "BI1\\n",
+     "nA": 0,
+     "nB": 2
+    },
+    "A_records": [],
+    "images": [
+     {
+      "uuid": "46CDFE2E-EFEB-3F64-9D89-12454703D415",
+      "image": "dylib",
+      "records": [
+       {
+        "type": 6,
+        "file_off": 92,
+        "size": 9159,
+        "count": 358,
+        "verified_against_dylib_binds": 358,
+        "first": [
+         [
+          "0x998000",
+          "_CFBundleGetInfoDictionary"
+         ],
+         [
+          "0x998008",
+          "_CFBundleGetMainBundle"
+         ],
+         [
+          "0x998010",
+          "_CFBundleGetValueForInfoDictionaryKey"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "uuid": "BDD38099-649F-3F9F-B506-DF9A54215D2F",
+      "image": "main_executable",
+      "records": [
+       {
+        "type": 2,
+        "file_off": 9251,
+        "size": 35805,
+        "count": 947,
+        "parsed_bytes": 35805,
+        "slots_zero_in_exe": 947,
+        "sections": {
+         "__got": 947
+        },
+        "top_libraries": [
+         [
+          "/usr/lib/libSystem.B.dylib",
+          439
+         ],
+         [
+          "/usr/lib/libc++.1.dylib",
+          175
+         ],
+         [
+          "/usr/lib/libobjc.A.dylib",
+          75
+         ],
+         [
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          60
+         ],
+         [
+          "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics",
+          40
+         ],
+         [
+          "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox",
+          39
+         ]
+        ],
+        "first": [
+         [
+          "0x106eb4010",
+          2,
+          0,
+          "_CACurrentMediaTime"
+         ],
+         [
+          "0x106eb4040",
+          3,
+          0,
+          "_UIAccessibilityIsGuidedAccessEnabled"
+         ],
+         [
+          "0x106eb4048",
+          3,
+          0,
+          "_UIAccessibilityIsVoiceOverRunning"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "private_import_table": {
+    "setup": "0x69edb4",
+    "resolver": "0x8876d8",
+    "syscall_ptr": "0x9dfff0",
+    "see": "research/crypto/REPORT.md, research/crypto/imports_newstatex.json"
+   },
+   "functions": {
+    "report_selectors": {
+     "0x640f78": [
+      "systemIntegrityProtectionStatus:"
+     ],
+     "0x641094": [
+      "repackagingStatus:"
+     ],
+     "0x641268": [
+      "hookingFrameworksDetected"
+     ]
+    },
+    "codesign_cert": {
+     "0x1efc6c": [
+      "Apple iPhone Certification Authority",
+      "Apple iPhone OS Application Signing"
+     ]
+    },
+    "hook_framework_names": {
+     "0x479ff8": [
+      "FridaAgent",
+      "MSHookFunction",
+      "MobileSubstrate",
+      "SubHookFunction",
+      "SubstrateLoader",
+      "systemhook"
+     ]
+    },
+    "syscall_gadget": {
+     "0xb43a0": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ],
+     "0x3ebdc8": [
+      "/usr/lib/system/libsystem_kernel.dylib"
+     ],
+     "0x46a4f4": [
+      "/usr/lib/system/libsystem_kernel.dylib",
+      "RET_insn",
+      "SVC_0x80"
+     ],
+     "0x46b3c0": [
+      "RET_insn",
+      "SVC_0x80"
+     ]
+    },
+    "dyld4_internals": {
+     "0x3ebdc8": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x7788e4": [
+      "/usr/lib/system/libdyld.dylib",
+      "__dyld4"
+     ],
+     "0x77f570": [
+      "/usr/lib/system/libdyld.dylib"
+     ],
+     "0x780754": [
+      "__objc_nlcatlist",
+      "__objc_nlclslist"
+     ]
+    },
+    "config_files": {
+     "0x7bbbcc": [
+      "%s/%s.txt"
+     ],
+     "0x7c4bf4": [
+      "/config-encrypt.txt"
+     ]
+    },
+    "bi_store_ctor": {
+     "0x7bbe24": [
+      "bi"
+     ],
+     "0x7bc090": [
+      "bi"
+     ],
+     "0x7bc0fc": [
+      "bi"
+     ]
+    },
+    "bi_parser": {
+     "0x7bc21c": [
+      "BI1\n"
+     ]
+    },
+    "codesign_allocate": {
+     "0x3d6ca4": [
+      "/usr/bin/codesign_allocate"
+     ]
+    },
+    "dopamine_dyld": {
+     "0x3d93c0": [
+      "__ZN5dyld413ProcessConfig8Security7getAMFIERKNS0",
+      "antihook_stub_q"
+     ]
+    },
+    "text_names": {
+     "0x46a4f4": [
+      "__TEXT",
+      "__text"
+     ],
+     "0x6c09a4": [
+      "__TEXT",
+      "__text"
+     ]
+    },
+    "dsc_path": {
+     "0x37d4d8": [
+      "/System/Library/Caches/com.apple.dyld/dyld_share",
+      "/System/Library/dyld/dyld_shared_cache_%s"
+     ]
+    },
+    "self_image_ostekake": {
+     "0x37d728": [
+      "__ostekake"
+     ]
+    },
+    "stub_library": {
+     "0x4f668c": [
+      "bool* IsStubLibrary"
+     ]
+    },
+    "shhash": {
+     "0x6905a0": [
+      "&shhash="
+     ]
+    },
+    "whitelist": {
+     "0x1f17cc": [
+      "whitelist",
+      "whitelist-anyroot"
+     ]
+    },
+    "dyld_env": {
+     "0x11ca58": [
+      "DYLD_IMAGE_SUFFIX"
+     ],
+     "0x11ef5c": [
+      "DYLD_LIBRARY_PATH"
+     ]
+    },
+    "dyld_stub_binder": {
+     "0x6fc54c": [
+      "dyld_stub_binder"
+     ]
+    },
+    "objc_trampolines": {
+     "0x46f6dc": [
+      "/usr/lib/libobjc-trampolines.dylib"
+     ]
+    },
+    "sysfunc_dladdr_check": {
+     "0xd3bd8": [
+      "SecKeyVerifySignature",
+      "_dyld_get_image_header",
+      "_dyld_register_func_for_add_image",
+      "dladdr",
+      "dlsym",
+      "ptrace",
+      "vm_region_64"
+     ]
+    },
+    "mig_vm_write": {
+     "0xdf5e0": [
+      "mig_id_vm_write_4806"
+     ],
+     "0x8e35c0": [
+      "mig_id_vm_write_4806"
+     ]
+    },
+    "xxhash_impl": {
+     "0x1a71ec": [
+      "xxh64_P5"
+     ],
+     "0x1a85d4": [
+      "xxh64_P5"
+     ]
+    },
+    "mig_vm_protect": {
+     "0x231c6c": [
+      "mig_id_vm_protect_4802"
+     ],
+     "0x88e580": [
+      "mig_id_vm_protect_4802"
+     ]
+    },
+    "objc_imp_dladdr_check": {
+     "0x717874": [
+      "method_getImplementation+dladdr"
+     ]
+    },
+    "objc_imp_lookup": {
+     "0x716e48": [
+      "method_getImplementation"
+     ],
+     "0x716f38": [
+      "method_getImplementation"
+     ],
+     "0x719b10": [
+      "method_getImplementation"
+     ],
+     "0x71b0e4": [
+      "method_getImplementation"
+     ],
+     "0x89233c": [
+      "method_getImplementation"
+     ]
+    },
+    "vm_exec_region_scanner": {
+     "0x46fa94": [
+      "vm_region_64+dladdr"
+     ]
+    },
+    "vm_region_64_user": {
+     "0x3d80a8": [
+      "vm_region_64"
+     ]
+    },
+    "vm_region_recurse_user": {
+     "0x379324": [
+      "vm_region_recurse_64"
+     ],
+     "0x37bf18": [
+      "vm_region_recurse_64"
+     ],
+     "0x787410": [
+      "vm_region_recurse_64"
+     ]
+    },
+    "objc_swizzle_installer": {
+     "0x718df0": [
+      "method_exchangeImplementations"
+     ]
+    },
+    "private_import_setup": {
+     "0x69edb4": [
+      "resolver=0x8876d8"
+     ]
+    }
+   }
+  }
+ }
+}

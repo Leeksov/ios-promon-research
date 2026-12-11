@@ -1,0 +1,259 @@
+{
+ "schema": {
+  "lookup_function": "0x79757c",
+  "tag_table": "0x96d956",
+  "table_entries": 79,
+  "schema": "79"
+ },
+ "signature": {
+  "scheme": "RSASSA-PKCS1-v1_5/SHA-512 over IV||ciphertext",
+  "valid": true,
+  "keys_tried": [
+   {
+    "source": "filler functions 0x7d7544,0x7d75ac,0x7d7614,0x7d767c,0x7d7204,0x7d726c (builder 0x411218)",
+    "bits": 2048,
+    "e": 65537,
+    "sha256_der": "2be676061db4b4299c1c68c46781a8dd5284adea3ae8387ac30314a2889c3975",
+    "valid": true
+   }
+  ],
+  "key": {
+   "source": "filler functions 0x7d7544,0x7d75ac,0x7d7614,0x7d767c,0x7d7204,0x7d726c (builder 0x411218)",
+   "bits": 2048,
+   "e": 65537,
+   "sha256_der": "2be676061db4b4299c1c68c46781a8dd5284adea3ae8387ac30314a2889c3975",
+   "valid": true
+  },
+  "modulus": "0xc58e5129fc8b0f5acb8029b984342010a714dfbe941939707d5901539544d8971bfedcf979ffa7ea79e851057f90f9a636220b32af2950b2b3db66f3252a0934a02b238c727275648ca4dd2363925039b7bba27c2c27fe83cedd75086ca0d9f38229d47ee80706d318217c87db6a177482fcebcb95f1c4917c492926e1c21478ae4c8b0187409882a5a616d1eb590c084bba6730737f20ed960aa50e867dc3e187b605732559dac003fcf829e3367db236e9a3edc36d1b6b7fbf0432170e08662620f3a00124da17b0dc0ec39cca8fc89f4a7c9bbb662ec6c0fface428a7e69ebded04441ae73978b6ddfab50c5315500d54f5a035339e0aecfb6f75e4dff46b",
+  "sha512": "f523cfef1172a91cd4c5a40d04a204cfb2d53f743ecd2e84460e6bbd5fc5350037a40da0f479c97b0694a4ba181ba14e355cda42dd35ad7293ed87e7e472badc"
+ },
+ "record_macs": "30/30",
+ "fields": [
+  {
+   "field_id": 6,
+   "name": "wb2_bundle_secret",
+   "type": "string",
+   "default": null,
+   "confidence": "V",
+   "meaning": "Base64 IV|CBC|MAC32 record encrypted with whitebox table 2; decrypted by laserx 0x7cff18 (std::function) for the module 0x870684 after it compares [[NSBundle mainBundle] bundleIdentifier] with #38. Decrypts (MAC valid) to an empty string in all 7 apps.",
+   "tag": "0f9b4d0caba7bdc945846e79273981ef",
+   "mac_ok": true,
+   "value": {
+    "base64": "EB7+4Ep1+wO0JcLStzJooFTVMZBa82ZLrsNxkERjBmx6dOJq+hYuawkvJfHfRRfdk9Sxw3vJ7U03YwsCaiS4sA==",
+    "whitebox2_plaintext": "",
+    "whitebox2_mac_ok": true
+   }
+  },
+  {
+   "field_id": 8,
+   "name": "exit_message_8",
+   "type": "string",
+   "default": null,
+   "confidence": "I",
+   "meaning": "Per-detection exit message / kill URL used by early_boot_detector and orchestrator (event code not resolved).",
+   "tag": "4c57948522bc05930e46eead9333a490",
+   "mac_ok": true,
+   "value": "http://13.113.125.63/x2/xls.cgi?l=g3DcjbNbuiuPGL&q=1&reason=%REASON%&ios=%IOS%&model=%MODEL%&manufacturer=%MANUFACTURER%&version=%VERSION%&jailbreak=%JAILBREAK%"
+  },
+  {
+   "field_id": 11,
+   "name": "exit_message_event1",
+   "type": "string",
+   "default": null,
+   "confidence": "V",
+   "meaning": "Exit message passed to report_fatal(1, msg).",
+   "tag": "02e6da3cbfa321c92548997585beda9a",
+   "mac_ok": true,
+   "value": "http://13.113.125.63/x2/xls.cgi?l=g3DcjbNbuiuPGL&q=1&reason=%REASON%&ios=%IOS%&model=%MODEL%&manufacturer=%MANUFACTURER%&version=%VERSION%"
+  },
+  {
+   "field_id": 15,
+   "name": "flag_15",
+   "type": "bool",
+   "default": null,
+   "confidence": "U",
+   "meaning": "Bool; getter exists, no reader resolved; 0 in all six apps that set it.",
+   "tag": "cb77c87839cdf7bdef03783b7272d54a",
+   "mac_ok": true,
+   "value": false
+  },
+  {
+   "field_id": 21,
+   "name": "int_21",
+   "type": "int32",
+   "default": "3000",
+   "confidence": "U",
+   "meaning": "Lazy int32 (default 3000; newstatex 20000); no reader resolved.",
+   "tag": "68e26ed2542474808ae37acc7cc103c7",
+   "mac_ok": true,
+   "value": 20000
+  },
+  {
+   "field_id": 23,
+   "name": "detector_enable_23",
+   "type": "bool",
+   "default": "1",
+   "confidence": "I",
+   "meaning": "Lazy bool (default 1; newstatex 0) read in early_boot_detector, orchestrator and the event-reporting module.",
+   "tag": "ee6572e5e6fa55f50fdd8d6466da5a1b",
+   "mac_ok": true,
+   "value": false
+  },
+  {
+   "field_id": 26,
+   "name": "monitor_flag_26",
+   "type": "bool",
+   "default": "0",
+   "confidence": "I",
+   "meaning": "Lazy bool (default 0; newstatex 1) read by monitor_thread, uiappmain_resolve and two debugger detectors.",
+   "tag": "ad10b6eb665014ca159bb63404947597",
+   "mac_ok": true,
+   "value": true
+  },
+  {
+   "field_id": 27,
+   "name": "detector_enable_27",
+   "type": "bool",
+   "default": "1",
+   "confidence": "I",
+   "meaning": "Lazy bool (default 1; newstatex 0) read in orchestrator.",
+   "tag": "d460ee8dba7bcea35fb429e8907b542b",
+   "mac_ok": true,
+   "value": false
+  },
+  {
+   "field_id": 28,
+   "name": "detector_enable_28",
+   "type": "bool",
+   "default": "1",
+   "confidence": "I",
+   "meaning": "Lazy bool (default 1; newstatex 0) read in early_boot_detector and orchestrator.",
+   "tag": "0f430e5ff7711aa76c4453ee2c7d437f",
+   "mac_ok": true,
+   "value": false
+  },
+  {
+   "field_id": 36,
+   "name": "lifecycle_flag_36",
+   "type": "bool",
+   "default": "1",
+   "confidence": "I",
+   "meaning": "Lazy bool (default 1; newstatex 0) read in lc_launched.",
+   "tag": "a8f37ff7bfb4381a3bab280dfc8f461f",
+   "mac_ok": true,
+   "value": false
+  },
+  {
+   "field_id": 38,
+   "name": "bundle_id",
+   "type": "string",
+   "default": null,
+   "confidence": "V",
+   "meaning": "App bundle identifier; compared with [[NSBundle mainBundle] bundleIdentifier] in laserx 0x870684.",
+   "tag": "0849824b18e5892e7d65c920ccd1ea64",
+   "mac_ok": true,
+   "value": "com.pubg.newstate"
+  },
+  {
+   "field_id": 39,
+   "name": "bundle_id_2",
+   "type": "string",
+   "default": null,
+   "confidence": "I",
+   "meaning": "Second bundle identifier (equal to #38 in all apps).",
+   "tag": "dd6cebffd2dbc0485168c56b799471e3",
+   "mac_ok": true,
+   "value": "com.pubg.newstate"
+  },
+  {
+   "field_id": 41,
+   "name": "screen_protection_flag_41",
+   "type": "bool",
+   "default": "1",
+   "confidence": "I",
+   "meaning": "Lazy bool (default 1; 0 in all six apps that set it); lc_applyScreenProtection and 0xe5678 -> mask bit 0x10.",
+   "tag": "17916e673c081340a13b61a88323a7e9",
+   "mac_ok": true,
+   "value": false
+  },
+  {
+   "field_id": 53,
+   "name": "config_timestamp",
+   "type": "int64",
+   "default": null,
+   "confidence": "V",
+   "meaning": "Unix time of the config; +[PRMShieldConfig getActiveConfigTimestamp], config-update manager, exit_message_builder.",
+   "tag": "bed7e43e4ccf43cdd9c3106a63d34cae",
+   "mac_ok": true,
+   "value": 1795578697
+  },
+  {
+   "field_id": 64,
+   "name": "exit_message_64",
+   "type": "string",
+   "default": null,
+   "confidence": "I",
+   "meaning": "Exit message used in early_boot_detector only.",
+   "tag": "50ebeda945364cb64c25b2583e15c697",
+   "mac_ok": true,
+   "value": "http://13.113.125.63/x2/xls.cgi?l=g3DcjbNbuiuPGL&q=1&reason=%REASON%&ios=%IOS%&model=%MODEL%&manufacturer=%MANUFACTURER%&version=%VERSION%"
+  },
+  {
+   "field_id": 65,
+   "name": "int_65",
+   "type": "int32",
+   "default": "600",
+   "confidence": "U",
+   "meaning": "Lazy int32 (default 600; newstatex 12000); no reader resolved.",
+   "tag": "0e14270ab6449954ad18c629772240b2",
+   "mac_ok": true,
+   "value": 12000
+  },
+  {
+   "field_id": 69,
+   "name": "exit_message_hooking",
+   "type": "string",
+   "default": null,
+   "confidence": "V",
+   "meaning": "Exit message passed to report_fatal(5, msg) (event 5 = hooking).",
+   "tag": "37d5f8051461012b0af57cc683157065",
+   "mac_ok": true,
+   "value": "http://13.113.125.63/x2/xls.cgi?l=g3DcjbNbuiuPGL&q=1&reason=%REASON%&ios=%IOS%&model=%MODEL%&manufacturer=%MANUFACTURER%&version=%VERSION%"
+  },
+  {
+   "field_id": 71,
+   "name": "allowed_signing_certificates",
+   "type": "list<string>",
+   "default": null,
+   "confidence": "V",
+   "meaning": "Base64 DER certificates; laserx 0x354cfc compares each with the app signing certificate.",
+   "tag": "41ea3d602e3fde400b812f2d1fc04276",
+   "values": [
+    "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"
+   ],
+   "mac_ok": true
+  },
+  {
+   "field_id": 77,
+   "name": "exit_message_77",
+   "type": "string",
+   "default": null,
+   "confidence": "I",
+   "meaning": "Exit message used in early_boot_detector and orchestrator; mobileappx reports it with event 11.",
+   "tag": "c97eb93b6bbf6550812fa7e9bec196cd",
+   "mac_ok": true,
+   "value": "http://13.113.125.63/x2/xls.cgi?l=g3DcjbNbuiuPGL&q=1&reason=%REASON%&ios=%IOS%&model=%MODEL%&manufacturer=%MANUFACTURER%&version=%VERSION%"
+  }
+ ]
+}

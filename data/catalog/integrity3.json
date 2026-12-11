@@ -1,0 +1,3169 @@
+{
+ "scope": "Promon SHIELD integrity, round 3 (closes integrity2 gaps). Original binaries authoritative; samples_deob_v3 not present, integrity2 deob IDBs used for pseudocode only.",
+ "1_text_hash_flag_reaction": {
+  "laserx": {
+   "handler": "0x385e00",
+   "flag": "0x99b5a0",
+   "load": "0x386788",
+   "gadget_check": "0x345544",
+   "flag_reaction": "pthread_create(0x395e0c) [sleep(1); task_threads; thread_suspend(thread[0]); thread_get_state(ARM_THREAD_STATE64); thread_resume; zero 128 bytes at thread[0].sp]; handler then continues; exit(1) if pthread_create fails",
+   "gadget_fail_reaction": "pthread_create(0x395e0c) (same stack-zeroing thread, site 0x386638)",
+   "status": "verified (Unicorn run of the original handler, flag byte forced 0/1, gadget-check result and pthread_create result forced; thread bodies by Hex-Rays + MIG msgh_id of the private mach wrappers)",
+   "traces": {
+    "1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x386790",
+       "target": "0x8083c",
+       "name": null,
+       "x0": "0x7f00001fed68",
+       "x1": "0x1"
+      },
+      {
+       "site": "0x385fb8",
+       "target": "0x8d198c",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fece0",
+       "x1": "0x0",
+       "thread_body": "0x395e0c"
+      },
+      {
+       "site": "0x386920",
+       "target": "0x345544",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x386638",
+       "target": "0x8d198c",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fece0",
+       "x1": "0x0",
+       "thread_body": "0x395e0c"
+      },
+      {
+       "site": "0x386864",
+       "target": "0x135498",
+       "name": null,
+       "x0": "0x77eae005",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x386280",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x386294",
+       "target": "0x8d123c",
+       "name": "_bzero",
+       "x0": "0x7f00001fed68",
+       "x1": "0x288"
+      },
+      {
+       "site": "0x386434",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x7f00001fed58",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3866e8",
+       "target": "0x402d7c",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3866f4",
+       "target": "0x4f1690",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867b4",
+       "target": "0x2f0aef82",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867c0",
+       "target": "0x8083c",
+       "name": null,
+       "x0": "0x7f00001fed20",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867c8",
+       "target": "0x402d78",
+       "name": null,
+       "x0": "0x7f00001fed38",
+       "x1": "0x4"
+      }
+     ]
+    },
+    "1_g1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x386790",
+       "target": "0x8083c",
+       "name": null,
+       "x0": "0x7f00001fed68",
+       "x1": "0x1"
+      },
+      {
+       "site": "0x385fb8",
+       "target": "0x8d198c",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fece0",
+       "x1": "0x0",
+       "thread_body": "0x395e0c"
+      },
+      {
+       "site": "0x386920",
+       "target": "0x345544",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x386864",
+       "target": "0x135498",
+       "name": null,
+       "x0": "0x77eae005",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x386280",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x386294",
+       "target": "0x8d123c",
+       "name": "_bzero",
+       "x0": "0x7f00001fed68",
+       "x1": "0x288"
+      },
+      {
+       "site": "0x386434",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x7f00001fed58",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3866e8",
+       "target": "0x402d7c",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3866f4",
+       "target": "0x4f1690",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867b4",
+       "target": "0x2f0aef82",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867c0",
+       "target": "0x8083c",
+       "name": null,
+       "x0": "0x7f00001fed20",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867c8",
+       "target": "0x402d78",
+       "name": null,
+       "x0": "0x7f00001fed38",
+       "x1": "0x4"
+      }
+     ]
+    },
+    "1_g1_pfail": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x386790",
+       "target": "0x8083c",
+       "name": null,
+       "x0": "0x7f00001fed68",
+       "x1": "0x1"
+      },
+      {
+       "site": "0x385fb8",
+       "target": "0x8d198c",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fece0",
+       "x1": "0x0",
+       "thread_body": "0x395e0c"
+      },
+      {
+       "site": "0x386ad8",
+       "target": "0x35bdb4",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x0"
+      }
+     ]
+    },
+    "0": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x386790",
+       "target": "0x8083c",
+       "name": null,
+       "x0": "0x7f00001fed68",
+       "x1": "0x1"
+      },
+      {
+       "site": "0x386920",
+       "target": "0x345544",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x1"
+      },
+      {
+       "site": "0x386638",
+       "target": "0x8d198c",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fece0",
+       "x1": "0x0",
+       "thread_body": "0x395e0c"
+      },
+      {
+       "site": "0x386864",
+       "target": "0x135498",
+       "name": null,
+       "x0": "0x77eae005",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x386280",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x386294",
+       "target": "0x8d123c",
+       "name": "_bzero",
+       "x0": "0x7f00001fed68",
+       "x1": "0x288"
+      },
+      {
+       "site": "0x386434",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x7f00001fed58",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3866e8",
+       "target": "0x402d7c",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3866f4",
+       "target": "0x4f1690",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867b4",
+       "target": "0x2f0aef82",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867c0",
+       "target": "0x8083c",
+       "name": null,
+       "x0": "0x7f00001fed20",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867c8",
+       "target": "0x402d78",
+       "name": null,
+       "x0": "0x7f00001fed38",
+       "x1": "0x4"
+      }
+     ]
+    },
+    "0_g1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x386790",
+       "target": "0x8083c",
+       "name": null,
+       "x0": "0x7f00001fed68",
+       "x1": "0x1"
+      },
+      {
+       "site": "0x386920",
+       "target": "0x345544",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x1"
+      },
+      {
+       "site": "0x386864",
+       "target": "0x135498",
+       "name": null,
+       "x0": "0x77eae005",
+       "x1": "0x1"
+      },
+      {
+       "site": "0x386280",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x1"
+      },
+      {
+       "site": "0x386294",
+       "target": "0x8d123c",
+       "name": "_bzero",
+       "x0": "0x7f00001fed68",
+       "x1": "0x288"
+      },
+      {
+       "site": "0x386434",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x7f00001fed58",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3866e8",
+       "target": "0x402d7c",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3866f4",
+       "target": "0x4f1690",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867b4",
+       "target": "0x2f0aef82",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867c0",
+       "target": "0x8083c",
+       "name": null,
+       "x0": "0x7f00001fed20",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3867c8",
+       "target": "0x402d78",
+       "name": null,
+       "x0": "0x7f00001fed38",
+       "x1": "0x4"
+      }
+     ]
+    }
+   }
+  },
+  "scrollx": {
+   "handler": "0x55c4f4",
+   "flag": "0xa3c8c0",
+   "load": "0x55c634",
+   "gadget_check": "0x8f710",
+   "flag_reaction": "killpg(0, SIGKILL) at 0x55d07c, then exit(1) (private sys_exit 0x8ae8d8) at 0x55d084",
+   "gadget_fail_reaction": "exit(1) at 0x55d084 (block 0x55d080, no killpg)",
+   "status": "verified (Unicorn run of the original handler, flag byte forced 0/1, gadget-check result and pthread_create result forced; thread bodies by Hex-Rays + MIG msgh_id of the private mach wrappers)",
+   "traces": {
+    "1": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x55c63c",
+       "target": "0x81a4c",
+       "name": null,
+       "x0": "0x7f00001fed68",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x55d07c",
+       "target": "0x96953c",
+       "name": "_killpg",
+       "x0": "0x0",
+       "x1": "0x9"
+      },
+      {
+       "site": "0x55d084",
+       "target": "0x8ae8d8",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x9"
+      }
+     ]
+    },
+    "1_g1": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x55c63c",
+       "target": "0x81a4c",
+       "name": null,
+       "x0": "0x7f00001fed68",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x55d07c",
+       "target": "0x96953c",
+       "name": "_killpg",
+       "x0": "0x0",
+       "x1": "0x9"
+      },
+      {
+       "site": "0x55d084",
+       "target": "0x8ae8d8",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x9"
+      }
+     ]
+    },
+    "1_g1_pfail": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x55c63c",
+       "target": "0x81a4c",
+       "name": null,
+       "x0": "0x7f00001fed68",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x55d07c",
+       "target": "0x96953c",
+       "name": "_killpg",
+       "x0": "0x0",
+       "x1": "0x9"
+      },
+      {
+       "site": "0x55d084",
+       "target": "0x8ae8d8",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x9"
+      }
+     ]
+    },
+    "0": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x55c63c",
+       "target": "0x81a4c",
+       "name": null,
+       "x0": "0x7f00001fed68",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x55c890",
+       "target": "0x8f710",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x3271f813"
+      },
+      {
+       "site": "0x55d084",
+       "target": "0x8ae8d8",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x3271f813"
+      }
+     ]
+    },
+    "0_g1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x55c63c",
+       "target": "0x81a4c",
+       "name": null,
+       "x0": "0x7f00001fed68",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x55c890",
+       "target": "0x8f710",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x3271f813"
+      },
+      {
+       "site": "0x55cf68",
+       "target": "0x56baf0",
+       "name": null,
+       "x0": "0x12399819",
+       "x1": "0x3271f813"
+      },
+      {
+       "site": "0x55cd18",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x7f00001fece0",
+       "x1": "0x3271f813"
+      },
+      {
+       "site": "0x55cd2c",
+       "target": "0x969170",
+       "name": "_bzero",
+       "x0": "0x7f00001fed68",
+       "x1": "0x288"
+      },
+      {
+       "site": "0x55cef0",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x7f00001fed58",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x55c8fc",
+       "target": "0x5221f0",
+       "name": null,
+       "x0": "0x7f00001fece0",
+       "x1": "0x3271f813"
+      },
+      {
+       "site": "0x55c90c",
+       "target": "0x3add90",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x3271f813"
+      },
+      {
+       "site": "0x55c718",
+       "target": "0x1f845816",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x3271f813"
+      },
+      {
+       "site": "0x55c724",
+       "target": "0x81a4c",
+       "name": null,
+       "x0": "0x7f00001fed20",
+       "x1": "0x3271f813"
+      },
+      {
+       "site": "0x55c72c",
+       "target": "0x52db94",
+       "name": null,
+       "x0": "0x7f00001fed38",
+       "x1": "0x3271f813"
+      }
+     ]
+    }
+   }
+  },
+  "magicx": {
+   "handler": "0x37369c",
+   "flag": "0x974d90",
+   "load": "0x373ab8",
+   "gadget_check": "0x8517bc",
+   "flag_reaction": "exit(1) (sys_exit 0x1d9584) at 0x374290 (block 0x37428c, no kill)",
+   "gadget_fail_reaction": "kill(0, SIGKILL) (sys_kill 0x3da840) at 0x374288, then exit(1)",
+   "status": "verified (Unicorn run of the original handler, flag byte forced 0/1, gadget-check result and pthread_create result forced; thread bodies by Hex-Rays + MIG msgh_id of the private mach wrappers)",
+   "traces": {
+    "1": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x373ac0",
+       "target": "0x79e44",
+       "name": null,
+       "x0": "0x7f00001fefd8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x374290",
+       "target": "0x1d9584",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x0"
+      }
+     ]
+    },
+    "1_g1": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x373ac0",
+       "target": "0x79e44",
+       "name": null,
+       "x0": "0x7f00001fefd8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x374290",
+       "target": "0x1d9584",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x0"
+      }
+     ]
+    },
+    "1_g1_pfail": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x373ac0",
+       "target": "0x79e44",
+       "name": null,
+       "x0": "0x7f00001fefd8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x374290",
+       "target": "0x1d9584",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x0"
+      }
+     ]
+    },
+    "0": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x373ac0",
+       "target": "0x79e44",
+       "name": null,
+       "x0": "0x7f00001fefd8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x373bc0",
+       "target": "0x8517bc",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x374288",
+       "target": "0x3da840",
+       "name": "int:sys_kill",
+       "x0": "0x0",
+       "x1": "0x9"
+      },
+      {
+       "site": "0x374290",
+       "target": "0x1d9584",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x9"
+      }
+     ]
+    },
+    "0_g1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x373ac0",
+       "target": "0x79e44",
+       "name": null,
+       "x0": "0x7f00001fefd8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x373bc0",
+       "target": "0x8517bc",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x3739ac",
+       "target": "0x14bad0",
+       "name": null,
+       "x0": "0x1b2e4b91",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x373e28",
+       "target": "0x8ac730",
+       "name": "_bzero",
+       "x0": "0x7f00001fecc0",
+       "x1": "0x288"
+      },
+      {
+       "site": "0x373f24",
+       "target": "0x7cfac0",
+       "name": "int:sys_getpid",
+       "x0": "0x7f00001fec90",
+       "x1": "0x288"
+      },
+      {
+       "site": "0x373f6c",
+       "target": "0x8ad318",
+       "name": "_sysctl",
+       "x0": "0x7f00001feca0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3738fc",
+       "target": "0x2cda0c",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x373c08",
+       "target": "0x64f7c8",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x373798",
+       "target": "0xffffff9c02375464",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3737a4",
+       "target": "0x79e44",
+       "name": null,
+       "x0": "0x7f00001fefb0",
+       "x1": "0x4"
+      },
+      {
+       "site": "0x3737ac",
+       "target": "0x2d923c",
+       "name": null,
+       "x0": "0x7f00001fefc8",
+       "x1": "0x4"
+      }
+     ]
+    }
+   }
+  },
+  "reefx": {
+   "handler": "0x64c24c",
+   "flag": "0x958058",
+   "load": "0x64c978",
+   "gadget_check": "0x338bf4",
+   "flag_reaction": "pthread_create(0x65d204) [task_threads; thread_suspend on every thread except itself; exit(1) on any failure] (\"freeze\"); handler continues; exit(1) at 0x64d8a0 if pthread_create fails",
+   "gadget_fail_reaction": "kill(0, SIGKILL) (sys_kill 0x3741b0) at 0x64d868, then exit(1)",
+   "status": "verified (Unicorn run of the original handler, flag byte forced 0/1, gadget-check result and pthread_create result forced; thread bodies by Hex-Rays + MIG msgh_id of the private mach wrappers)",
+   "traces": {
+    "1": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x64c98c",
+       "target": "0x84e68",
+       "name": null,
+       "x0": "0x7f00001fef40",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x64cf6c",
+       "target": "0x88cc0c",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0",
+       "thread_body": "0x65d204"
+      },
+      {
+       "site": "0x64c834",
+       "target": "0x338bf4",
+       "name": null,
+       "x0": "0x3181b534",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64d868",
+       "target": "0x3741b0",
+       "name": "int:sys_kill",
+       "x0": "0x0",
+       "x1": "0x9"
+      },
+      {
+       "site": "0x64d8a0",
+       "target": "0x396bfc",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x9"
+      }
+     ]
+    },
+    "1_g1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x64c98c",
+       "target": "0x84e68",
+       "name": null,
+       "x0": "0x7f00001fef40",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x64cf6c",
+       "target": "0x88cc0c",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0",
+       "thread_body": "0x65d204"
+      },
+      {
+       "site": "0x64c834",
+       "target": "0x338bf4",
+       "name": null,
+       "x0": "0x3181b534",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64c6d0",
+       "target": "0x883d64",
+       "name": "int:sys_thread_self_trap",
+       "x0": "0x3181b534",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64c6e8",
+       "target": "0x855a74",
+       "name": null,
+       "x0": "0x10065cde8",
+       "x1": "0x7f00001fefe8"
+      },
+      {
+       "site": "0x64c62c",
+       "target": "0x65cf90",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64d7e0",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x2",
+       "x1": "0x4004667a"
+      },
+      {
+       "site": "0x64c470",
+       "target": "0x6d3050",
+       "name": null,
+       "x0": "0x3181b534",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64c484",
+       "target": "0x2c858c",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64cbac",
+       "target": "0x100c756b0",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64cbb8",
+       "target": "0x84e68",
+       "name": null,
+       "x0": "0x7f00001feef0",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64cbc0",
+       "target": "0x6de8a4",
+       "name": null,
+       "x0": "0x7f00001fef10",
+       "x1": "0x2c2a867e"
+      }
+     ]
+    },
+    "1_g1_pfail": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x64c98c",
+       "target": "0x84e68",
+       "name": null,
+       "x0": "0x7f00001fef40",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x64cf6c",
+       "target": "0x88cc0c",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0",
+       "thread_body": "0x65d204"
+      },
+      {
+       "site": "0x64d8a0",
+       "target": "0x396bfc",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x0"
+      }
+     ]
+    },
+    "0": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x64c98c",
+       "target": "0x84e68",
+       "name": null,
+       "x0": "0x7f00001fef40",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x64c834",
+       "target": "0x338bf4",
+       "name": null,
+       "x0": "0x3181b534",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64d868",
+       "target": "0x3741b0",
+       "name": "int:sys_kill",
+       "x0": "0x0",
+       "x1": "0x9"
+      },
+      {
+       "site": "0x64d8a0",
+       "target": "0x396bfc",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x9"
+      }
+     ]
+    },
+    "0_g1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x64c98c",
+       "target": "0x84e68",
+       "name": null,
+       "x0": "0x7f00001fef40",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x64c834",
+       "target": "0x338bf4",
+       "name": null,
+       "x0": "0x3181b534",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64c6d0",
+       "target": "0x883d64",
+       "name": "int:sys_thread_self_trap",
+       "x0": "0x3181b534",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64c6e8",
+       "target": "0x855a74",
+       "name": null,
+       "x0": "0x10065cde8",
+       "x1": "0x7f00001fefe8"
+      },
+      {
+       "site": "0x64c62c",
+       "target": "0x65cf90",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64d7e0",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x2",
+       "x1": "0x4004667a"
+      },
+      {
+       "site": "0x64c470",
+       "target": "0x6d3050",
+       "name": null,
+       "x0": "0x3181b534",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64c484",
+       "target": "0x2c858c",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64cbac",
+       "target": "0x100c756b0",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64cbb8",
+       "target": "0x84e68",
+       "name": null,
+       "x0": "0x7f00001feef0",
+       "x1": "0x2c2a867e"
+      },
+      {
+       "site": "0x64cbc0",
+       "target": "0x6de8a4",
+       "name": null,
+       "x0": "0x7f00001fef10",
+       "x1": "0x2c2a867e"
+      }
+     ]
+    }
+   }
+  },
+  "mobileappx": {
+   "handler": "0xf755c",
+   "flag": "0x9c5948",
+   "load": "0xf7960",
+   "gadget_check": "0x5a60a8",
+   "flag_reaction": "kill(0, SIGKILL) (sys_kill 0x31f158) at 0xf7b70, then exit(1) (sys_exit 0x161fe8) at 0xf7b78",
+   "gadget_fail_reaction": "pthread_create(0x10a474) [suspend every thread except itself; exit(1) on failure]",
+   "status": "verified (Unicorn run of the original handler, flag byte forced 0/1, gadget-check result and pthread_create result forced; thread bodies by Hex-Rays + MIG msgh_id of the private mach wrappers)",
+   "traces": {
+    "1": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0xf7968",
+       "target": "0x90388",
+       "name": null,
+       "x0": "0x7f00001ff048",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7b70",
+       "target": "0x31f158",
+       "name": "int:sys_kill",
+       "x0": "0x0",
+       "x1": "0x9"
+      },
+      {
+       "site": "0xf7b78",
+       "target": "0x161fe8",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x9"
+      }
+     ]
+    },
+    "1_g1": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0xf7968",
+       "target": "0x90388",
+       "name": null,
+       "x0": "0x7f00001ff048",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7b70",
+       "target": "0x31f158",
+       "name": "int:sys_kill",
+       "x0": "0x0",
+       "x1": "0x9"
+      },
+      {
+       "site": "0xf7b78",
+       "target": "0x161fe8",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x9"
+      }
+     ]
+    },
+    "1_g1_pfail": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0xf7968",
+       "target": "0x90388",
+       "name": null,
+       "x0": "0x7f00001ff048",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7b70",
+       "target": "0x31f158",
+       "name": "int:sys_kill",
+       "x0": "0x0",
+       "x1": "0x9"
+      },
+      {
+       "site": "0xf7b78",
+       "target": "0x161fe8",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x9"
+      }
+     ]
+    },
+    "0": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0xf7968",
+       "target": "0x90388",
+       "name": null,
+       "x0": "0x7f00001ff048",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7908",
+       "target": "0x5a60a8",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf79cc",
+       "target": "0x9027f8",
+       "name": "_pthread_create",
+       "x0": "0x7f00001ff048",
+       "x1": "0x0",
+       "thread_body": "0x10a474"
+      },
+      {
+       "site": "0xf7a5c",
+       "target": "0x109f68",
+       "name": null,
+       "x0": "0xce1aefe0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf77cc",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7650",
+       "target": "0x15a3cc",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7658",
+       "target": "0x90388",
+       "name": null,
+       "x0": "0x7f00001ff048",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf79e8",
+       "target": "0x44cb24",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf79f4",
+       "target": "0x502214",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7754",
+       "target": "0x1ce1d8c",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7760",
+       "target": "0x90388",
+       "name": null,
+       "x0": "0x7f00001ff020",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7768",
+       "target": "0x10b4a0",
+       "name": null,
+       "x0": "0x7f00001ff038",
+       "x1": "0x0"
+      }
+     ]
+    },
+    "0_g1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0xf7968",
+       "target": "0x90388",
+       "name": null,
+       "x0": "0x7f00001ff048",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7908",
+       "target": "0x5a60a8",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7a5c",
+       "target": "0x109f68",
+       "name": null,
+       "x0": "0xce1aefe0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf77cc",
+       "target": "-0x100000000",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7650",
+       "target": "0x15a3cc",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7658",
+       "target": "0x90388",
+       "name": null,
+       "x0": "0x7f00001ff048",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf79e8",
+       "target": "0x44cb24",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf79f4",
+       "target": "0x502214",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7754",
+       "target": "0x1ce1d8c",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7760",
+       "target": "0x90388",
+       "name": null,
+       "x0": "0x7f00001ff020",
+       "x1": "0x0"
+      },
+      {
+       "site": "0xf7768",
+       "target": "0x10b4a0",
+       "name": null,
+       "x0": "0x7f00001ff038",
+       "x1": "0x0"
+      }
+     ]
+    }
+   }
+  },
+  "newstatex": {
+   "handler": "0x41c998",
+   "flag": "0x9c8038",
+   "load": "0x41d450",
+   "gadget_check": "0x46b3bc",
+   "flag_reaction": "pthread_create(0x4317f8) [sleep(1); task_threads; thread_suspend(thread[0]); thread_get_state(6, count 68); thread_resume; zero 128 bytes at thread[0].sp]; handler continues; exit(1) at 0x41d524 if pthread_create fails",
+   "gadget_fail_reaction": "pthread_create(0x431cf0) [suspend every thread except itself; exit(1) on failure]",
+   "status": "verified (Unicorn run of the original handler, flag byte forced 0/1, gadget-check result and pthread_create result forced; thread bodies by Hex-Rays + MIG msgh_id of the private mach wrappers)",
+   "traces": {
+    "1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x41d458",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41cf08",
+       "target": "0x900f80",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fef70",
+       "x1": "0x0",
+       "thread_body": "0x4317f8"
+      },
+      {
+       "site": "0x41cae0",
+       "target": "0x46b3bc",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d360",
+       "target": "0x900f80",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fef70",
+       "x1": "0x0",
+       "thread_body": "0x431cf0"
+      },
+      {
+       "site": "0x41d278",
+       "target": "0x43130c",
+       "name": null,
+       "x0": "0xb6536897",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41ce08",
+       "target": "0x7d6ea8",
+       "name": "int:sys_getppid",
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d2cc",
+       "target": "0x1f1374",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d2d4",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d124",
+       "target": "0x790e50",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d130",
+       "target": "0x810e0",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d0e8",
+       "target": "0x27bb0ab2",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d0f4",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefc0",
+       "x1": "0x0"
+      }
+     ]
+    },
+    "1_g1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x41d458",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41cf08",
+       "target": "0x900f80",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fef70",
+       "x1": "0x0",
+       "thread_body": "0x4317f8"
+      },
+      {
+       "site": "0x41cae0",
+       "target": "0x46b3bc",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d278",
+       "target": "0x43130c",
+       "name": null,
+       "x0": "0xb6536897",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41ce08",
+       "target": "0x7d6ea8",
+       "name": "int:sys_getppid",
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d2cc",
+       "target": "0x1f1374",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d2d4",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d124",
+       "target": "0x790e50",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d130",
+       "target": "0x810e0",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d0e8",
+       "target": "0x27bb0ab2",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d0f4",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefc0",
+       "x1": "0x0"
+      }
+     ]
+    },
+    "1_g1_pfail": {
+     "stop": "stop:sys_exit(1)",
+     "calls": [
+      {
+       "site": "0x41d458",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41cf08",
+       "target": "0x900f80",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fef70",
+       "x1": "0x0",
+       "thread_body": "0x4317f8"
+      },
+      {
+       "site": "0x41d524",
+       "target": "0x3b14fc",
+       "name": "int:sys_exit",
+       "x0": "0x1",
+       "x1": "0x0"
+      }
+     ]
+    },
+    "0": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x41d458",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41cae0",
+       "target": "0x46b3bc",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d360",
+       "target": "0x900f80",
+       "name": "_pthread_create",
+       "x0": "0x7f00001fef70",
+       "x1": "0x0",
+       "thread_body": "0x431cf0"
+      },
+      {
+       "site": "0x41d278",
+       "target": "0x43130c",
+       "name": null,
+       "x0": "0xb6536897",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41ce08",
+       "target": "0x7d6ea8",
+       "name": "int:sys_getppid",
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d2cc",
+       "target": "0x1f1374",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d2d4",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d124",
+       "target": "0x790e50",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d130",
+       "target": "0x810e0",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d0e8",
+       "target": "0x27bb0ab2",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d0f4",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefc0",
+       "x1": "0x0"
+      }
+     ]
+    },
+    "0_g1": {
+     "stop": "returned",
+     "calls": [
+      {
+       "site": "0x41d458",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41cae0",
+       "target": "0x46b3bc",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d278",
+       "target": "0x43130c",
+       "name": null,
+       "x0": "0xb6536897",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41ce08",
+       "target": "0x7d6ea8",
+       "name": "int:sys_getppid",
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d2cc",
+       "target": "0x1f1374",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d2d4",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefe8",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d124",
+       "target": "0x790e50",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d130",
+       "target": "0x810e0",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d0e8",
+       "target": "0x27bb0ab2",
+       "name": null,
+       "x0": "0x0",
+       "x1": "0x0"
+      },
+      {
+       "site": "0x41d0f4",
+       "target": "0xaa618",
+       "name": null,
+       "x0": "0x7f00001fefc0",
+       "x1": "0x0"
+      }
+     ]
+    }
+   }
+  },
+  "soilx": "identical to magicx"
+ },
+ "2_page_hash_window": {
+  "status": "verified (pseudocode laserx 0x5e8224/0x5e9698/0x5e9458/0x5e934c; same structure in all 6 code variants; recomputation on 14 binaries)",
+  "cd_fields_used": {
+   "version": 8,
+   "hashOffset": 16,
+   "nCodeSlots": 28,
+   "codeLimit": 32,
+   "hashSize": 36,
+   "hashType": 37,
+   "pageSize": 39,
+   "codeLimit64 (>=0x20300)": 56,
+   "execSegBase/Limit (>=0x20400, in-memory only)": "64/72",
+   "preEncryptOffset (>=0x20500)": 92
+  },
+  "window": "[image_base + LC_ENCRYPTION_INFO_64.cryptoff, + cryptsize), applied only in in-memory mode and only when cryptid != 0",
+  "rule": "page overlapping the window -> compare against the pre-encrypt hash table at CD+preEncryptOffset; if CD < 0x20500 or preEncryptOffset == 0 the page is skipped; pages outside -> standard table at CD+hashOffset",
+  "other_exclusions_in_memory": "CD >= 0x20400: only pages inside [execSegBase, execSegLimit); CD < 0x20400: page must lie in a segment and no overlapping segment may be writable (0x5e934c)",
+  "recomputation": [
+   {
+    "file": "rasp-integrity/ipa/laserx/laser",
+    "encryption": {
+     "cryptoff": "0x4000",
+     "cryptsize": "0x10b4000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 4743,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x10bc000",
+     "execSegFlags": "0x1",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x7f",
+     "pages_in_crypt_window": 4276,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 4276,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "rasp-integrity/ipa/magicx/Clash of Clans",
+    "encryption": {
+     "cryptoff": "0x20000",
+     "cryptsize": "0x24d8000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 10098,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x24fc000",
+     "execSegFlags": "0x1",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x7f",
+     "pages_in_crypt_window": 9432,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 9432,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "rasp-integrity/ipa/mobileappx/Newton",
+    "encryption": {
+     "cryptoff": "0x8000",
+     "cryptsize": "0x254c000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 11235,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x2558000",
+     "execSegFlags": "0x1",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x90",
+     "pages_in_crypt_window": 9548,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 9548,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "rasp-integrity/ipa/newstatex/ExtremeGame",
+    "encryption": {
+     "cryptoff": "0x4000",
+     "cryptsize": "0x6eb0000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 32688,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x6eb4000",
+     "execSegFlags": "0x1",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x7d",
+     "pages_in_crypt_window": 28336,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 28336,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "rasp-integrity/ipa/reefx/Boom Beach",
+    "encryption": {
+     "cryptoff": "0x1c000",
+     "cryptsize": "0x1814000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 7077,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x1834000",
+     "execSegFlags": "0x1",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x7e",
+     "pages_in_crypt_window": 6164,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 6164,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "rasp-integrity/ipa/scrollx/Clash_Royale",
+    "encryption": {
+     "cryptoff": "0x4000",
+     "cryptsize": "0x1568000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 6179,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x1570000",
+     "execSegFlags": "0x1",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x80",
+     "pages_in_crypt_window": 5480,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 5480,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "rasp-integrity/ipa/soilx/Hay Day",
+    "encryption": {
+     "cryptoff": "0x20000",
+     "cryptsize": "0x20e0000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 9722,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x2104000",
+     "execSegFlags": "0x1",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x7e",
+     "pages_in_crypt_window": 8416,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 8416,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "samples/laserx.framework/laserx",
+    "encryption": {
+     "cryptoff": "0x4000",
+     "cryptsize": "0x960000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 2502,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x968000",
+     "execSegFlags": "0x0",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x80",
+     "pages_in_crypt_window": 2400,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 2400,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "samples/scrollx.framework/scrollx",
+    "encryption": {
+     "cryptoff": "0x4000",
+     "cryptsize": "0x9f8000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 2654,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0xa00000",
+     "execSegFlags": "0x0",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x81",
+     "pages_in_crypt_window": 2552,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 2552,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "samples/magicx.framework/magicx",
+    "encryption": {
+     "cryptoff": "0x4000",
+     "cryptsize": "0x93c000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 2466,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x944000",
+     "execSegFlags": "0x0",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x80",
+     "pages_in_crypt_window": 2364,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 2364,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "samples/reefx.framework/reefx",
+    "encryption": {
+     "cryptoff": "0x4000",
+     "cryptsize": "0x91c000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 2434,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x924000",
+     "execSegFlags": "0x0",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x7f",
+     "pages_in_crypt_window": 2332,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 2332,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "samples/soilx.framework/soilx",
+    "encryption": {
+     "cryptoff": "0x4000",
+     "cryptsize": "0x93c000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 2466,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x944000",
+     "execSegFlags": "0x0",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x7f",
+     "pages_in_crypt_window": 2364,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 2364,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "samples/mobileappx.framework/mobileappx",
+    "encryption": {
+     "cryptoff": "0x4000",
+     "cryptsize": "0x98c000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 2546,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x994000",
+     "execSegFlags": "0x0",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x91",
+     "pages_in_crypt_window": 2444,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 2444,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   },
+   {
+    "file": "samples/newstatex.framework/newstatex",
+    "encryption": {
+     "cryptoff": "0x4000",
+     "cryptsize": "0x990000",
+     "cryptid": 0
+    },
+    "codedirectory": {
+     "version": "0x20500",
+     "flags": "0x0",
+     "nCodeSlots": 2550,
+     "hashType": 1,
+     "pageSize": 4096,
+     "execSegBase": "0x0",
+     "execSegLimit": "0x998000",
+     "execSegFlags": "0x0",
+     "runtime": "0x0",
+     "preEncryptOffset": "0x7e",
+     "pages_in_crypt_window": 2448,
+     "window_pages_matching_standard_slots": 0,
+     "window_pages_matching_preencrypt_slots": 2448,
+     "note": "file is the decrypted copy (cryptid=0): plaintext pages compared"
+    }
+   }
+  ]
+ },
+ "3_pkcs7_store": {
+  "status": "verified (disassembly of the accessors + LibreSSL X509_STORE layout; X509_verify_cert legacy branch pseudocode)",
+  "X509_STORE_new": "laserx 0xea690: calloc(1, 0x80), objs at +0 (LibreSSL layout without the old `cache` int; references at +0x78, freed with CRYPTO_add(..., -1, CRYPTO_LOCK_X509_STORE=11))",
+  "slots": {
+   "+0x10 param": "X509_STORE_get0_param (0xeba70)",
+   "+0x18 verify": "X509_STORE_set_verify (0xeba78) <- policy / route function",
+   "+0x20 verify_cb": "X509_STORE_set_verify_cb (0xeba88) <- 0x354fb0"
+  },
+  "flag": {
+   "value": "0x400000 = X509_V_FLAG_LEGACY_VERIFY (mobileappx: 0x600000 = LEGACY_VERIFY | NO_CHECK_TIME)",
+   "set_by": "X509_VERIFY_PARAM_set_flags 0x766880 (param->flags at +0x18)",
+   "effect": "X509_verify_cert (0x8b118c) takes the legacy chain builder when param byte +0x1a & 0x50 (LEGACY_VERIFY|NO_ALT_CHAINS); only that path calls ctx->verify (ctx+0x38) instead of internal_verify 0x8b2754; the modern x509_verify path (0x65a2f8/0x65a630) never calls it"
+  },
+  "verify_cb_0x354fb0": "calls ctx->verify(ctx) (the policy) again; policy 0 -> error 27 X509_V_ERR_CERT_UNTRUSTED, return 0; ok==0 with policy accepted -> error cleared (X509_V_OK), return 1. The store holds no trust anchors, so acceptance is decided by the policy function.",
+  "PKCS7_verify": "laserx 0x3f41d4 (\"smime_sign\" purpose, \"Verify error:%s\")",
+  "d2i_PKCS7": "0x7da718",
+  "routes_laserx_0x5e776c": [
+   {
+    "route": 1,
+    "gate": "field 67 signature_policy_route1_off == 0",
+    "fn": "0x5e71bc",
+    "policy_from": "field 40 repackaging_policy_string"
+   },
+   {
+    "route": 2,
+    "gate": "field 68 signature_policy_route2_off == 0",
+    "fn": "0x5e7580",
+    "verify": "0x3549dc root pinned and leaf key in {TestFlight Beta Distribution keys}"
+   },
+   {
+    "route": 3,
+    "gate": "always",
+    "fn": "0x5e7624",
+    "verify": "0x354cfc leaf key equals key of a field-71 allowed_signing_certificates entry"
+   },
+   {
+    "route": 4,
+    "gate": "0x764828: dyld LC_BUILD_VERSION platform == 1 (PLATFORM_MACOS)",
+    "fn": "0x5e76c8",
+    "verify": "0x354c1c root pinned and intermediate key == f9012ba0 (mobileappx: or c0d962d9)"
+   }
+  ],
+  "policies_laserx": {
+   "default (any other string, incl. absent field)": "0x354018 -> 0x35401c: root key in {Apple Root CA, G2, G3} and intermediate key == Apple iPhone CA; no report",
+   "whitelist": "0x3540bc: fast path, else root pinned + intermediate CN \"Apple iPhone Certification Authority\" + leaf CN \"Apple iPhone OS Application Signing\" + leaf has ext 6.1.3 or 6.1.6 -> report 100",
+   "whitelist-anyroot": "0x354590: fast path (report 101) else leaf has ext 6.1.3 or 6.1.6 -> report 101 (no root/intermediate test)",
+   "blacklist": "0x354668: root pinned; intermediate lacks 6.2.1 and 6.2.6; leaf lacks 6.1.2/4/5/7/8/12/13/14/25.1/25.2 -> report 102",
+   "allow": "0x3549c0: report 103, accept",
+   "report": "0x354304(ctx, code): no-op when the fast path matches; otherwise dumps every chain certificate as text and raises event code via 0x3d7a00"
+  }
+ },
+ "4_pins": {
+  "12d608310ae559ab469ab52a6e4ddd57a40b34c48a8d67c45998647b40cf0446": {
+   "role": "unused: producer has no references in any sample",
+   "samples": [
+    "laserx",
+    "scrollx",
+    "magicx",
+    "reefx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "certificate": null,
+   "users": {
+    "laserx": {
+     "producer": "0x588f04",
+     "callers": []
+    },
+    "scrollx": {
+     "producer": "0x8116c0",
+     "callers": []
+    },
+    "magicx": {
+     "producer": "0x4c6c30",
+     "callers": []
+    },
+    "reefx": {
+     "producer": "0x4e7860",
+     "callers": []
+    },
+    "mobileappx": {
+     "producer": "0x74c0c8",
+     "callers": []
+    },
+    "newstatex": {
+     "producer": "0x1275b4",
+     "callers": []
+    }
+   },
+   "status": "unidentified: no match among 647 Apple/system certificates (macOS trust store + keychains, macOS dyld cache, apple.com/certificateauthority WWDR G1-G8, Developer ID, AAI, IST, iPhone CA 2007, Mac App Store chains, CMS chains, config field 71)"
+  },
+  "2a1a722625e29563def3944edec254f818c53c1b4e8e49f5bb4df7842fc4a38f": {
+   "role": "unused: producer has no references in any sample",
+   "samples": [
+    "laserx",
+    "scrollx",
+    "magicx",
+    "reefx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "certificate": [
+    {
+     "subject": "C=US,O=Apple Inc.,OU=G5,CN=Apple Worldwide Developer Relations Certification Authority",
+     "issuer": "CN=Apple Root CA,OU=Apple Certification Authority,O=Apple Inc.,C=US",
+     "not_before": "2020-12-16 19:38:56",
+     "not_after": "2030-12-10 00:00:00",
+     "sha256_fingerprint": "53fd008278e5a595fe1e908ae9c5e5675f26243264a5a6438c023e3ce2870760",
+     "sources": [
+      "macOS SystemRootCertificates.keychain",
+      "apple.com/certificateauthority crtsh_6954598490.cer",
+      "apple.com/certificateauthority AppleWWDRCAG5.cer",
+      "apple.com/certificateauthority Developer_1",
+      "apple.com/certificateauthority Shadowrocket_1",
+      "apple.com/certificateauthority Transporter_1"
+     ]
+    }
+   ],
+   "users": {
+    "laserx": {
+     "producer": "0x588e50",
+     "callers": []
+    },
+    "scrollx": {
+     "producer": "0x81160c",
+     "callers": []
+    },
+    "magicx": {
+     "producer": "0x4c6b7c",
+     "callers": []
+    },
+    "reefx": {
+     "producer": "0x4e77ac",
+     "callers": []
+    },
+    "mobileappx": {
+     "producer": "0x74c014",
+     "callers": []
+    },
+    "newstatex": {
+     "producer": "0x127500",
+     "callers": []
+    }
+   },
+   "status": "verified (SHA-256 of subjectPublicKey BIT STRING recomputed from the certificate)"
+  },
+  "6bed5d96695f53ee1a27c1bb7ced61785d0e97aa00ea265e5d1c3b6817ced57d": {
+   "role": "leaf pin, route 2 (TestFlight route)",
+   "samples": [
+    "laserx",
+    "scrollx",
+    "magicx",
+    "reefx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "certificate": [
+    {
+     "subject": "C=US,O=Apple Inc.,OU=TESTFLIGHT,CN=TestFlight Beta Distribution,UID=TESTFLIGHT",
+     "issuer": "C=US,O=Apple Inc.,OU=G5,CN=Apple Worldwide Developer Relations Certification Authority",
+     "not_before": "2024-07-12 23:16:07",
+     "not_after": "2026-08-11 23:12:21",
+     "sha256_fingerprint": "085e7859c0a3f19f664af43b045c7616140a9a442ff1769c4ffd74669de56f94",
+     "sources": [
+      "config71 scrollx",
+      "config71 laserx",
+      "config71 newstatex"
+     ]
+    }
+   ],
+   "users": {
+    "laserx": {
+     "producer": "0x588fb8",
+     "callers": [
+      "sub_3549DC"
+     ]
+    },
+    "scrollx": {
+     "producer": "0x811774",
+     "callers": [
+      "sub_4080D8"
+     ]
+    },
+    "magicx": {
+     "producer": "0x4c6d98",
+     "callers": [
+      "sub_7EABA4"
+     ]
+    },
+    "reefx": {
+     "producer": "0x4e79c8",
+     "callers": [
+      "sub_6A4C64"
+     ]
+    },
+    "mobileappx": {
+     "producer": "0x74c230",
+     "callers": [
+      "sub_2527D0"
+     ]
+    },
+    "newstatex": {
+     "producer": "0x12771c",
+     "callers": [
+      "sub_1F058C"
+     ]
+    }
+   },
+   "status": "verified (SHA-256 of subjectPublicKey BIT STRING recomputed from the certificate)"
+  },
+  "79be6a19204f43ad9c877c763409377687764b750df4bed61cf8dbebef8999cf": {
+   "role": "root pin (root-check fn, e.g. laserx 0x354b40)",
+   "samples": [
+    "laserx",
+    "scrollx",
+    "magicx",
+    "reefx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "certificate": [
+    {
+     "subject": "CN=Apple Root CA,OU=Apple Certification Authority,O=Apple Inc.,C=US",
+     "issuer": "CN=Apple Root CA,OU=Apple Certification Authority,O=Apple Inc.,C=US",
+     "not_before": "2006-04-25 21:40:36",
+     "not_after": "2035-02-09 21:40:36",
+     "sha256_fingerprint": "b0b1730ecbc7ff4505142c49f1295e6eda6bcaed7e2c68c5be91b5a11001f024",
+     "sources": [
+      "macOS Anchors",
+      "macOS certsTable.data",
+      "macOS SystemRootCertificates.keychain",
+      "iOS rootfs:/System/Library/Frameworks/Security.framework/Security",
+      "macOS Security.framework:/authtrampoline",
+      "macOS Security.framework:/Versions/A/MachServices/SecurityAgent.bundle/Contents/MacOS/SecurityAgent"
+     ]
+    },
+    {
+     "subject": "CN=Apple Root Certificate Authority,OU=Apple Computer Certificate Authority,O=Apple Computer\\, Inc.,C=US",
+     "issuer": "CN=Apple Root Certificate Authority,OU=Apple Computer Certificate Authority,O=Apple Computer\\, Inc.,C=US",
+     "not_before": "2005-02-10 00:18:14",
+     "not_after": "2025-02-10 00:18:14",
+     "sha256_fingerprint": "0d83b611b648a1a75eb8558400795375cad92e264ed8e9d7a757c1f5ee2bb22d",
+     "sources": [
+      "macOS dyld_shared_cache dyld_shared_cache_arm64e.05",
+      "macOS dyld_shared_cache dyld_shared_cache_arm64e.09",
+      "macOS dyld_shared_cache dyld_shared_cache_arm64e.13",
+      "macOS dyld_shared_cache dyld_shared_cache_arm64e.23",
+      "macOS dyld_shared_cache dyld_shared_cache_arm64e.38",
+      "macOS dyld_shared_cache dyld_shared_cache_arm64e.50"
+     ]
+    }
+   ],
+   "users": {
+    "laserx": {
+     "producer": "0x588acc",
+     "callers": [
+      "sub_354B40"
+     ]
+    },
+    "scrollx": {
+     "producer": "0x811288",
+     "callers": [
+      "sub_40823C"
+     ]
+    },
+    "magicx": {
+     "producer": "0x4c67f8",
+     "callers": [
+      "sub_7EAD08"
+     ]
+    },
+    "reefx": {
+     "producer": "0x4e7428",
+     "callers": [
+      "sub_6A4DC8"
+     ]
+    },
+    "mobileappx": {
+     "producer": "0x74bbdc",
+     "callers": [
+      "sub_252934"
+     ]
+    },
+    "newstatex": {
+     "producer": "0x12717c",
+     "callers": [
+      "sub_1F06F0"
+     ]
+    }
+   },
+   "status": "verified (SHA-256 of subjectPublicKey BIT STRING recomputed from the certificate)"
+  },
+  "81f6d481c8563b32667eef973c275321e40ec9c7d596bb842328e48511fa166f": {
+   "role": "root pin (root-check fn)",
+   "samples": [
+    "laserx",
+    "scrollx",
+    "magicx",
+    "reefx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "certificate": [
+    {
+     "subject": "C=US,O=Apple Inc.,OU=Apple Certification Authority,CN=Apple Root CA - G2",
+     "issuer": "C=US,O=Apple Inc.,OU=Apple Certification Authority,CN=Apple Root CA - G2",
+     "not_before": "2014-04-30 18:10:09",
+     "not_after": "2039-04-30 18:10:09",
+     "sha256_fingerprint": "c2b9b042dd57830e7d117dac55ac8ae19407d38e41d88f3215bc3a890444a050",
+     "sources": [
+      "macOS Anchors",
+      "macOS certsTable.data",
+      "macOS SystemRootCertificates.keychain",
+      "macOS dyld_shared_cache dyld_shared_cache_arm64e.01",
+      "apple.com/certificateauthority AppleRootCA-G2.cer"
+     ]
+    }
+   ],
+   "users": {
+    "laserx": {
+     "producer": "0x588b80",
+     "callers": [
+      "sub_354B40"
+     ]
+    },
+    "scrollx": {
+     "producer": "0x81133c",
+     "callers": [
+      "sub_40823C"
+     ]
+    },
+    "magicx": {
+     "producer": "0x4c68ac",
+     "callers": [
+      "sub_7EAD08"
+     ]
+    },
+    "reefx": {
+     "producer": "0x4e74dc",
+     "callers": [
+      "sub_6A4DC8"
+     ]
+    },
+    "mobileappx": {
+     "producer": "0x74bc90",
+     "callers": [
+      "sub_252934"
+     ]
+    },
+    "newstatex": {
+     "producer": "0x127230",
+     "callers": [
+      "sub_1F06F0"
+     ]
+    }
+   },
+   "status": "verified (SHA-256 of subjectPublicKey BIT STRING recomputed from the certificate)"
+  },
+  "968d7f8baaf675d38fe441c235d714712951b498e0626ac8ecac015bc89023a6": {
+   "role": "leaf pin, route 2 (TestFlight route)",
+   "samples": [
+    "magicx",
+    "reefx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "certificate": [
+    {
+     "subject": "C=US,O=Apple Inc.,OU=TESTFLIGHT,CN=TestFlight Beta Distribution,UID=TESTFLIGHT",
+     "issuer": "C=US,O=Apple Inc.,OU=G5,CN=Apple Worldwide Developer Relations Certification Authority",
+     "not_before": "2026-03-31 17:24:07",
+     "not_after": "2028-04-25 18:31:42",
+     "sha256_fingerprint": "a9216f280beb0ca7274af8f94dd4382aa37380224223a6d029bb472da3cf683b",
+     "sources": [
+      "config71 soilx",
+      "config71 scrollx",
+      "config71 magicx",
+      "config71 reefx",
+      "config71 laserx",
+      "config71 newstatex"
+     ]
+    }
+   ],
+   "users": {
+    "magicx": {
+     "producer": "0x4c6ce4",
+     "callers": [
+      "sub_7EABA4"
+     ]
+    },
+    "reefx": {
+     "producer": "0x4e7914",
+     "callers": [
+      "sub_6A4C64"
+     ]
+    },
+    "mobileappx": {
+     "producer": "0x74c17c",
+     "callers": [
+      "sub_2527D0"
+     ]
+    },
+    "newstatex": {
+     "producer": "0x127668",
+     "callers": [
+      "sub_1F058C"
+     ]
+    }
+   },
+   "status": "verified (SHA-256 of subjectPublicKey BIT STRING recomputed from the certificate)"
+  },
+  "b43358ddc0aab4636345230f48a65d66dd79740216a2f2f784c53abd17b6611d": {
+   "role": "root pin (root-check fn)",
+   "samples": [
+    "laserx",
+    "scrollx",
+    "magicx",
+    "reefx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "certificate": [
+    {
+     "subject": "C=US,O=Apple Inc.,OU=Apple Certification Authority,CN=Apple Root CA - G3",
+     "issuer": "C=US,O=Apple Inc.,OU=Apple Certification Authority,CN=Apple Root CA - G3",
+     "not_before": "2014-04-30 18:19:06",
+     "not_after": "2039-04-30 18:19:06",
+     "sha256_fingerprint": "63343abfb89a6a03ebb57e9b3f5fa7be7c4f5c756f3017b3a8c488c3653e9179",
+     "sources": [
+      "macOS Anchors",
+      "macOS certsTable.data",
+      "macOS SystemRootCertificates.keychain",
+      "macOS dyld_shared_cache dyld_shared_cache_arm64e.01",
+      "apple.com/certificateauthority AppleRootCA-G3.cer"
+     ]
+    }
+   ],
+   "users": {
+    "laserx": {
+     "producer": "0x588c34",
+     "callers": [
+      "sub_354B40"
+     ]
+    },
+    "scrollx": {
+     "producer": "0x8113f0",
+     "callers": [
+      "sub_40823C"
+     ]
+    },
+    "magicx": {
+     "producer": "0x4c6960",
+     "callers": [
+      "sub_7EAD08"
+     ]
+    },
+    "reefx": {
+     "producer": "0x4e7590",
+     "callers": [
+      "sub_6A4DC8"
+     ]
+    },
+    "mobileappx": {
+     "producer": "0x74bd44",
+     "callers": [
+      "sub_252934"
+     ]
+    },
+    "newstatex": {
+     "producer": "0x1272e4",
+     "callers": [
+      "sub_1F06F0"
+     ]
+    }
+   },
+   "status": "verified (SHA-256 of subjectPublicKey BIT STRING recomputed from the certificate)"
+  },
+  "c0d962d992dea4047100a5773604a5eb2a0152b55f45f1f9e5a952a8c2a472e0": {
+   "role": "intermediate pin, route 4 (mobileappx 0x252a10, alternative to f9012ba0)",
+   "samples": [
+    "mobileappx"
+   ],
+   "certificate": [
+    {
+     "subject": "C=US,O=Apple Inc.,OU=Certification Authority,CN=Apple Code Signing Certification Authority",
+     "issuer": "CN=Apple Root CA,OU=Apple Certification Authority,O=Apple Inc.,C=US",
+     "not_before": "2017-10-18 17:41:25",
+     "not_after": "2030-10-16 00:00:00",
+     "sha256_fingerprint": "76843e4c6e3acb216134a57ba8aff512e394672b3966b996da80f009ee7b4645",
+     "sources": [
+      "macOS Security.framework:/authtrampoline",
+      "macOS Security.framework:/Versions/A/MachServices/SecurityAgent.bundle/Contents/MacOS/SecurityAgent",
+      "macOS Security.framework:/Versions/A/MachServices/SecurityAgent.bundle/Contents/XPCServices/SecurityAgentHelper-arm64.xpc/Contents/MacOS/SecurityAgentHelper-arm64",
+      "macOS Security.framework:/Versions/A/MachServices/SecurityAgent.bundle/Contents/XPCServices/SecurityAgentHelper-x86_64.xpc/Contents/MacOS/SecurityAgentHelper-x86_64",
+      "macOS Security.framework:/Versions/A/MachServices/authorizationhost.bundle/Contents/MacOS/authorizationhost",
+      "macOS Security.framework:/Versions/A/MachServices/authorizationhost.bundle/Contents/XPCServices/authorizationhosthelper.x86_64.xpc/Contents/MacOS/authorizationhosthelper.x86_64"
+     ]
+    }
+   ],
+   "users": {
+    "mobileappx": {
+     "producer": "0x74bf60",
+     "callers": [
+      "sub_252A10"
+     ]
+    }
+   },
+   "status": "verified (SHA-256 of subjectPublicKey BIT STRING recomputed from the certificate)"
+  },
+  "e838df72a52dbf6e6cbee716ec597e8df77c405ce6a100127b2b769f80f4032a": {
+   "role": "leaf pin, route 2 (TestFlight route, laserx 0x3549dc)",
+   "samples": [
+    "laserx",
+    "scrollx"
+   ],
+   "certificate": [
+    {
+     "subject": "C=US,O=Apple Inc.,OU=TESTFLIGHT,CN=TestFlight Beta Distribution,UID=TESTFLIGHT",
+     "issuer": "C=US,O=Apple Inc.,OU=G5,CN=Apple Worldwide Developer Relations Certification Authority",
+     "not_before": "2022-08-02 16:13:08",
+     "not_after": "2024-08-31 16:13:07",
+     "sha256_fingerprint": "949657084a7d488c29073d7ad1ae6b121c35eca446002d167d0cca953c3c155a",
+     "sources": [
+      "config71 newstatex"
+     ]
+    }
+   ],
+   "users": {
+    "laserx": {
+     "producer": "0x58906c",
+     "callers": [
+      "sub_3549DC"
+     ]
+    },
+    "scrollx": {
+     "producer": "0x811828",
+     "callers": [
+      "sub_4080D8"
+     ]
+    }
+   },
+   "status": "verified (SHA-256 of subjectPublicKey BIT STRING recomputed from the certificate)"
+  },
+  "f44149b1edbc356d6a6a10b64182d5a349b51c1495a6577c01262982e61ec586": {
+   "role": "intermediate pin of the App-Store fast path (laserx 0x35401c) = default policy and first test of every other policy",
+   "samples": [
+    "laserx",
+    "scrollx",
+    "magicx",
+    "reefx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "certificate": [
+    {
+     "subject": "C=US,O=Apple Inc.,OU=Certification Authority,CN=Apple iPhone Certification Authority",
+     "issuer": "CN=Apple Root CA,OU=Apple Certification Authority,O=Apple Inc.,C=US",
+     "not_before": "2017-05-10 21:27:30",
+     "not_after": "2030-12-31 00:00:00",
+     "sha256_fingerprint": "c6a6f35c3bee9a9413a063919f61b8400f50f708ac867f462c2d029ba9505ed2",
+     "sources": [
+      "macOS SystemRootCertificates.keychain",
+      "CMS soilx",
+      "CMS mobileappx",
+      "CMS newstatex",
+      "CMS reefx",
+      "CMS laserx"
+     ]
+    }
+   ],
+   "users": {
+    "laserx": {
+     "producer": "0x588ce8",
+     "callers": [
+      "sub_35401C"
+     ]
+    },
+    "scrollx": {
+     "producer": "0x8114a4",
+     "callers": [
+      "sub_407718"
+     ]
+    },
+    "magicx": {
+     "producer": "0x4c6a14",
+     "callers": [
+      "sub_7EA1E4"
+     ]
+    },
+    "reefx": {
+     "producer": "0x4e7644",
+     "callers": [
+      "sub_6A42A4"
+     ]
+    },
+    "mobileappx": {
+     "producer": "0x74bdf8",
+     "callers": [
+      "sub_251E10"
+     ]
+    },
+    "newstatex": {
+     "producer": "0x127398",
+     "callers": [
+      "sub_1EFBCC"
+     ]
+    }
+   },
+   "status": "verified (SHA-256 of subjectPublicKey BIT STRING recomputed from the certificate)"
+  },
+  "f9012ba0a481a6c9478cbf79d572f77d0d8c1d0e65bdc226985fd5c83d8ee5d6": {
+   "role": "intermediate pin, route 4 (only when dyld platform == PLATFORM_MACOS, laserx 0x354c1c)",
+   "samples": [
+    "laserx",
+    "scrollx",
+    "magicx",
+    "reefx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "certificate": null,
+   "users": {
+    "laserx": {
+     "producer": "0x588d9c",
+     "callers": [
+      "sub_354C1C"
+     ]
+    },
+    "scrollx": {
+     "producer": "0x811558",
+     "callers": [
+      "sub_408318"
+     ]
+    },
+    "magicx": {
+     "producer": "0x4c6ac8",
+     "callers": [
+      "sub_7EADE4"
+     ]
+    },
+    "reefx": {
+     "producer": "0x4e76f8",
+     "callers": [
+      "sub_6A4EA4"
+     ]
+    },
+    "mobileappx": {
+     "producer": "0x74beac",
+     "callers": [
+      "sub_252A10"
+     ]
+    },
+    "newstatex": {
+     "producer": "0x12744c",
+     "callers": [
+      "sub_1F07CC"
+     ]
+    }
+   },
+   "status": "unidentified: no match among 647 Apple/system certificates (macOS trust store + keychains, macOS dyld cache, apple.com/certificateauthority WWDR G1-G8, Developer ID, AAI, IST, iPhone CA 2007, Mac App Store chains, CMS chains, config field 71)"
+  }
+ },
+ "5_mobileappx_objc": {
+  "status": "verified (pseudocode + protected strings decoded from crypto/out/mobileappx/strings.json)",
+  "imp_check": "0x4246c4(cls, sel, isInstance, flags)",
+  "trust_flags_0x4240c0": {
+   "0x1": "inside dyld shared cache (0x26c144)",
+   "0x2": "inside the dylib itself (0x26c110)",
+   "0x4": "dladdr image realpath starts with the app bundle directory (0x26cc84 / 0x26ca78; trailing \"/MacOS\" stripped for Mac layout)",
+   "0x8": "image passes the full code-signature verifier (0x26c26c -> 0x4dfdb8)",
+   "0x10": "image passes the ad-hoc verifier (0x4e1e50 -> 0x4e0db8)",
+   "0x40": "selector special cases (below)",
+   "0x80000000": "also compare the first instruction word with the file (0x4241b0)"
+  },
+  "selector_special_cases": {
+   "UIView": [
+    "setAlpha:",
+    "setBackgroundColor:",
+    "setHidden:"
+   ],
+   "UIWindow": [
+    "initWithFrame:",
+    "makeKeyAndVisible"
+   ],
+   "rule": "instance method only, flag 0x40: IMP must equal the IMP of the same selector on objc_getClass(\"UIView\"/\"UIWindow\"), and dladdr path must start with \"/System/Library/AccessibilityBundles/\" (or <realpath(\"/System/Cryptexes/OS\")> + that prefix when Darwin major >= 22 and the cryptex path is accessible); the image base is then cached (set at 0x9d6fb8) after a full or ad-hoc signature verification"
+  },
+  "path_prefixes": [
+   "/System/Library/AccessibilityBundles/",
+   "/System/Cryptexes/OS (realpath, Darwin >= 22 = iOS 16+)",
+   "app bundle directory (realpath of main-executable dir, \"/MacOS\" stripped)"
+  ],
+  "driver_0x437338": "flags 103 (0x67); untrusted -> report \"-[Class sel]\" / \"+[Class sel]\"",
+  "scanner_0x70deb8": {
+   "images": [
+    "main executable (flags 3)",
+    "images inside the app bundle (flags 7)",
+    "/System/Library/Frameworks/Security.framework/Security",
+    "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+    "/System/Library/Frameworks/CFNetwork.framework/CFNetwork",
+    "/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork (system frameworks: flags 0x17)"
+   ],
+   "sections": "__objc_classlist in __DATA / __DATA_CONST / __DATA_DIRTY",
+   "skips": "class names starting \"_Tt\" (Swift)",
+   "per_method": "0x4246c4(cls, sel, 1, flags) for every instance method",
+   "budget": "time budget 50000 (0xC350) via 0x555c7c; resumes at the next image index (0x9d7648)"
+  }
+ },
+ "6_verifier_assignment": {
+  "laserx": {
+   "full": "0x5e7a48",
+   "adhoc": "0x5e8aa4",
+   "full_flagcheck": "0x5e7e88 (flags & CS_ADHOC == 0)",
+   "adhoc_flagcheck": "0x5e8b70 (flags & CS_ADHOC != 0)",
+   "page_hash": "0x5e8224",
+   "window": "0x5e9698",
+   "encinfo": "0x5e9458",
+   "segcheck": "0x5e934c",
+   "status": "verified (Hex-Rays pseudocode of both verifiers and both flag checks)"
+  },
+  "scrollx": {
+   "full": "0x45794c",
+   "adhoc": "0x4589a8",
+   "full_flagcheck": "0x457d8c",
+   "adhoc_flagcheck": "0x458a74",
+   "page_hash": "0x458128",
+   "window": "0x45959c",
+   "encinfo": "0x45935c",
+   "status": "verified (Hex-Rays pseudocode of both verifiers and both flag checks)"
+  },
+  "magicx": {
+   "full": "0xa9514",
+   "adhoc": "0xaa570",
+   "full_flagcheck": "0xa9954",
+   "adhoc_flagcheck": "0xaa63c",
+   "page_hash": "0xa9cf0",
+   "window": "0xab174",
+   "encinfo": "0xaaf34",
+   "status": "verified (Hex-Rays pseudocode of both verifiers and both flag checks)"
+  },
+  "reefx": {
+   "full": "0x3c658c",
+   "adhoc": "0x3c75e8",
+   "full_flagcheck": "0x3c69cc",
+   "adhoc_flagcheck": "0x3c76b4",
+   "page_hash": "0x3c6d68",
+   "window": "0x3c81dc",
+   "encinfo": "0x3c7f9c",
+   "status": "verified (Hex-Rays pseudocode of both verifiers and both flag checks)"
+  },
+  "mobileappx": {
+   "full": "0x4dfdb8",
+   "adhoc": "0x4e0db8",
+   "full_flagcheck": "0x4e0208",
+   "adhoc_flagcheck": "0x4e0e84",
+   "page_hash": "0x4e0590",
+   "window": "0x4e1910",
+   "encinfo": "0x4e16e4",
+   "status": "verified (Hex-Rays pseudocode of both verifiers and both flag checks)"
+  },
+  "newstatex": {
+   "full": "0x1f2058",
+   "adhoc": "0x1f30b4",
+   "full_flagcheck": "0x1f2498",
+   "adhoc_flagcheck": "0x1f3180",
+   "page_hash": "0x1f2834",
+   "window": "0x1f3ca8",
+   "encinfo": "0x1f3a68",
+   "status": "verified (Hex-Rays pseudocode of both verifiers and both flag checks)"
+  }
+ },
+ "7_config_tags": {
+  "status": "verified (key = protected 8-byte value of the producer; getter = rebased slot - key; getter -> field via config-readers/fields_readers.json)",
+  "meaning": "DF384/DF708/DF7BC/DF870 are key producers for encrypted member-function pointers to config getters, not tags",
+  "getters": [
+   {
+    "slot": "0x9a8148",
+    "key_producer": "0xdf384",
+    "key": "0xe23a320",
+    "adj": "0x0",
+    "getter": "0x40c304",
+    "field": [
+     40,
+     "repackaging_policy_string",
+     "string"
+    ],
+    "sample": "laserx"
+   },
+   {
+    "slot": "0x9a8158",
+    "key_producer": "0xdf708",
+    "key": "0x377d440a",
+    "adj": "0x0",
+    "getter": "0x40c174",
+    "field": [
+     67,
+     "signature_policy_route1_off",
+     "bool"
+    ],
+    "sample": "laserx"
+   },
+   {
+    "slot": "0x9a8168",
+    "key_producer": "0xdf7bc",
+    "key": "0x3c6806e8",
+    "adj": "0x0",
+    "getter": "0x40bfd4",
+    "field": [
+     68,
+     "signature_policy_route2_off",
+     "bool"
+    ],
+    "sample": "laserx"
+   },
+   {
+    "slot": "0x9a8178",
+    "key_producer": "0xdf870",
+    "key": "0x1a4e621a",
+    "adj": "0x0",
+    "getter": "0x40b8f0",
+    "field": [
+     72,
+     "allowed_team_ids",
+     "list<string>"
+    ],
+    "sample": "laserx"
+   },
+   {
+    "slot": "0x99b0d0",
+    "key_producer": "0x589e7c",
+    "key": "0x4e56d66",
+    "adj": "0x0",
+    "getter": "0x40cd70",
+    "field": [
+     71,
+     "allowed_signing_certificates",
+     "list<string>"
+    ],
+    "sample": "laserx"
+   },
+   {
+    "slot": "0x99b0e0",
+    "key_producer": "0x589f30",
+    "key": "0x9c28662",
+    "adj": "0x0",
+    "getter": "0x40cc84",
+    "field": [
+     71,
+     "allowed_signing_certificates",
+     "list<string>"
+    ],
+    "sample": "laserx"
+   },
+   {
+    "slot": "0xa3c4b8",
+    "key_producer": "0x5123bc",
+    "key": "0x2efd58da",
+    "adj": "0x0",
+    "getter": "0x52b69c",
+    "field": [
+     40,
+     "repackaging_policy_string",
+     "string"
+    ],
+    "sample": "scrollx"
+   },
+   {
+    "slot": "0xa3c4c8",
+    "key_producer": "0x512740",
+    "key": "0x2b5c638a",
+    "adj": "0x0",
+    "getter": "0x52c588",
+    "field": [
+     67,
+     "signature_policy_route1_off",
+     "bool"
+    ],
+    "sample": "scrollx"
+   },
+   {
+    "slot": "0xa3c4d8",
+    "key_producer": "0x5127f4",
+    "key": "0x24cf2070",
+    "adj": "0x0",
+    "getter": "0x52c7fc",
+    "field": [
+     68,
+     "signature_policy_route2_off",
+     "bool"
+    ],
+    "sample": "scrollx"
+   },
+   {
+    "slot": "0xa3c4e8",
+    "key_producer": "0x5128a8",
+    "key": "0x1dbda58c",
+    "adj": "0x0",
+    "getter": "0x52b334",
+    "field": [
+     72,
+     "allowed_team_ids",
+     "list<string>"
+    ],
+    "sample": "scrollx"
+   },
+   {
+    "slot": "0x971eb0",
+    "key_producer": "0x3f8bb8",
+    "key": "0x20338bb8",
+    "adj": "0x0",
+    "getter": "0x2d6ed4",
+    "field": [
+     40,
+     "repackaging_policy_string",
+     "string"
+    ],
+    "sample": "magicx"
+   },
+   {
+    "slot": "0x971ec0",
+    "key_producer": "0x3f8f3c",
+    "key": "0x2a101468",
+    "adj": "0x0",
+    "getter": "0x2d7690",
+    "field": [
+     67,
+     "signature_policy_route1_off",
+     "bool"
+    ],
+    "sample": "magicx"
+   },
+   {
+    "slot": "0x971ed0",
+    "key_producer": "0x3f8ff0",
+    "key": "0x1bfd3e0a",
+    "adj": "0x0",
+    "getter": "0x2d79c8",
+    "field": [
+     68,
+     "signature_policy_route2_off",
+     "bool"
+    ],
+    "sample": "magicx"
+   },
+   {
+    "slot": "0x971ee0",
+    "key_producer": "0x3f90a4",
+    "key": "0x259835e0",
+    "adj": "0x0",
+    "getter": "0x2d7130",
+    "field": [
+     72,
+     "allowed_team_ids",
+     "list<string>"
+    ],
+    "sample": "magicx"
+   },
+   {
+    "slot": "0x954438",
+    "key_producer": "0x7287b0",
+    "key": "0x244909e",
+    "adj": "0x0",
+    "getter": "0x6dd3d0",
+    "field": [
+     40,
+     "repackaging_policy_string",
+     "string"
+    ],
+    "sample": "reefx"
+   },
+   {
+    "slot": "0x954448",
+    "key_producer": "0x728b34",
+    "key": "0x362fa4d4",
+    "adj": "0x0",
+    "getter": "0x6dbdf8",
+    "field": [
+     67,
+     "signature_policy_route1_off",
+     "bool"
+    ],
+    "sample": "reefx"
+   },
+   {
+    "slot": "0x954458",
+    "key_producer": "0x728be8",
+    "key": "0x3d5430dc",
+    "adj": "0x0",
+    "getter": "0x6dc9a8",
+    "field": [
+     68,
+     "signature_policy_route2_off",
+     "bool"
+    ],
+    "sample": "reefx"
+   },
+   {
+    "slot": "0x954468",
+    "key_producer": "0x728c9c",
+    "key": "0x19a62ca4",
+    "adj": "0x0",
+    "getter": "0x6dcfe4",
+    "field": [
+     72,
+     "allowed_team_ids",
+     "list<string>"
+    ],
+    "sample": "reefx"
+   },
+   {
+    "slot": "0x9c6a08",
+    "key_producer": "0x63adc4",
+    "key": "0x3a68b434",
+    "adj": "0x0",
+    "getter": "0x79aa3c",
+    "field": [
+     40,
+     "repackaging_policy_string",
+     "string"
+    ],
+    "sample": "newstatex"
+   },
+   {
+    "slot": "0x9c6a18",
+    "key_producer": "0x63b148",
+    "key": "0x22b2d5f0",
+    "adj": "0x0",
+    "getter": "0x79a97c",
+    "field": [
+     67,
+     "signature_policy_route1_off",
+     "bool"
+    ],
+    "sample": "newstatex"
+   },
+   {
+    "slot": "0x9c6a28",
+    "key_producer": "0x63b1fc",
+    "key": "0x228416a6",
+    "adj": "0x0",
+    "getter": "0x79b36c",
+    "field": [
+     68,
+     "signature_policy_route2_off",
+     "bool"
+    ],
+    "sample": "newstatex"
+   },
+   {
+    "slot": "0x9c6a38",
+    "key_producer": "0x63b2b0",
+    "key": "0x28cec64a",
+    "adj": "0x0",
+    "getter": "0x79afd0",
+    "field": [
+     72,
+     "allowed_team_ids",
+     "list<string>"
+    ],
+    "sample": "newstatex"
+   },
+   {
+    "slot": "0x9c61b8",
+    "key_producer": "0xc919c",
+    "key": "0x14d7a8de",
+    "adj": "0x0",
+    "getter": "0x453408",
+    "field": [
+     40,
+     "repackaging_policy_string",
+     "string"
+    ],
+    "sample": "mobileappx"
+   },
+   {
+    "slot": "0x9c61c8",
+    "key_producer": "0xc9520",
+    "key": "0x65da8a",
+    "adj": "0x0",
+    "getter": "0x453be4",
+    "field": [
+     67,
+     "signature_policy_route1_off",
+     "bool"
+    ],
+    "sample": "mobileappx"
+   },
+   {
+    "slot": "0x9c61d8",
+    "key_producer": "0xc95d4",
+    "key": "0x1a0afdf0",
+    "adj": "0x0",
+    "getter": "0x453470",
+    "field": [
+     68,
+     "signature_policy_route2_off",
+     "bool"
+    ],
+    "sample": "mobileappx"
+   },
+   {
+    "slot": "0x9c61e8",
+    "key_producer": "0xc9688",
+    "key": "0xd7e7632",
+    "adj": "0x0",
+    "getter": "0x4536cc",
+    "field": [
+     72,
+     "allowed_team_ids",
+     "list<string>"
+    ],
+    "sample": "mobileappx"
+   }
+  ]
+ }
+}

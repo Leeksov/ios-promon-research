@@ -1,0 +1,77 @@
+{
+ "results": {
+  "laserx": {
+   "signature": true,
+   "record_macs": true,
+   "jigsaw_macs": true,
+   "positions": true,
+   "all_named": true,
+   "types": true,
+   "wb2": true,
+   "internal_unnamed": 0,
+   "internal_verified": 14
+  },
+  "scrollx": {
+   "signature": true,
+   "record_macs": true,
+   "jigsaw_macs": true,
+   "positions": true,
+   "all_named": true,
+   "types": true,
+   "wb2": true,
+   "internal_unnamed": 0,
+   "internal_verified": 14
+  },
+  "magicx": {
+   "signature": true,
+   "record_macs": true,
+   "positions": true,
+   "all_named": true,
+   "types": true,
+   "wb2": true,
+   "internal_unnamed": 0,
+   "internal_verified": 14
+  },
+  "reefx": {
+   "signature": true,
+   "record_macs": true,
+   "positions": true,
+   "all_named": true,
+   "types": true,
+   "wb2": true,
+   "internal_unnamed": 0,
+   "internal_verified": 14
+  },
+  "soilx": {
+   "signature": true,
+   "record_macs": true,
+   "positions": true,
+   "all_named": true,
+   "types": true,
+   "wb2": true,
+   "internal_unnamed": 0,
+   "internal_verified": 14
+  },
+  "mobileappx": {
+   "signature": true,
+   "record_macs": true,
+   "positions": true,
+   "all_named": true,
+   "types": true,
+   "wb2": true,
+   "internal_unnamed": 0,
+   "internal_verified": 13
+  },
+  "newstatex": {
+   "signature": true,
+   "record_macs": true,
+   "positions": true,
+   "all_named": true,
+   "types": true,
+   "wb2": true,
+   "internal_unnamed": 0,
+   "internal_verified": 14
+  }
+ },
+ "failures": []
+}

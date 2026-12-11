@@ -1,0 +1,1475 @@
+{
+ "description": "Config gate flags -> the checks they gate. role: run gate = enables a check; report gate = decides whether a hit is passed to report_fatal(event, message); event = report_fatal code involved. Detector ids are research/detectors2/detectors.json ids. Field ids canonical (mobileappx positions in per_sample notes).",
+ "mobileappx_alignment_corrections": {
+  "position 17": "canonical 19 (dyld_add_image_monitor_enable; read by dyld_add_image_monitor, emulation) - schema says 18",
+  "position 18": "mobileappx-only: call-monitor run gate in the orchestrator (calls call_monitor before the integrity gate) - schema says 19",
+  "position 45": "mobileappx-only: VPN monitor run gate (orchestrator calls 0xc8a44, the Network.framework path monitor)",
+  "position 63": "mobileappx-only: read by call_monitor (PRMCallMonitor)",
+  "position 44": "unread string; mobileappx has no event-3 report site, so it is not exit_message_screenshot"
+ },
+ "fields": {
+  "3": {
+   "role": "report gate",
+   "event": 4,
+   "gates": "report_fatal(4, #77) after the hook-image/symbol scan (image_name_scan via laserx 0x87275c) reports a hit; when 0 the hit is not reported and the pass continues",
+   "detectors": [
+    "image_name_scan",
+    "hook_image_names"
+   ],
+   "where": "early_boot_detector, orchestrator",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): early boot of all 6",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1): orchestrator of all 6"
+   ],
+   "readers": {
+    "laserx": {
+     "0x127dbc": "early_boot_detector",
+     "0x38d464": "orchestrator"
+    },
+    "scrollx": {
+     "0x563bb8": "orchestrator",
+     "0x8b487c": "early_boot_detector"
+    },
+    "magicx": {
+     "0x145318": "early_boot_detector",
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x3f7f74": "early_boot_detector",
+     "0x653310": "orchestrator"
+    },
+    "newstatex": {
+     "0x4238d4": "orchestrator",
+     "0x67b930": "early_boot_detector"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator",
+     "0x54e290": "early_boot_detector"
+    }
+   },
+   "default": "1"
+  },
+  "5": {
+   "role": "run gate",
+   "event": 4,
+   "gates": "runs the hook-image/symbol scan (laserx 0x87275c -> image_name_scan; mobileappx/reefx image_name_scan directly); also read by lc_launched/lc_foreground/lc_active and spawn_orchestrator",
+   "detectors": [
+    "image_name_scan",
+    "hook_image_names"
+   ],
+   "where": "early_boot_detector, orchestrator, lifecycle IMPs",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): early boot of all 6",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x127dbc": "early_boot_detector",
+     "0x38d464": "orchestrator"
+    },
+    "scrollx": {
+     "0x563bb8": "orchestrator",
+     "0x8b487c": "early_boot_detector"
+    },
+    "magicx": {
+     "0x145318": "early_boot_detector",
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x3f7f74": "early_boot_detector",
+     "0x653310": "orchestrator"
+    },
+    "newstatex": {
+     "0x4238d4": "orchestrator",
+     "0x67b930": "early_boot_detector"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator",
+     "0x54e290": "early_boot_detector"
+    }
+   },
+   "default": "1"
+  },
+  "7": {
+   "role": "response mode",
+   "event": null,
+   "gates": "kill_or_crash: 1 -> kill_exit (exit 1), 0 -> crash_encoded_regs; also read by exit_message_builder",
+   "detectors": [],
+   "where": "kill_or_crash",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): kill_or_crash laserx/magicx/newstatex/mobileappx"
+   ],
+   "readers": {
+    "laserx": {
+     "0x605690": "kill_or_crash"
+    },
+    "scrollx": {
+     "0x6e620c": "kill_or_crash"
+    },
+    "magicx": {
+     "0x3f02cc": "kill_or_crash"
+    },
+    "reefx": {
+     "0xbd468": "kill_or_crash"
+    },
+    "newstatex": {
+     "0x691258": "kill_or_crash"
+    },
+    "mobileappx": {
+     "0x11d0e4": "kill_or_crash",
+     "0x11f9bc": "11f9bc"
+    }
+   },
+   "default": null
+  },
+  "10": {
+   "role": "run gate",
+   "event": null,
+   "gates": "lc_launched: starts the ClipboardMonitor (clipboard detector entry, laserx 0x770154); also read in orchestrator",
+   "detectors": [
+    "clipboard"
+   ],
+   "where": "lc_launched",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): lc_launched of all 6"
+   ],
+   "readers": {
+    "laserx": {
+     "0x38374c": "lc_launched"
+    },
+    "scrollx": {
+     "0x55b244": "lc_launched"
+    },
+    "magicx": {
+     "0x3720a8": "lc_launched"
+    },
+    "reefx": {
+     "0x64ad04": "lc_launched"
+    },
+    "newstatex": {
+     "0x41af8c": "lc_launched"
+    },
+    "mobileappx": {
+     "0xf62b0": "lc_launched",
+     "0x109cb8": "spawn_orchestrator"
+    }
+   },
+   "default": null
+  },
+  "16": {
+   "role": "modifier",
+   "event": null,
+   "gates": "lc_preBackground / lc_postBackground: only inside the field-62 branch; 0 -> the privacy overlay is shown when the app goes to background (laserx 0x1daff8 / 0x1dad4c), 1 -> not shown",
+   "detectors": [],
+   "where": "lc_preBackground, lc_postBackground",
+   "verified": [
+    "V-pc deob (laserx 0x38abd0/0x38b34c; decision value not live across a syscall)",
+    "V-static: getter BL on original"
+   ],
+   "readers": {
+    "laserx": {
+     "0x38abd0": "lc_preBackground",
+     "0x38b34c": "lc_postBackground"
+    },
+    "scrollx": {
+     "0x56013c": "lc_preBackground",
+     "0x560ca0": "lc_postBackground"
+    },
+    "magicx": {
+     "0x377c2c": "lc_preBackground",
+     "0x3781f0": "lc_postBackground"
+    },
+    "reefx": {
+     "0x650ff8": "lc_preBackground",
+     "0x651798": "lc_postBackground"
+    },
+    "newstatex": {
+     "0x420ec8": "lc_preBackground",
+     "0x42168c": "lc_postBackground"
+    },
+    "mobileappx": {}
+   },
+   "default": "0"
+  },
+  "18": {
+   "role": "report gate",
+   "event": 6,
+   "gates": "screen-recording checker (laserx 0x3fb5b4, called with the captured state): when 1 and captured -> report_fatal(6, #13)",
+   "detectors": [
+    "screen_capture"
+   ],
+   "where": "screen-recording checker",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): laserx, scrollx, magicx, reefx, newstatex"
+   ],
+   "readers": {
+    "laserx": {
+     "0x3fb5b4": "3fb5b4{dbg_ptrace_deny_attach,dbg_ptrace_libc}"
+    },
+    "scrollx": {
+     "0x1b9714": "1b9714{dbg_ptrace_deny_attach,dbg_ptrace_libc}"
+    },
+    "magicx": {
+     "0x6315ac": "6315ac{dbg_ptrace_deny_attach,dbg_ptrace_libc}"
+    },
+    "reefx": {
+     "0x105570": "105570{dbg_ptrace_deny_attach,dbg_ptrace_libc}"
+    },
+    "newstatex": {
+     "0x4642ec": "4642ec{dbg_ptrace_deny_attach,dbg_ptrace_libc}"
+    }
+   },
+   "default": "0"
+  },
+  "19": {
+   "role": "run gate",
+   "event": null,
+   "gates": "dyld_add_image_monitor: registers the _dyld_register_func_for_add_image callback (laserx 0x164f74)",
+   "detectors": [
+    "dyld_add_image_monitor"
+   ],
+   "where": "dyld_add_image_monitor",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): laserx, scrollx, magicx, reefx, newstatex, mobileappx (position 17)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x16374c": "16374c{dbg_ptrace_deny_attach,image_sections_nlclslist,region_filename}",
+     "0x1650bc": "D:dyld_add_image_monitor"
+    },
+    "scrollx": {
+     "0x4487ac": "4487ac{dbg_ptrace_libc,image_sections_nlclslist,region_filename}",
+     "0x44979c": "D:dyld_add_image_monitor"
+    },
+    "magicx": {
+     "0x77b014": "77b014{dbg_ptrace_libc,image_sections_nlclslist,region_filename}",
+     "0x77bbf0": "D:dyld_add_image_monitor"
+    },
+    "reefx": {
+     "0x1294f8": "1294f8{dbg_ptrace_libc,image_sections_nlclslist,region_filename}",
+     "0x12ad98": "D:dyld_add_image_monitor"
+    },
+    "newstatex": {
+     "0x78026c": "78026c{dbg_ptrace_libc,image_sections_nlclslist,region_filename}",
+     "0x781ee8": "D:dyld_add_image_monitor"
+    },
+    "mobileappx": {
+     "0x8f2c98": "D:image_sections_nlclslist",
+     "0x8f44d8": "D:dyld_add_image_monitor"
+    }
+   },
+   "default": "1"
+  },
+  "23": {
+   "role": "report gate",
+   "event": 8,
+   "gates": "report_fatal(8, #63) after frida_uart_corellium (early boot/orchestrator), the emulator thread (laserx 0x845694) and the frida WebSocket probe (scrollx 0x73d834)",
+   "detectors": [
+    "frida_uart_corellium",
+    "frida_ws_probe",
+    "emulator check 0x845694"
+   ],
+   "where": "early_boot_detector, orchestrator, emulator/frida threads",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values)",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x127dbc": "early_boot_detector",
+     "0x38d464": "orchestrator",
+     "0x845694": "D:event_reporting"
+    },
+    "scrollx": {
+     "0x563bb8": "orchestrator",
+     "0x73d834": "D:frida_ws_probe|event_reporting",
+     "0x8b487c": "early_boot_detector"
+    },
+    "magicx": {
+     "0x145318": "early_boot_detector",
+     "0x167db4": "D:event_reporting",
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x3f7f74": "early_boot_detector",
+     "0x653310": "orchestrator",
+     "0x886220": "D:event_reporting"
+    },
+    "newstatex": {
+     "0x236acc": "D:event_reporting",
+     "0x4238d4": "orchestrator",
+     "0x67b930": "early_boot_detector"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator",
+     "0x54e290": "early_boot_detector",
+     "0x8f70b0": "D:frida_ws_probe|event_reporting"
+    }
+   },
+   "default": "1"
+  },
+  "26": {
+   "role": "mode",
+   "event": null,
+   "gates": "monitor scheduling: 0 -> monitor_thread loops (periodic checks); 1 -> monitor_thread leaves the loop after one pass and the checks are run from lifecycle IMPs instead (lc_preBackground/lc_foreground call the one-shot monitor pass, laserx 0x77fac8; newstatex lc_foreground starts monitor_singleton). Also read by uiappmain_resolve and two debugger checks",
+   "detectors": [
+    "monitor checks (dbg_timing_cntpct, IMP hook check 0x77fbc4, ...)"
+   ],
+   "where": "monitor_thread, lc_foreground, lc_preBackground, uiappmain_resolve",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): monitor_thread and lc_preBackground in all builds",
+    "V-pc: laserx monitor_thread (break on getter result)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x124cc4": "uiappmain_resolve",
+     "0x385dfc": "lc_foreground",
+     "0x38abd0": "lc_preBackground",
+     "0x77f264": "monitor_thread"
+    },
+    "scrollx": {
+     "0x55c4f0": "lc_foreground",
+     "0x56013c": "lc_preBackground",
+     "0x8b2614": "uiappmain_resolve",
+     "0x8d9130": "monitor_thread"
+    },
+    "magicx": {
+     "0x1428a4": "uiappmain_resolve",
+     "0x373698": "lc_foreground",
+     "0x377c2c": "lc_preBackground",
+     "0x5616d4": "monitor_thread"
+    },
+    "reefx": {
+     "0x3f5cf4": "uiappmain_resolve",
+     "0x64c248": "lc_foreground",
+     "0x650ff8": "lc_preBackground"
+    },
+    "newstatex": {
+     "0x41c994": "lc_foreground",
+     "0x420ec8": "lc_preBackground",
+     "0x67a0d8": "uiappmain_resolve",
+     "0x696124": "monitor_thread"
+    },
+    "mobileappx": {
+     "0xf7558": "lc_foreground",
+     "0xfa7a8": "lc_preBackground",
+     "0x109cb8": "spawn_orchestrator",
+     "0x4be43c": "monitor_thread",
+     "0x4bed94": "4bed94",
+     "0x54cafc": "uiappmain_resolve"
+    }
+   },
+   "default": "0"
+  },
+  "27": {
+   "role": "run gate",
+   "event": 9,
+   "gates": "orchestrator: runs the developer-mode check (developer_mode, handler slot +72); 0 -> skipped, flow goes to the integrity gate",
+   "detectors": [
+    "developer_mode"
+   ],
+   "where": "orchestrator",
+   "verified": [
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1): all 6 (mobileappx position 25)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x38d464": "orchestrator"
+    },
+    "scrollx": {
+     "0x563bb8": "orchestrator"
+    },
+    "magicx": {
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x653310": "orchestrator"
+    },
+    "newstatex": {
+     "0x4238d4": "orchestrator"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator"
+    }
+   },
+   "default": "1"
+  },
+  "28": {
+   "role": "run gate",
+   "event": 8,
+   "gates": "runs frida_uart_corellium (device-file probe); in the orchestrator also spawns the emulator thread (laserx 0x8455f0)",
+   "detectors": [
+    "frida_uart_corellium"
+   ],
+   "where": "early_boot_detector, orchestrator",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values)",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x127dbc": "early_boot_detector",
+     "0x38d464": "orchestrator"
+    },
+    "scrollx": {
+     "0x563bb8": "orchestrator",
+     "0x8b487c": "early_boot_detector"
+    },
+    "magicx": {
+     "0x145318": "early_boot_detector",
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x3f7f74": "early_boot_detector",
+     "0x653310": "orchestrator"
+    },
+    "newstatex": {
+     "0x4238d4": "orchestrator",
+     "0x67b930": "early_boot_detector"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator",
+     "0x54e290": "early_boot_detector"
+    }
+   },
+   "default": "1"
+  },
+  "30": {
+   "role": "report gate",
+   "event": 3,
+   "gates": "screenshot checker (laserx 0x818cb4): report_fatal(3, #48) when 1",
+   "detectors": [
+    "screenshot"
+   ],
+   "where": "screenshot checker",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): laserx, scrollx, magicx, reefx, newstatex (absent in mobileappx)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x818cb4": "818cb4{dbg_ptrace_deny_attach}"
+    },
+    "scrollx": {
+     "0x710df4": "710df4{dbg_ptrace_libc}"
+    },
+    "magicx": {
+     "0x42cb14": "42cb14{dbg_ptrace_libc}"
+    },
+    "reefx": {
+     "0xddff4": "ddff4{dbg_ptrace_libc}"
+    },
+    "newstatex": {
+     "0x1aa2f0": "1aa2f0{dbg_ptrace_libc}"
+    }
+   },
+   "default": "0"
+  },
+  "36": {
+   "role": "run gate",
+   "event": null,
+   "gates": "lc_launched: starts the ScreenshotMonitor (screenshot detector entry, laserx 0x8184a4)",
+   "detectors": [
+    "screenshot"
+   ],
+   "where": "lc_launched",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): lc_launched of all 6"
+   ],
+   "readers": {
+    "laserx": {
+     "0x38374c": "lc_launched"
+    },
+    "scrollx": {
+     "0x55b244": "lc_launched"
+    },
+    "magicx": {
+     "0x3720a8": "lc_launched"
+    },
+    "reefx": {
+     "0x64ad04": "lc_launched"
+    },
+    "newstatex": {
+     "0x41af8c": "lc_launched"
+    },
+    "mobileappx": {
+     "0xf62b0": "lc_launched",
+     "0x109cb8": "spawn_orchestrator"
+    }
+   },
+   "default": "1"
+  },
+  "41": {
+   "role": "run gate + mask",
+   "event": null,
+   "gates": "lc_launched: starts the ScreenMonitor (screen_mirror); lc_applyScreenProtection / laserx 0xe5678: sets overlay mask bit 0x10 (calls the overlay helper, laserx 0xe57f0)",
+   "detectors": [
+    "screen_mirror"
+   ],
+   "where": "lc_launched, lc_applyScreenProtection",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): all 6"
+   ],
+   "readers": {
+    "laserx": {
+     "0xe5678": "e5678",
+     "0x38374c": "lc_launched"
+    },
+    "scrollx": {
+     "0x55b244": "lc_launched",
+     "0x8eb12c": "lc_applyScreenProtection"
+    },
+    "magicx": {
+     "0x3720a8": "lc_launched",
+     "0x483f44": "lc_applyScreenProtection"
+    },
+    "reefx": {
+     "0x10aa54": "lc_applyScreenProtection",
+     "0x64ad04": "lc_launched"
+    },
+    "newstatex": {
+     "0x41af8c": "lc_launched",
+     "0x4f3510": "lc_applyScreenProtection"
+    },
+    "mobileappx": {
+     "0xf62b0": "lc_launched",
+     "0x109cb8": "spawn_orchestrator",
+     "0x6cb71c": "6cb71c",
+     "0x6cc1d8": "6cc1d8"
+    }
+   },
+   "default": "1"
+  },
+  "42": {
+   "role": "report gate",
+   "event": 16,
+   "gates": "report_fatal(16, #57) after sip_csrctl (\"pty_check\") finds a non-zero csrctl config; default 0 = not reported",
+   "detectors": [
+    "sip_csrctl"
+   ],
+   "where": "early_boot_detector, orchestrator",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values)",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x127dbc": "early_boot_detector",
+     "0x38d464": "orchestrator"
+    },
+    "scrollx": {
+     "0x563bb8": "orchestrator",
+     "0x8b487c": "early_boot_detector"
+    },
+    "magicx": {
+     "0x145318": "early_boot_detector",
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x3f7f74": "early_boot_detector",
+     "0x653310": "orchestrator"
+    },
+    "newstatex": {
+     "0x4238d4": "orchestrator",
+     "0x67b930": "early_boot_detector"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator",
+     "0x54e290": "early_boot_detector"
+    }
+   },
+   "default": "0"
+  },
+  "44": {
+   "role": "master switch (hooking family)",
+   "event": 5,
+   "gates": "boot_main: starts the monitor (monitor_singleton, monitor start laserx 0x77f194) and related setup; orchestrator: runs the monitor-based IMP/hook check before report gate 59; 0x146034 (ObjC-call guard): enables the IMP comparison; pthread_wrapper: thread start path (0 -> plain pthread_create)",
+   "detectors": [
+    "IMP/ObjC hook check (event 5)",
+    "monitor"
+   ],
+   "where": "boot_main, orchestrator, pthread_wrapper, ObjC-call guard, early_boot_detector",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): boot_main/pthread_wrapper/0x146034 all builds",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x12f27c": "boot_main",
+     "0x146034": "146034{dbg_ptrace_deny_attach}",
+     "0x38d464": "orchestrator",
+     "0x3a7778": "pthread_wrapper"
+    },
+    "scrollx": {
+     "0xdbbbc": "dbbbc{dbg_ptrace_libc}",
+     "0x563bb8": "orchestrator",
+     "0x8bb2f4": "boot_main",
+     "0x901444": "pthread_wrapper"
+    },
+    "magicx": {
+     "0x14bd78": "boot_main",
+     "0x2cafe8": "2cafe8{dbg_ptrace_libc}",
+     "0x379b30": "orchestrator",
+     "0x3b2af8": "pthread_wrapper"
+    },
+    "reefx": {
+     "0x400710": "boot_main",
+     "0x53aabc": "pthread_wrapper",
+     "0x653310": "orchestrator",
+     "0x6a9b7c": "6a9b7c{dbg_ptrace_libc}"
+    },
+    "newstatex": {
+     "0xb4a6c": "pthread_wrapper",
+     "0x4238d4": "orchestrator",
+     "0x68164c": "boot_main",
+     "0x8912c8": "D:event_reporting"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator",
+     "0x437338": "D:event_reporting",
+     "0x5535a8": "boot_main",
+     "0x557ce0": "557ce0",
+     "0x8e9130": "pthread_wrapper"
+    }
+   },
+   "default": "1"
+  },
+  "46": {
+   "role": "run gate",
+   "event": null,
+   "gates": "lc_launched: calls the config-update module entry (laserx 0x37d6b0, next to the field-37 readers 0x37d798/0x37d830)",
+   "detectors": [],
+   "where": "lc_launched",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): all 6"
+   ],
+   "readers": {
+    "laserx": {
+     "0x38374c": "lc_launched"
+    },
+    "scrollx": {
+     "0x55b244": "lc_launched"
+    },
+    "magicx": {
+     "0x3720a8": "lc_launched"
+    },
+    "reefx": {
+     "0x64ad04": "lc_launched"
+    },
+    "newstatex": {
+     "0x41af8c": "lc_launched"
+    },
+    "mobileappx": {
+     "0xf62b0": "lc_launched",
+     "0x109cb8": "spawn_orchestrator"
+    }
+   },
+   "default": null
+  },
+  "47": {
+   "role": "run gate (int >= 1)",
+   "event": null,
+   "gates": "signal_install: installs SIGSEGV/SIGBUS/SIGILL/SIGTRAP handlers (sigaction)",
+   "detectors": [],
+   "where": "signal_install",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): all 6"
+   ],
+   "readers": {
+    "laserx": {
+     "0x340e5c": "signal_install"
+    },
+    "scrollx": {
+     "0x6b44c0": "signal_install"
+    },
+    "magicx": {
+     "0x3b1a94": "signal_install"
+    },
+    "reefx": {
+     "0xb9074": "signal_install"
+    },
+    "newstatex": {
+     "0x1b0cec": "signal_install"
+    },
+    "mobileappx": {
+     "0x72d27c": "signal_install",
+     "0x72d3f8": "72d3f8"
+    }
+   },
+   "default": null
+  },
+  "50": {
+   "role": "report gate",
+   "event": 9,
+   "gates": "report_fatal(9, #76) after developer_mode returns \"enabled\"",
+   "detectors": [
+    "developer_mode"
+   ],
+   "where": "orchestrator",
+   "verified": [
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1): all 6 (mobileappx position 47)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x38d464": "orchestrator"
+    },
+    "scrollx": {
+     "0x563bb8": "orchestrator"
+    },
+    "magicx": {
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x653310": "orchestrator"
+    },
+    "newstatex": {
+     "0x4238d4": "orchestrator"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator"
+    }
+   },
+   "default": "0"
+  },
+  "55": {
+   "role": "run gate",
+   "event": 0,
+   "gates": "runs the jailbreak aggregator (jb_aggregator = handler slot +56) in early boot and orchestrator",
+   "detectors": [
+    "jb_aggregator"
+   ],
+   "where": "early_boot_detector, orchestrator",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values)",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x127dbc": "early_boot_detector",
+     "0x38d464": "orchestrator"
+    },
+    "scrollx": {
+     "0x563bb8": "orchestrator",
+     "0x8b487c": "early_boot_detector"
+    },
+    "magicx": {
+     "0x145318": "early_boot_detector",
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x3f7f74": "early_boot_detector",
+     "0x653310": "orchestrator"
+    },
+    "newstatex": {
+     "0x4238d4": "orchestrator",
+     "0x67b930": "early_boot_detector"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator",
+     "0x54e290": "early_boot_detector"
+    }
+   },
+   "default": "1"
+  },
+  "56": {
+   "role": "report gate",
+   "event": 0,
+   "gates": "report_fatal(0, #8) after the jailbreak aggregator reports; also read inside jb_aggregator",
+   "detectors": [
+    "jb_aggregator"
+   ],
+   "where": "early_boot_detector, orchestrator, jb_aggregator",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values)",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x127dbc": "early_boot_detector",
+     "0x38d464": "orchestrator",
+     "0x4cb198": "xpc_jb"
+    },
+    "scrollx": {
+     "0x1d1afc": "D:jb_aggregator",
+     "0x563bb8": "orchestrator",
+     "0x8b487c": "early_boot_detector"
+    },
+    "magicx": {
+     "0x145318": "early_boot_detector",
+     "0x231b20": "xpc_jb",
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x329040": "D:jb_aggregator",
+     "0x3f7f74": "early_boot_detector",
+     "0x653310": "orchestrator"
+    },
+    "newstatex": {
+     "0x3dad7c": "D:jb_aggregator",
+     "0x4238d4": "orchestrator",
+     "0x67b930": "early_boot_detector"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator",
+     "0x54e290": "early_boot_detector",
+     "0x7781d0": "xpc_jb",
+     "0x77e548": "77e548"
+    }
+   },
+   "default": "1"
+  },
+  "59": {
+   "role": "report gate",
+   "event": 5,
+   "gates": "report_fatal(5, #69) after the IMP/ObjC hook check (monitor 0x77fbc4, ObjC-call guard 0x146034, event_reporting); pthread_wrapper: thread start path",
+   "detectors": [
+    "IMP/ObjC hook check"
+   ],
+   "where": "orchestrator, monitor check, ObjC-call guard, event_reporting, pthread_wrapper",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): event_reporting mobileappx/newstatex/reefx/scrollx",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x146034": "146034{dbg_ptrace_deny_attach}",
+     "0x38d464": "orchestrator",
+     "0x3a7778": "pthread_wrapper",
+     "0x77fbc4": "77fbc4{dbg_ptrace_deny_attach}"
+    },
+    "scrollx": {
+     "0xdbbbc": "dbbbc{dbg_ptrace_libc}",
+     "0x563bb8": "orchestrator",
+     "0x8d9a90": "8d9a90{dbg_ptrace_libc}",
+     "0x901444": "pthread_wrapper"
+    },
+    "magicx": {
+     "0x2cafe8": "2cafe8{dbg_ptrace_libc}",
+     "0x379b30": "orchestrator",
+     "0x3b2af8": "pthread_wrapper",
+     "0x562034": "562034{dbg_ptrace_libc}"
+    },
+    "reefx": {
+     "0x53aabc": "pthread_wrapper",
+     "0x653310": "orchestrator",
+     "0x6a9b7c": "6a9b7c{dbg_ptrace_libc}"
+    },
+    "newstatex": {
+     "0xb4a6c": "pthread_wrapper",
+     "0x4238d4": "orchestrator",
+     "0x696a84": "D:event_reporting",
+     "0x8912c8": "D:event_reporting"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator",
+     "0x437338": "D:event_reporting",
+     "0x4bec04": "D:event_reporting",
+     "0x4bed94": "4bed94",
+     "0x8e9130": "pthread_wrapper"
+    }
+   },
+   "default": "1"
+  },
+  "62": {
+   "role": "run gate",
+   "event": null,
+   "gates": "screen-protection privacy overlay: lc_launched sets it up (laserx 0x1dc1f8, which reads #24/#34/#78), lc_preBackground/lc_postBackground show/hide it (laserx 0x1daff8/0x1dad4c/0x1dc02c)",
+   "detectors": [],
+   "where": "lc_launched, lc_preBackground, lc_postBackground, orchestrator",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): laserx, scrollx, magicx, reefx, newstatex (absent in mobileappx)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x38374c": "lc_launched",
+     "0x38abd0": "lc_preBackground",
+     "0x38b34c": "lc_postBackground"
+    },
+    "scrollx": {
+     "0x55b244": "lc_launched",
+     "0x56013c": "lc_preBackground",
+     "0x560ca0": "lc_postBackground"
+    },
+    "magicx": {
+     "0x3720a8": "lc_launched",
+     "0x377c2c": "lc_preBackground",
+     "0x3781f0": "lc_postBackground"
+    },
+    "reefx": {
+     "0x64ad04": "lc_launched",
+     "0x650ff8": "lc_preBackground",
+     "0x651798": "lc_postBackground"
+    },
+    "newstatex": {
+     "0x41af8c": "lc_launched",
+     "0x420ec8": "lc_preBackground",
+     "0x42168c": "lc_postBackground"
+    }
+   },
+   "default": "0"
+  },
+  "66": {
+   "role": "mask",
+   "event": null,
+   "gates": "lc_applyScreenProtection / laserx 0xe5678: overlay mask bit 0x2; no call-level difference",
+   "detectors": [],
+   "where": "lc_applyScreenProtection",
+   "verified": [
+    "V-emu: no call difference; V-pc (config-semantics) for the mask bit"
+   ],
+   "readers": {
+    "laserx": {
+     "0xe5678": "e5678"
+    },
+    "scrollx": {
+     "0x8eb12c": "lc_applyScreenProtection"
+    },
+    "magicx": {
+     "0x483f44": "lc_applyScreenProtection"
+    },
+    "reefx": {
+     "0x10aa54": "lc_applyScreenProtection"
+    },
+    "newstatex": {
+     "0x4f3510": "lc_applyScreenProtection"
+    },
+    "mobileappx": {
+     "0x6cb71c": "6cb71c",
+     "0x6cc1d8": "6cc1d8"
+    }
+   },
+   "default": "0"
+  },
+  "70": {
+   "role": "run gate",
+   "event": null,
+   "gates": "lc_launched and orchestrator: starts the screen-capture (recording) monitor (screen_capture, laserx 0x3fe1c8 / orchestrator 0x3fee44)",
+   "detectors": [
+    "screen_capture"
+   ],
+   "where": "lc_launched, orchestrator",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values)",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x38374c": "lc_launched",
+     "0x38d464": "orchestrator"
+    },
+    "scrollx": {
+     "0x55b244": "lc_launched",
+     "0x563bb8": "orchestrator"
+    },
+    "magicx": {
+     "0x3720a8": "lc_launched",
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x64ad04": "lc_launched",
+     "0x653310": "orchestrator"
+    },
+    "newstatex": {
+     "0x41af8c": "lc_launched",
+     "0x4238d4": "orchestrator"
+    },
+    "mobileappx": {
+     "0xf62b0": "lc_launched",
+     "0xfc9a4": "orchestrator"
+    }
+   },
+   "default": "1"
+  },
+  "73": {
+   "role": "run gate",
+   "event": 16,
+   "gates": "runs sip_csrctl (\"pty_check\", csrctl(1,&cfg,4)); a hit is reported only if #42",
+   "detectors": [
+    "sip_csrctl"
+   ],
+   "where": "early_boot_detector, orchestrator",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values)",
+    "V-emu-fwd (forward emulation of the original flattened orchestrator from the getter block, gate value 0 vs 1)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x127dbc": "early_boot_detector",
+     "0x38d464": "orchestrator"
+    },
+    "scrollx": {
+     "0x563bb8": "orchestrator",
+     "0x8b487c": "early_boot_detector"
+    },
+    "magicx": {
+     "0x145318": "early_boot_detector",
+     "0x379b30": "orchestrator"
+    },
+    "reefx": {
+     "0x3f7f74": "early_boot_detector",
+     "0x653310": "orchestrator"
+    },
+    "newstatex": {
+     "0x4238d4": "orchestrator",
+     "0x67b930": "early_boot_detector"
+    },
+    "mobileappx": {
+     "0xfc9a4": "orchestrator",
+     "0x54e290": "early_boot_detector"
+    }
+   },
+   "default": "1"
+  },
+  "75": {
+   "role": "skip flag (default 0)",
+   "event": 7,
+   "gates": "early boot: when 0 runs the iOS-app-on-macOS check (laserx 0x8702d4: main executable platform == iOS and the running dyld platform == macOS) -> report_fatal(7, #64); when 1 the check is skipped. Also read by boot_main, watchdog_thread and the tty/ptrace/sysctl debugger probes (effect there not resolved)",
+   "detectors": [
+    "iOS-on-Mac platform check (not in detectors.json)"
+   ],
+   "where": "early_boot_detector (+ debugger probes, watchdog, boot_main)",
+   "verified": [
+    "V-emu (controlled emulation of the original function, gate flipped, same per-call-site return values): early boot of all 6",
+    "V-pc: 0x8702d4/0x764604/0x76443c/0x764478 (platform from LC_BUILD_VERSION / LC_VERSION_MIN_*)"
+   ],
+   "readers": {
+    "laserx": {
+     "0x127dbc": "early_boot_detector"
+    },
+    "scrollx": {
+     "0x8b487c": "early_boot_detector"
+    },
+    "magicx": {
+     "0x145318": "early_boot_detector"
+    },
+    "reefx": {
+     "0x3f7f74": "early_boot_detector"
+    },
+    "newstatex": {
+     "0x67b930": "early_boot_detector"
+    },
+    "mobileappx": {
+     "0x54e290": "early_boot_detector"
+    }
+   },
+   "default": "0"
+  }
+ },
+ "switch_ids": {
+  "b4dabf81f11b71d6": {
+   "meaning": "WKWebView TLS/navigation probe in a monitor check object (laserx vtable 0x980020 slot 2 = 0x2041fc): when ON, 0x202ef0 swizzles WKWebView loadRequest:/loadHTMLString:baseURL:/goToBackForwardListItem:/reload to PRM* versions that record the hosts the app loads (default \"google.com\"), and 0x203f1c periodically (rate-limited by a CNTVCT-based clock, 0x133094) loads https://<host> in a hidden WKWebView with delegate PRMWKNavDelegate (webView:didReceiveAuthenticationChallenge:, webView:didCommitNavigation: -> sets the result flag 0x9b00b0). Not in detectors.json. [V-emu laserx 0x2041fc: id ON -> 0x202ef0+0x203f1c called, OFF -> not; purpose of the probe I]",
+   "defaults": {
+    "mobileappx": 0,
+    "magicx": 0,
+    "newstatex": 0,
+    "scrollx": 1,
+    "laserx": 1,
+    "reefx": 0
+   },
+   "sites": {
+    "laserx": [
+     "2041fc"
+    ],
+    "scrollx": [
+     "14cff4",
+     "3f61a0"
+    ],
+    "magicx": [
+     "22b044",
+     "a6674"
+    ],
+    "reefx": [
+     "177178"
+    ],
+    "newstatex": [
+     "178054"
+    ],
+    "mobileappx": [
+     "70f94c",
+     "785ca8"
+    ]
+   }
+  },
+  "3f288035b349c466": {
+   "meaning": "inside the hook-image scan (event 4): laserx 0x872340 (called by 0x87275c) runs the extra scan pass 0x8722d0/0x872664/0x8767d8 when ON [V-emu laserx/newstatex/mobileappx]",
+   "defaults": {
+    "mobileappx": 1,
+    "magicx": 1,
+    "newstatex": 1,
+    "scrollx": 1,
+    "laserx": 1,
+    "reefx": 1
+   },
+   "sites": {
+    "laserx": [
+     "872340"
+    ],
+    "scrollx": [
+     "14cff4",
+     "91b4c8"
+    ],
+    "magicx": [
+     "7f42a4",
+     "a6674"
+    ],
+    "reefx": [
+     "4d04a4"
+    ],
+    "newstatex": [
+     "178054",
+     "477b94"
+    ],
+    "mobileappx": [
+     "38507c",
+     "785ca8"
+    ]
+   }
+  },
+  "e014674770ab3e8b": {
+   "meaning": "jb_aggregator: jb_launchd_jbdomain probe [V-pc deob laserx; id site V-static on original]",
+   "defaults": {
+    "mobileappx": 1,
+    "magicx": 1,
+    "newstatex": 1,
+    "scrollx": 1,
+    "laserx": 1,
+    "reefx": 1
+   },
+   "sites": {
+    "laserx": [
+     "xpc_jb"
+    ],
+    "scrollx": [
+     "14cff4",
+     "D:jb_aggregator"
+    ],
+    "magicx": [
+     "a6674",
+     "xpc_jb"
+    ],
+    "reefx": [
+     "D:jb_aggregator"
+    ],
+    "newstatex": [
+     "178054",
+     "D:jb_aggregator"
+    ],
+    "mobileappx": [
+     "785ca8",
+     "xpc_jb"
+    ]
+   }
+  },
+  "7e798b2031a73b70": {
+   "meaning": "jb_aggregator: launchd job-label probe for Dopamine/TrollStore/roothide labels (com.opa334.Dopamine.startup, ...idownloadd, UIKitApplication:com.opa334.TrollStore, ...roothide.manager/Bootstrap) [V-pc deob laserx; V-emu newstatex: id ON -> jb aggregator path]",
+   "defaults": {
+    "mobileappx": 1,
+    "magicx": 1,
+    "newstatex": 1,
+    "scrollx": 1,
+    "laserx": 1,
+    "reefx": 1
+   },
+   "sites": {
+    "laserx": [
+     "xpc_jb"
+    ],
+    "scrollx": [
+     "14cff4",
+     "xpc_jb"
+    ],
+    "magicx": [
+     "a6674",
+     "xpc_jb"
+    ],
+    "reefx": [
+     "xpc_jb"
+    ],
+    "newstatex": [
+     "178054",
+     "D:jb_launchd_services"
+    ],
+    "mobileappx": [
+     "785ca8",
+     "xpc_jb"
+    ]
+   }
+  },
+  "1824f87d77986d5": {
+   "meaning": "jb_aggregator: launchd XPC routine probe for com.opa334./com.roothide. service prefixes (subsystem/routine/outgsk/handle/type, getpid) [V-pc deob laserx; V-emu newstatex 0x3dedd4]",
+   "defaults": {
+    "mobileappx": 1,
+    "magicx": 1,
+    "newstatex": 1,
+    "scrollx": 1,
+    "laserx": 1,
+    "reefx": 1
+   },
+   "sites": {
+    "laserx": [
+     "xpc_jb"
+    ],
+    "scrollx": [
+     "14cff4",
+     "xpc_jb"
+    ],
+    "magicx": [
+     "a6674",
+     "xpc_jb"
+    ],
+    "reefx": [
+     "xpc_jb"
+    ],
+    "newstatex": [
+     "178054",
+     "D:jb_launchd_services"
+    ],
+    "mobileappx": [
+     "785ca8",
+     "xpc_jb"
+    ]
+   }
+  },
+  "11a5bd8723619659": {
+   "meaning": "jb_aggregator: jb_launchd_services (xpc_pipe routine to launchd) [V-pc deob laserx; V-emu newstatex 0x3dedd4: ON -> xpc_pipe_routine/xpc_dictionary_* calls]",
+   "defaults": {
+    "mobileappx": 1,
+    "magicx": 1,
+    "newstatex": 1,
+    "scrollx": 1,
+    "laserx": 1,
+    "reefx": 1
+   },
+   "sites": {
+    "laserx": [
+     "xpc_jb"
+    ],
+    "scrollx": [
+     "14cff4",
+     "xpc_jb"
+    ],
+    "magicx": [
+     "a6674",
+     "xpc_jb"
+    ],
+    "reefx": [
+     "xpc_jb"
+    ],
+    "newstatex": [
+     "178054",
+     "D:jb_launchd_services"
+    ],
+    "mobileappx": [
+     "785ca8",
+     "xpc_jb"
+    ]
+   }
+  },
+  "2dcf13af7f69c9db": {
+   "meaning": "jb_aggregator: jb_kill_pid_probe (kill(pid,0) on launchd pids); default OFF [V-pc deob laserx]",
+   "defaults": {
+    "mobileappx": 0,
+    "magicx": 0,
+    "newstatex": 0,
+    "scrollx": 0,
+    "laserx": 0,
+    "reefx": 0
+   },
+   "sites": {
+    "laserx": [
+     "xpc_jb"
+    ],
+    "scrollx": [
+     "14cff4",
+     "D:jb_aggregator"
+    ],
+    "magicx": [
+     "a6674",
+     "xpc_jb"
+    ],
+    "reefx": [
+     "D:jb_aggregator"
+    ],
+    "newstatex": [
+     "178054",
+     "D:jb_aggregator"
+    ],
+    "mobileappx": [
+     "785ca8",
+     "xpc_jb"
+    ]
+   }
+  },
+  "2c107d9025aae17": {
+   "meaning": "jb_aggregator: follow-up of the pid probe (laserx 0x3de8bc); default OFF [V-pc deob laserx]",
+   "defaults": {
+    "mobileappx": 0,
+    "magicx": 0,
+    "newstatex": 0,
+    "scrollx": 0,
+    "laserx": 0,
+    "reefx": 0
+   },
+   "sites": {
+    "laserx": [
+     "xpc_jb"
+    ],
+    "scrollx": [
+     "14cff4",
+     "D:jb_aggregator"
+    ],
+    "magicx": [
+     "a6674",
+     "xpc_jb"
+    ],
+    "reefx": [
+     "D:jb_aggregator"
+    ],
+    "newstatex": [
+     "178054",
+     "D:jb_aggregator"
+    ],
+    "mobileappx": [
+     "785ca8",
+     "xpc_jb"
+    ]
+   }
+  },
+  "cf70fa5e1cf1d300": {
+   "meaning": "jb_aggregator: dbg_exception_ports call inside the aggregator [V-pc deob laserx]",
+   "defaults": {
+    "mobileappx": 1,
+    "magicx": 1,
+    "newstatex": 1,
+    "scrollx": 1,
+    "laserx": 1,
+    "reefx": 1
+   },
+   "sites": {
+    "laserx": [
+     "xpc_jb"
+    ],
+    "scrollx": [
+     "14cff4",
+     "D:jb_aggregator"
+    ],
+    "magicx": [
+     "a6674",
+     "xpc_jb"
+    ],
+    "reefx": [
+     "D:jb_aggregator"
+    ],
+    "newstatex": [
+     "178054",
+     "D:jb_aggregator"
+    ],
+    "mobileappx": [
+     "785ca8",
+     "xpc_jb"
+    ]
+   }
+  },
+  "9b8e4a3f0f34e090": {
+   "meaning": "jb_aggregator: jb_ssh_banner (local SSH banner connect) [V-pc deob laserx]",
+   "defaults": {
+    "mobileappx": 1,
+    "magicx": 1,
+    "newstatex": 1,
+    "scrollx": 1,
+    "laserx": 1,
+    "reefx": 1
+   },
+   "sites": {
+    "laserx": [
+     "xpc_jb"
+    ],
+    "scrollx": [
+     "14cff4",
+     "D:jb_aggregator"
+    ],
+    "magicx": [
+     "a6674",
+     "xpc_jb"
+    ],
+    "reefx": [
+     "D:jb_aggregator"
+    ],
+    "newstatex": [
+     "178054",
+     "D:jb_aggregator"
+    ],
+    "mobileappx": [
+     "785ca8",
+     "xpc_jb"
+    ]
+   }
+  },
+  "9f49434943a20f57": {
+   "meaning": "mobileappx only, default OFF: read in 0x685b3c (no call-level difference in emulation) [U]",
+   "defaults": {
+    "mobileappx": 0,
+    "magicx": null,
+    "newstatex": null,
+    "scrollx": null,
+    "laserx": null,
+    "reefx": null
+   },
+   "sites": {
+    "laserx": [],
+    "scrollx": [],
+    "magicx": [],
+    "reefx": [],
+    "newstatex": [],
+    "mobileappx": [
+     "685b3c",
+     "785ca8"
+    ]
+   }
+  },
+  "bdde5eaa85e1eb05": {
+   "meaning": "mobileappx only, default OFF: 0x70deb8 image-header walk (_dyld_get_image_header/_dyld_get_image_vmaddr_slide, 0x70fb64) when ON [V-emu mobileappx; purpose I]",
+   "defaults": {
+    "mobileappx": 0,
+    "magicx": null,
+    "newstatex": null,
+    "scrollx": null,
+    "laserx": null,
+    "reefx": null
+   },
+   "sites": {
+    "laserx": [],
+    "scrollx": [],
+    "magicx": [],
+    "reefx": [],
+    "newstatex": [],
+    "mobileappx": [
+     "70deb8",
+     "785ca8"
+    ]
+   }
+  },
+  "f1c9c224767dd02d": {
+   "meaning": "mobileappx only, default OFF: id materialised in jb_aggregator [V-static]",
+   "defaults": {
+    "mobileappx": 0,
+    "magicx": null,
+    "newstatex": null,
+    "scrollx": null,
+    "laserx": null,
+    "reefx": null
+   },
+   "sites": {
+    "laserx": [],
+    "scrollx": [],
+    "magicx": [],
+    "reefx": [],
+    "newstatex": [],
+    "mobileappx": [
+     "785ca8",
+     "xpc_jb"
+    ]
+   }
+  }
+ },
+ "switch_ids_note": "Lookup = laserx 0x14a0fc(config, id) (scrollx 0x3ef5e8, magicx 0x426280, reefx 0x155260, newstatex 0x3ed23c, mobileappx 0x8e89fc): first list of field #4 -> 1, second list -> 0, else built-in default table (laserx 0x62ec40, scrollx 0x14cff4, magicx 0xa6674, reefx 0x727af8, newstatex 0x178054, mobileappx 0x785ca8). B4DA default is ON only in laserx and scrollx; six apps list it in the OFF list, newstatex relies on its default (OFF) -> the WKWebView probe is off in all 7 apps."
+}

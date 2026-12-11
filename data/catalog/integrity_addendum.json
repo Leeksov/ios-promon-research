@@ -1,0 +1,1025 @@
+{
+ "_about": "integrity2 addendum to research/rasp-integrity/integrity.json (see integrity2/REPORT.md). Addresses: original dylib vmaddrs.",
+ "samples": {
+  "laserx": {
+   "text_hash_mismatch_flag": {
+    "flag": {
+     "0x99b5a0": {
+      "initial_qword": "0100000000000000",
+      "sites": [
+       {
+        "site": "0x38675c",
+        "slot": "0x99b5a8",
+        "key": "0x225aa63a",
+        "access": [
+         "0x386788",
+         "ldrb",
+         "w20, [x8]"
+        ],
+        "preceding_xxh64_check": null
+       },
+       {
+        "site": "0x38c6f0",
+        "slot": "0x99b5a8",
+        "key": "0x225aa63a",
+        "access": [
+         "0x38c72c",
+         "strb",
+         "w9, [x8, x11]"
+        ],
+        "preceding_xxh64_check": {
+         "site": "0x38c508",
+         "seed": "0xbc31b1dca6862ff7",
+         "expected": "0x6fdc6eaf322aa3ca"
+        }
+       }
+      ]
+     }
+    },
+    "writer_fn_observer_registrar": "0x38c13c",
+    "reader_fn_lc_foreground": "0x385e00",
+    "reader_thread_candidates": {
+     "0x395778": {
+      "has_cmp_0x80": false,
+      "calls": [
+       "_pthread_self",
+       "_pthread_detach",
+       "0x3b43c0",
+       "0x1f2f5c",
+       "0x1c22a0",
+       "_pthread_self",
+       "_pthread_detach",
+       "0x3b43c0"
+      ]
+     },
+     "0x395e0c": {
+      "has_cmp_0x80": true,
+      "calls": [
+       "_pthread_self",
+       "_pthread_detach",
+       "0x3aa10c",
+       "0x3b43c0",
+       "0x62e9c4",
+       "0x1c3b9c",
+       "0x1f2f5c"
+      ]
+     }
+    },
+    "semantics": "flag = (XXH64(__text, seed) != expected); initial 1; reader spawns a reaction thread when flag != 0 (laserx: stack corruptor 0x395e0c, exit(1) if pthread_create fails)"
+   },
+   "import_integrity": {
+    "init": "0x1e2b94",
+    "run": "0x1e5b8c",
+    "vtable": "0x97f8f0",
+    "check_dlsym_in_dsc": "0x1e5598",
+    "check_first_word": "0x1e57a8",
+    "check_got_slot": "0x1e59fc",
+    "record_builder": "0x1dd250",
+    "addr_in_dsc": "0x7649dc",
+    "addr_in_self": "0x7649a8",
+    "dsc_file_model": "0x184c94"
+   },
+   "codesign": {
+    "superblob_find": "0x5e91c4",
+    "cd_magic": "0x5e7e18",
+    "blobwrapper_magic": "0x5e8830",
+    "verify_full": "0x5e7a48",
+    "verify_adhoc": "0x5e8aa4",
+    "lc_code_signature": "0x5e7b3c",
+    "cd_not_adhoc": "0x5e7e88",
+    "cd_teamid": "0x5e7ef8",
+    "page_hashes": "0x5e8224",
+    "cms_verify": "0x5e88a0",
+    "pkcs7_verify_store": "0x5e776c",
+    "store_and_policy": "0x5e71bc",
+    "cert_policy_whitelist": "0x3540bc",
+    "slice_iter_full": "0x5e977c",
+    "slice_iter_adhoc": "0x5e9c4c",
+    "file_reader": "0x5e9dd0",
+    "memory_reader": "0x5e9ef4",
+    "ii_object": "0x8a6ed8",
+    "ii_parse": "0x8a73dc",
+    "repack_check": "0x8a5a6c",
+    "repack_entry": "0x8a51ec",
+    "loaded_image_scan": "0x871d8c",
+    "loaded_image_check": "0x872160"
+   },
+   "ipa_main_exe_chain": [
+    "CD version 0x20500 flags 0x0 hashType 1 pageSize 2^12",
+    "teamID 6WX5RKLG95",
+    "cert 0 subject= /C=US/O=Apple Inc./OU=iPhone/CN=Apple iPhone OS Application Signing",
+    "cert 1 subject= /CN=Apple iPhone Certification Authority/OU=Certification Authority/O=Apple Inc./C=US",
+    "cert 2 subject= /C=US/O=Apple Inc./OU=Apple Certification Authority/CN=Apple Root CA",
+    "cert 0 1d2d57912e828579b286ecbb211a130a66dc248f43c3babb51d0a641538eb055 1a5cc94dabd3152fed2e20128d30634acb6e75e7e206f941016e4023592a4d53",
+    "cert 1 f44149b1edbc356d6a6a10b64182d5a349b51c1495a6577c01262982e61ec586 737120ba8bb8d61a146f76a65508618ec60666a27ff207165ca0cc6f3bec8430",
+    "cert 2 79be6a19204f43ad9c877c763409377687764b750df4bed61cf8dbebef8999cf 8acac1878666039aa01c6b0f5d86b77952aac7a9985345220f81a784802136a1"
+   ],
+   "flattened_rederived": {
+    "scanner": {
+     "fn": "deobf_3342E4",
+     "deflattened": true,
+     "lines": 70,
+     "MH_MAGIC_64": true,
+     "filetype_7": true,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": true
+    },
+    "gadget": {
+     "fn": "deobf_344454",
+     "deflattened": true,
+     "lines": 242,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": true,
+     "ret": true,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": false
+    },
+    "tramp": {
+     "fn": "deobf_333F24",
+     "deflattened": true,
+     "lines": 26,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": true,
+     "prot_exec_test": false
+    },
+    "hooklist_guard_users": [
+     "deobf_873410",
+     "deobf_873E28",
+     "sub_873414",
+     "sub_873E2C",
+     "thunk_874448"
+    ]
+   }
+  },
+  "scrollx": {
+   "text_hash_mismatch_flag": {
+    "flag": {
+     "0xa3c8c0": {
+      "initial_qword": "0100000000000000",
+      "sites": [
+       {
+        "site": "0x55c608",
+        "slot": "0xa3c8c8",
+        "key": "0x1f6ff1ef",
+        "access": [
+         "0x55c634",
+         "ldrb",
+         "w25, [x8]"
+        ],
+        "preceding_xxh64_check": null
+       },
+       {
+        "site": "0x562848",
+        "slot": "0xa3c8c8",
+        "key": "0x1f6ff1ef",
+        "access": [
+         "0x562884",
+         "strb",
+         "w9, [x8]"
+        ],
+        "preceding_xxh64_check": {
+         "site": "0x5623c0",
+         "seed": "0xe22f8b47418f4b79",
+         "expected": "0xa8799bb37129c82b"
+        }
+       },
+       {
+        "site": "0x562bcc",
+        "slot": "0xa3c8c8",
+        "key": "0x1f6ff1ef",
+        "access": [
+         "0x562c0c",
+         "strb",
+         "w9, [x8, x11]"
+        ],
+        "preceding_xxh64_check": {
+         "site": "0x5623c0",
+         "seed": "0xe22f8b47418f4b79",
+         "expected": "0xa8799bb37129c82b"
+        }
+       }
+      ]
+     }
+    },
+    "writer_fn_observer_registrar": "0x561c08",
+    "reader_fn_lc_foreground": "0x55c4f4",
+    "reader_thread_candidates": {},
+    "semantics": "flag = (XXH64(__text, seed) != expected); initial 1; reader spawns a reaction thread when flag != 0 (laserx: stack corruptor 0x395e0c, exit(1) if pthread_create fails)"
+   },
+   "import_integrity": {
+    "init": "0x4f7078",
+    "run": "0x4f8adc",
+    "check_dlsym_in_dsc": "0x4f862c",
+    "check_first_word": "0x4f8834",
+    "check_got_slot": "0x4f8948"
+   },
+   "codesign": {
+    "superblob_find": "0x4590c8",
+    "cd_magic": "0x457d1c",
+    "blobwrapper_magic": "0x458734",
+    "verify_full": "0x45794c",
+    "verify_adhoc": "0x4589a8",
+    "store_and_policy": "0x4570c0",
+    "cert_policy_whitelist": "0x4077b8"
+   },
+   "ipa_main_exe_chain": [
+    "CD version 0x20500 flags 0x0 hashType 1 pageSize 2^12",
+    "teamID 6WX5RKLG95",
+    "cert 0 subject= /C=US/O=Apple Inc./OU=iPhone/CN=Apple iPhone OS Application Signing",
+    "cert 1 subject= /CN=Apple iPhone Certification Authority/OU=Certification Authority/O=Apple Inc./C=US",
+    "cert 2 subject= /C=US/O=Apple Inc./OU=Apple Certification Authority/CN=Apple Root CA",
+    "cert 0 1d2d57912e828579b286ecbb211a130a66dc248f43c3babb51d0a641538eb055 1a5cc94dabd3152fed2e20128d30634acb6e75e7e206f941016e4023592a4d53",
+    "cert 1 f44149b1edbc356d6a6a10b64182d5a349b51c1495a6577c01262982e61ec586 737120ba8bb8d61a146f76a65508618ec60666a27ff207165ca0cc6f3bec8430",
+    "cert 2 79be6a19204f43ad9c877c763409377687764b750df4bed61cf8dbebef8999cf 8acac1878666039aa01c6b0f5d86b77952aac7a9985345220f81a784802136a1"
+   ],
+   "flattened_rederived": {
+    "scanner": {
+     "fn": "deobf_962938",
+     "deflattened": true,
+     "lines": 73,
+     "MH_MAGIC_64": true,
+     "filetype_7": true,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": true
+    },
+    "gadget": {
+     "fn": "deobf_8E6DC",
+     "deflattened": true,
+     "lines": 221,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": true,
+     "ret": true,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": false
+    },
+    "tramp": {
+     "fn": "deobf_962554",
+     "deflattened": true,
+     "lines": 26,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": true,
+     "prot_exec_test": false
+    },
+    "hooklist_guard_users": [
+     "deobf_1D1AFC",
+     "deobf_8B487C",
+     "deobf_91C5E0",
+     "deobf_91F0A4",
+     "sub_1D1B00",
+     "sub_563BB8",
+     "sub_8B4880",
+     "sub_91C5E4",
+     "sub_91F0A8",
+     "thunk_91BBBC",
+     "thunk_91D9DC"
+    ]
+   }
+  },
+  "magicx": {
+   "text_hash_mismatch_flag": {
+    "flag": {
+     "0x974d90": {
+      "initial_qword": "0100000000000000",
+      "sites": [
+       {
+        "site": "0x373a88",
+        "slot": "0x974d98",
+        "key": "0x2e93d6f8",
+        "access": [
+         "0x373ab8",
+         "ldrb",
+         "w19, [x8]"
+        ],
+        "preceding_xxh64_check": null
+       },
+       {
+        "site": "0x378e00",
+        "slot": "0x974d98",
+        "key": "0x2e93d6f8",
+        "access": [
+         "0x378e54",
+         "strb",
+         "w9, [x8]"
+        ],
+        "preceding_xxh64_check": {
+         "site": "0x378d44",
+         "seed": "0xaf03fbc57dc822a0",
+         "expected": "0x606069980ccfa48"
+        }
+       }
+      ]
+     }
+    },
+    "writer_fn_observer_registrar": "0x378858",
+    "reader_fn_lc_foreground": "0x37369c",
+    "reader_thread_candidates": {
+     "0x3834fc": {
+      "has_cmp_0x80": false,
+      "calls": [
+       "0x1ad698",
+       "_pthread_self",
+       "_pthread_detach",
+       "0x26bc00",
+       "0x7f1c98",
+       "0x7f1c98",
+       "0x1e47dc",
+       "0x1ad698",
+       "0x1d9584"
+      ]
+     },
+     "0x383214": {
+      "has_cmp_0x80": false,
+      "calls": [
+       "_pthread_self",
+       "_pthread_detach",
+       "0x26bc00",
+       "0x4032a0",
+       "0x1f9508",
+       "0x4032a0",
+       "0x1d9584",
+       "0x1ad698",
+       "_pthread_self",
+       "_pthread_detach"
+      ]
+     }
+    },
+    "semantics": "flag = (XXH64(__text, seed) != expected); initial 1; reader spawns a reaction thread when flag != 0 (laserx: stack corruptor 0x395e0c, exit(1) if pthread_create fails)"
+   },
+   "import_integrity": {
+    "init": "0x7dd8dc",
+    "run": "0x7e0248",
+    "check_dlsym_in_dsc": "0x7dfce8",
+    "check_first_word": "0x7dff0c",
+    "check_got_slot": "0x7e0024"
+   },
+   "codesign": {
+    "superblob_find": "0xaac90",
+    "cd_magic": "0xa98e4",
+    "blobwrapper_magic": "0xaa2fc",
+    "verify_full": "0xa9514",
+    "verify_adhoc": "0xaa570",
+    "store_and_policy": "0xa8bcc",
+    "cert_policy_whitelist": "0x7ea284"
+   },
+   "ipa_main_exe_chain": [
+    "CD version 0x20500 flags 0x0 hashType 1 pageSize 2^12",
+    "teamID 6WX5RKLG95",
+    "cert 0 subject= /C=US/O=Apple Inc./OU=iPhone/CN=Apple iPhone OS Application Signing",
+    "cert 1 subject= /CN=Apple iPhone Certification Authority/OU=Certification Authority/O=Apple Inc./C=US",
+    "cert 2 subject= /C=US/O=Apple Inc./OU=Apple Certification Authority/CN=Apple Root CA",
+    "cert 0 1d2d57912e828579b286ecbb211a130a66dc248f43c3babb51d0a641538eb055 1a5cc94dabd3152fed2e20128d30634acb6e75e7e206f941016e4023592a4d53",
+    "cert 1 f44149b1edbc356d6a6a10b64182d5a349b51c1495a6577c01262982e61ec586 737120ba8bb8d61a146f76a65508618ec60666a27ff207165ca0cc6f3bec8430",
+    "cert 2 79be6a19204f43ad9c877c763409377687764b750df4bed61cf8dbebef8999cf 8acac1878666039aa01c6b0f5d86b77952aac7a9985345220f81a784802136a1"
+   ],
+   "flattened_rederived": {
+    "scanner": {
+     "fn": "deobf_41E118",
+     "deflattened": true,
+     "lines": 107,
+     "MH_MAGIC_64": true,
+     "filetype_7": false,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": true
+    },
+    "gadget": {
+     "fn": "deobf_850720",
+     "deflattened": true,
+     "lines": 178,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": true,
+     "ret": true,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": false
+    },
+    "tramp": {
+     "fn": "deobf_41DB80",
+     "deflattened": true,
+     "lines": 63,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": true,
+     "prot_exec_test": false
+    },
+    "hooklist_guard_users": [
+     "deobf_145318",
+     "deobf_231B20",
+     "deobf_7F4790",
+     "deobf_7F76E0",
+     "sub_14531C",
+     "sub_231B24",
+     "sub_379B30",
+     "sub_7F4794",
+     "sub_7F76E4",
+     "thunk_7F4790",
+     "thunk_7F5CFC"
+    ]
+   }
+  },
+  "soilx": {
+   "text_hash_mismatch_flag": {
+    "flag": {
+     "0x974d90": {
+      "initial_qword": "0100000000000000",
+      "sites": [
+       {
+        "site": "0x373a88",
+        "slot": "0x974d98",
+        "key": "0x2e93d6f8",
+        "access": [
+         "0x373ab8",
+         "ldrb",
+         "w19, [x8]"
+        ],
+        "preceding_xxh64_check": null
+       },
+       {
+        "site": "0x378e00",
+        "slot": "0x974d98",
+        "key": "0x2e93d6f8",
+        "access": [
+         "0x378e54",
+         "strb",
+         "w9, [x8]"
+        ],
+        "preceding_xxh64_check": {
+         "site": "0x378d44",
+         "seed": "0xaf03fbc57dc822a0",
+         "expected": "0x606069980ccfa48"
+        }
+       }
+      ]
+     }
+    },
+    "writer_fn_observer_registrar": "0x378858",
+    "reader_fn_lc_foreground": "0x37369c",
+    "reader_thread_candidates": {
+     "0x3834fc": {
+      "has_cmp_0x80": false,
+      "calls": [
+       "0x1ad698",
+       "_pthread_self",
+       "_pthread_detach",
+       "0x26bc00",
+       "0x7f1c98",
+       "0x7f1c98",
+       "0x1e47dc",
+       "0x1ad698",
+       "0x1d9584"
+      ]
+     },
+     "0x383214": {
+      "has_cmp_0x80": false,
+      "calls": [
+       "_pthread_self",
+       "_pthread_detach",
+       "0x26bc00",
+       "0x4032a0",
+       "0x1f9508",
+       "0x4032a0",
+       "0x1d9584",
+       "0x1ad698",
+       "_pthread_self",
+       "_pthread_detach"
+      ]
+     }
+    },
+    "semantics": "flag = (XXH64(__text, seed) != expected); initial 1; reader spawns a reaction thread when flag != 0 (laserx: stack corruptor 0x395e0c, exit(1) if pthread_create fails)"
+   },
+   "import_integrity": {
+    "init": "0x7dd8dc",
+    "run": "0x7e0248",
+    "check_dlsym_in_dsc": "0x7dfce8",
+    "check_first_word": "0x7dff0c",
+    "check_got_slot": "0x7e0024"
+   },
+   "codesign": {
+    "superblob_find": "0xaac90",
+    "cd_magic": "0xa98e4",
+    "blobwrapper_magic": "0xaa2fc",
+    "verify_full": "0xa9514",
+    "verify_adhoc": "0xaa570",
+    "store_and_policy": "0xa8bcc",
+    "cert_policy_whitelist": "0x7ea284"
+   },
+   "ipa_main_exe_chain": [
+    "CD version 0x20500 flags 0x0 hashType 1 pageSize 2^12",
+    "teamID 6WX5RKLG95",
+    "cert 0 subject= /C=US/O=Apple Inc./OU=iPhone/CN=Apple iPhone OS Application Signing",
+    "cert 1 subject= /CN=Apple iPhone Certification Authority/OU=Certification Authority/O=Apple Inc./C=US",
+    "cert 2 subject= /C=US/O=Apple Inc./OU=Apple Certification Authority/CN=Apple Root CA",
+    "cert 0 1d2d57912e828579b286ecbb211a130a66dc248f43c3babb51d0a641538eb055 1a5cc94dabd3152fed2e20128d30634acb6e75e7e206f941016e4023592a4d53",
+    "cert 1 f44149b1edbc356d6a6a10b64182d5a349b51c1495a6577c01262982e61ec586 737120ba8bb8d61a146f76a65508618ec60666a27ff207165ca0cc6f3bec8430",
+    "cert 2 79be6a19204f43ad9c877c763409377687764b750df4bed61cf8dbebef8999cf 8acac1878666039aa01c6b0f5d86b77952aac7a9985345220f81a784802136a1"
+   ],
+   "flattened_rederived": {
+    "scanner": {
+     "fn": "deobf_41E118",
+     "deflattened": true,
+     "lines": 107,
+     "MH_MAGIC_64": true,
+     "filetype_7": false,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": true
+    },
+    "gadget": {
+     "fn": "deobf_850720",
+     "deflattened": true,
+     "lines": 178,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": true,
+     "ret": true,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": false
+    },
+    "tramp": {
+     "fn": "deobf_41DB80",
+     "deflattened": true,
+     "lines": 63,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": true,
+     "prot_exec_test": false
+    },
+    "hooklist_guard_users": [
+     "deobf_145318",
+     "deobf_231B20",
+     "deobf_7F4790",
+     "deobf_7F76E0",
+     "sub_14531C",
+     "sub_231B24",
+     "sub_379B30",
+     "sub_7F4794",
+     "sub_7F76E4",
+     "thunk_7F4790",
+     "thunk_7F5CFC"
+    ]
+   }
+  },
+  "reefx": {
+   "text_hash_mismatch_flag": {
+    "flag": {
+     "0x958058": {
+      "initial_qword": "0100000000000000",
+      "sites": [
+       {
+        "site": "0x64c934",
+        "slot": "0x958060",
+        "key": "0xbc6659e",
+        "access": [
+         "0x64c978",
+         "ldrb",
+         "w8, [x8, x10]"
+        ],
+        "preceding_xxh64_check": null
+       },
+       {
+        "site": "0x652484",
+        "slot": "0x958060",
+        "key": "0xbc6659e",
+        "access": [
+         "0x6524b8",
+         "strb",
+         "w9, [x8]"
+        ],
+        "preceding_xxh64_check": {
+         "site": "0x652268",
+         "seed": "0x6e7f3fc3f13cfafc",
+         "expected": "0x2fa8925895cf0230"
+        }
+       }
+      ]
+     }
+    },
+    "writer_fn_observer_registrar": "0x6521b4",
+    "reader_fn_lc_foreground": "0x64c24c",
+    "reader_thread_candidates": {
+     "0x65cfb0": {
+      "has_cmp_0x80": false,
+      "calls": [
+       "0x51fab8",
+       "_pthread_self",
+       "_pthread_detach",
+       "0x728218",
+       "0xe6bc8",
+       "0x77f60c",
+       "0x396bfc",
+       "_pthread_self",
+       "_pthread_detach",
+       "0x728218",
+       "0xe6bc8"
+      ]
+     },
+     "0x65d204": {
+      "has_cmp_0x80": false,
+      "calls": [
+       "_pthread_self",
+       "_pthread_detach",
+       "0x728218",
+       "0xe6bc8",
+       "0x883d64",
+       "0x396bfc"
+      ]
+     }
+    },
+    "semantics": "flag = (XXH64(__text, seed) != expected); initial 1; reader spawns a reaction thread when flag != 0 (laserx: stack corruptor 0x395e0c, exit(1) if pthread_create fails)"
+   },
+   "import_integrity": {
+    "init": "0x1a4de4",
+    "run": "0x1a90c4",
+    "check_dlsym_in_dsc": "0x1a8c5c",
+    "check_first_word": "0x1a8e44",
+    "check_got_slot": "0x1a8f50"
+   },
+   "codesign": {
+    "superblob_find": "0x3c7d08",
+    "cd_magic": "0x3c695c",
+    "blobwrapper_magic": "0x3c7374",
+    "verify_full": "0x3c658c",
+    "verify_adhoc": "0x3c75e8",
+    "store_and_policy": "0x3c5d00",
+    "cert_policy_whitelist": "0x6a4344"
+   },
+   "ipa_main_exe_chain": [
+    "CD version 0x20500 flags 0x0 hashType 1 pageSize 2^12",
+    "teamID 6WX5RKLG95",
+    "cert 0 subject= /C=US/O=Apple Inc./OU=iPhone/CN=Apple iPhone OS Application Signing",
+    "cert 1 subject= /CN=Apple iPhone Certification Authority/OU=Certification Authority/O=Apple Inc./C=US",
+    "cert 2 subject= /C=US/O=Apple Inc./OU=Apple Certification Authority/CN=Apple Root CA",
+    "cert 0 1d2d57912e828579b286ecbb211a130a66dc248f43c3babb51d0a641538eb055 1a5cc94dabd3152fed2e20128d30634acb6e75e7e206f941016e4023592a4d53",
+    "cert 1 f44149b1edbc356d6a6a10b64182d5a349b51c1495a6577c01262982e61ec586 737120ba8bb8d61a146f76a65508618ec60666a27ff207165ca0cc6f3bec8430",
+    "cert 2 79be6a19204f43ad9c877c763409377687764b750df4bed61cf8dbebef8999cf 8acac1878666039aa01c6b0f5d86b77952aac7a9985345220f81a784802136a1"
+   ],
+   "flattened_rederived": {
+    "scanner": {
+     "fn": "deobf_698C20",
+     "deflattened": true,
+     "lines": 60,
+     "MH_MAGIC_64": true,
+     "filetype_7": true,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": true
+    },
+    "gadget": {
+     "fn": "deobf_337AC0",
+     "deflattened": true,
+     "lines": 235,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": true,
+     "ret": true,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": false
+    },
+    "tramp": {
+     "fn": "deobf_69880C",
+     "deflattened": true,
+     "lines": 54,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": true,
+     "prot_exec_test": false
+    },
+    "hooklist_guard_users": [
+     "deobf_4D08F4",
+     "deobf_4D1A48",
+     "sub_4D08F8",
+     "sub_4D1A4C",
+     "thunk_4D1ECC"
+    ]
+   }
+  },
+  "mobileappx": {
+   "text_hash_mismatch_flag": {
+    "flag": {
+     "0x9c5948": {
+      "initial_qword": "0100000000000000",
+      "sites": [
+       {
+        "site": "0xf7924",
+        "slot": "0x9c5950",
+        "key": "0x1968872e",
+        "access": [
+         "0xf7960",
+         "ldrb",
+         "w26, [x8]"
+        ],
+        "preceding_xxh64_check": null
+       },
+       {
+        "site": "0xfbb30",
+        "slot": "0x9c5950",
+        "key": "0x1968872e",
+        "access": [
+         "0xfbb6c",
+         "strb",
+         "w9, [x8, x11]"
+        ],
+        "preceding_xxh64_check": {
+         "site": "0xfb934",
+         "seed": "0x4b2a2580dda06969",
+         "expected": "0xbb95d22dd08b95c2"
+        }
+       }
+      ]
+     }
+    },
+    "writer_fn_observer_registrar": "0xfb4c8",
+    "reader_fn_lc_foreground": "0xf755c",
+    "reader_thread_candidates": {
+     "0x10a98c": {
+      "has_cmp_0x80": false,
+      "calls": [
+       "_pthread_self",
+       "_pthread_detach",
+       "0x783348",
+       "_pthread_self",
+       "_pthread_detach",
+       "0x783348",
+       "0x660174",
+       "0x590fb0",
+       "0x161fe8"
+      ]
+     },
+     "0x10a474": {
+      "has_cmp_0x80": false,
+      "calls": [
+       "_pthread_self",
+       "_pthread_detach",
+       "0x783348",
+       "0x46c4f4",
+       "0x590fb0",
+       "0x161fe8",
+       null
+      ]
+     }
+    },
+    "semantics": "flag = (XXH64(__text, seed) != expected); initial 1; reader spawns a reaction thread when flag != 0 (laserx: stack corruptor 0x395e0c, exit(1) if pthread_create fails)"
+   },
+   "import_integrity": {
+    "init": "0x299c94 (table said 0x299c98)",
+    "run": "0x29b2e0",
+    "record_builder": "0x299910",
+    "check_dlsym": "0x29adfc (flags 0x80000009)",
+    "check_got_slot": "0x29b1e8 -> 0x424b54 (flags 0x80000003)",
+    "trust_api": "0x424074",
+    "trust_regions": "0x4240c0",
+    "first_word_cmp": "0x4241b0",
+    "expected_word_from_file": "0x4244c8",
+    "addr_in_dsc": "0x26c144",
+    "addr_in_self": "0x26c110",
+    "image_codesig_ok": "0x26c26c"
+   },
+   "codesign": {
+    "superblob_find": "0x4e1348",
+    "cd_magic": "0x4e0198",
+    "blobwrapper_magic": "0x4e0b44",
+    "verify_full": "0x4dfdb8",
+    "verify_adhoc": "0x4e0db8",
+    "slice_iter_full": "0x4e19dc",
+    "slice_iter_adhoc": "0x4e1e50",
+    "page_hashes": "0x4e0590",
+    "cms_verify": "0x4e0bb4",
+    "store_and_policy": "0x4df4e4",
+    "cert_policy_whitelist": "0x251eb0",
+    "note_0x88f664": "not the parser: builds a synthetic ad-hoc SuperBlob/CodeDirectory (0x88f554) written to an mkstemp file and submitted with fcntl(fd, 59=F_ADDSIGS) by 0x7766c4"
+   },
+   "ipa_main_exe_chain": [
+    "CD version 0x20500 flags 0x0 hashType 1 pageSize 2^12",
+    "teamID UJKEA26Q9W",
+    "cert 0 subject= /C=US/O=Apple Inc./OU=iPhone/CN=Apple iPhone OS Application Signing",
+    "cert 1 subject= /CN=Apple iPhone Certification Authority/OU=Certification Authority/O=Apple Inc./C=US",
+    "cert 2 subject= /C=US/O=Apple Inc./OU=Apple Certification Authority/CN=Apple Root CA",
+    "cert 0 1d2d57912e828579b286ecbb211a130a66dc248f43c3babb51d0a641538eb055 1a5cc94dabd3152fed2e20128d30634acb6e75e7e206f941016e4023592a4d53",
+    "cert 1 f44149b1edbc356d6a6a10b64182d5a349b51c1495a6577c01262982e61ec586 737120ba8bb8d61a146f76a65508618ec60666a27ff207165ca0cc6f3bec8430",
+    "cert 2 79be6a19204f43ad9c877c763409377687764b750df4bed61cf8dbebef8999cf 8acac1878666039aa01c6b0f5d86b77952aac7a9985345220f81a784802136a1"
+   ],
+   "flattened_rederived": {
+    "scanner": {
+     "fn": "deobf_68470C",
+     "deflattened": true,
+     "lines": 146,
+     "MH_MAGIC_64": true,
+     "filetype_7": true,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": true,
+     "prot_exec_test": true
+    },
+    "gadget": {
+     "fn": "deobf_5A5474",
+     "deflattened": true,
+     "lines": 140,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": true,
+     "ret": true,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": false
+    },
+    "tramp": {
+     "fn": "deobf_68470C",
+     "deflattened": true,
+     "lines": 146,
+     "MH_MAGIC_64": true,
+     "filetype_7": true,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": true,
+     "prot_exec_test": true
+    },
+    "hooklist_guard_users": [
+     "deobf_3853BC",
+     "deobf_388C24",
+     "deobf_54E290",
+     "deobf_7781D0",
+     "deobf_FC9A4",
+     "sub_3853C0",
+     "sub_388C28",
+     "sub_54E294",
+     "sub_7781D4",
+     "sub_FC9A8",
+     "thunk_3853BC",
+     "thunk_387544"
+    ]
+   }
+  },
+  "newstatex": {
+   "text_hash_mismatch_flag": {
+    "flag": {
+     "0x9c8038": {
+      "initial_qword": "0100000000000000",
+      "sites": [
+       {
+        "site": "0x41d424",
+        "slot": "0x9c8040",
+        "key": "0x2fbec61a",
+        "access": [
+         "0x41d450",
+         "ldrb",
+         "w22, [x8]"
+        ],
+        "preceding_xxh64_check": null
+       },
+       {
+        "site": "0x42290c",
+        "slot": "0x9c8040",
+        "key": "0x2fbec61a",
+        "access": [
+         "0x42294c",
+         "strb",
+         "w9, [x8, x11]"
+        ],
+        "preceding_xxh64_check": {
+         "site": "0x42285c",
+         "seed": "0xe1b3b5b488bd910d",
+         "expected": "0x1d743769e9d38e1c"
+        }
+       }
+      ]
+     }
+    },
+    "writer_fn_observer_registrar": "0x422590",
+    "reader_fn_lc_foreground": "0x41c998",
+    "reader_thread_candidates": {
+     "0x4317f8": {
+      "has_cmp_0x80": true,
+      "calls": [
+       "0x2a04d0",
+       "0x6520c8",
+       "0x4ec7b8",
+       "_pthread_self",
+       "_pthread_detach",
+       "0x3463c4",
+       "0x695c48"
+      ]
+     },
+     "0x431cf0": {
+      "has_cmp_0x80": false,
+      "calls": [
+       "0x2a04d0",
+       "_pthread_self",
+       "_pthread_detach",
+       "0x695c48",
+       "0x395118",
+       "_pthread_self",
+       "_pthread_detach"
+      ]
+     }
+    },
+    "semantics": "flag = (XXH64(__text, seed) != expected); initial 1; reader spawns a reaction thread when flag != 0 (laserx: stack corruptor 0x395e0c, exit(1) if pthread_create fails)"
+   },
+   "import_integrity": {
+    "init": "0xd3bd4 (table said 0xd3bd8)",
+    "run": "0xd8c70",
+    "check_dlsym_in_dsc": "0xd8734",
+    "check_first_word": "0xd89d8",
+    "check_got_slot": "0xd8a90"
+   },
+   "codesign": {
+    "superblob_find": "0x1f37d4",
+    "cd_magic": "0x1f2428",
+    "blobwrapper_magic": "0x1f2e40",
+    "verify_full": "0x1f2058",
+    "verify_adhoc": "0x1f30b4",
+    "store_and_policy": "0x1f17cc",
+    "cert_policy_whitelist": "0x1efc6c"
+   },
+   "ipa_main_exe_chain": [
+    "CD version 0x20500 flags 0x0 hashType 1 pageSize 2^12",
+    "teamID ETLKTHSMRZ",
+    "cert 0 subject= /C=US/O=Apple Inc./OU=iPhone/CN=Apple iPhone OS Application Signing",
+    "cert 1 subject= /CN=Apple iPhone Certification Authority/OU=Certification Authority/O=Apple Inc./C=US",
+    "cert 2 subject= /C=US/O=Apple Inc./OU=Apple Certification Authority/CN=Apple Root CA",
+    "cert 0 1d2d57912e828579b286ecbb211a130a66dc248f43c3babb51d0a641538eb055 1a5cc94dabd3152fed2e20128d30634acb6e75e7e206f941016e4023592a4d53",
+    "cert 1 f44149b1edbc356d6a6a10b64182d5a349b51c1495a6577c01262982e61ec586 737120ba8bb8d61a146f76a65508618ec60666a27ff207165ca0cc6f3bec8430",
+    "cert 2 79be6a19204f43ad9c877c763409377687764b750df4bed61cf8dbebef8999cf 8acac1878666039aa01c6b0f5d86b77952aac7a9985345220f81a784802136a1"
+   ],
+   "flattened_rederived": {
+    "scanner": {
+     "fn": "deobf_46FA94",
+     "deflattened": true,
+     "lines": 60,
+     "MH_MAGIC_64": true,
+     "filetype_7": true,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": true
+    },
+    "gadget": {
+     "fn": "deobf_46A4F0",
+     "deflattened": true,
+     "lines": 133,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": true,
+     "ret": true,
+     "LC_ID_DYLIB_13": false,
+     "prot_exec_test": false
+    },
+    "tramp": {
+     "fn": "deobf_46F6D8",
+     "deflattened": true,
+     "lines": 26,
+     "MH_MAGIC_64": false,
+     "filetype_7": false,
+     "svc80": false,
+     "ret": false,
+     "LC_ID_DYLIB_13": true,
+     "prot_exec_test": false
+    },
+    "hooklist_guard_users": [
+     "deobf_47814C",
+     "deobf_4798FC",
+     "sub_478150",
+     "sub_479900",
+     "thunk_479DA8"
+    ]
+   }
+  }
+ },
+ "cert_pubkey_pins": {
+  "algorithm": "sha256(X509 subjectPublicKey BIT STRING contents) as lowercase hex (laserx 0x5c1390)",
+  "root_any_of": {
+   "79be6a19204f43ad9c877c763409377687764b750df4bed61cf8dbebef8999cf": "Apple Root CA (matches all 7 IPAs)",
+   "81f6d481c8563b32667eef973c275321e40ec9c7d596bb842328e48511fa166f": "not in IPA chains (inferred: other Apple root)",
+   "b43358ddc0aab4636345230f48a65d66dd79740216a2f2f784c53abd17b6611d": "not in IPA chains (inferred: other Apple root)"
+  },
+  "intermediate_fast_path": {
+   "f44149b1edbc356d6a6a10b64182d5a349b51c1495a6577c01262982e61ec586": "Apple iPhone Certification Authority (matches all 7 IPAs)"
+  }
+ },
+ "ii_txt": "type 0 = main executable name, 1 = Promon dylib, 2 = embedded frameworks, 3 = path;hash records (none in these builds); consumed by laserx 0x8a73dc",
+ "magicx_soilx_rerun": {
+  "stubs": "research/crypto/groundtruth/iat_<s>.json from the real setup_IAT 0x7b2bbc (no heuristic stub path taken)",
+  "bi_txt": "byte-identical JSON to rasp-integrity/work/bi_<s>.json (key, nonce, type6 364/364, type2 1676 / 1811 slots)",
+  "ecalls": "site/slot/key/target/seed/expected identical to rasp-integrity/work/ecalls_<s>.json",
+  "xxh64": "12/12 recomputed for each"
+ }
+}

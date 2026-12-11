@@ -1,0 +1,1982 @@
+{
+ "version": 1,
+ "description": "Promon SHIELD config-encrypt.txt field schema. Field id = index of the record tag in the binary's sorted 16-byte tag table (the lookup function compares the record tag with every table entry). The id->type mapping is identical in laserx/scrollx/magicx(soilx)/reefx/newstatex (79 entries); mobileappx (76 entries, newer build) is mapped by alignment.",
+ "fields": [
+  {
+   "id": 0,
+   "name": "secure_channel_server_key",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Base64 blob read by the secure-channel/TLS-pinning setup (laserx 0x35af78), base64-decoded and stored next to the server list (#9/#17/#31).",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 42,
+    "offset": "0x658",
+    "getters": [
+     "0x40db04"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 35,
+    "offset": "0x610",
+    "getters": [
+     "0x79bedc"
+    ]
+   }
+  },
+  {
+   "id": 1,
+   "name": "flag_1",
+   "type": "bool",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Bool parsed at load time; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 36,
+    "offset": "0x2a1",
+    "getters": []
+   },
+   "newstatex": {
+    "handler_case": 8,
+    "offset": "0x210",
+    "getters": []
+   }
+  },
+  {
+   "id": 2,
+   "name": "string_2",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Decrypted string; getter exists, no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 50,
+    "offset": "0x590",
+    "getters": [
+     "0x40d358"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 23,
+    "offset": "0x590",
+    "getters": [
+     "0x79b840"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "name": "detector_enable_3",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1) read before a detector block in early_boot_detector and orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 21,
+    "offset": "0x2c0",
+    "getters": [
+     "0x40c3d4"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 77,
+    "offset": "0x2e0",
+    "getters": [
+     "0x79a2a4"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "name": "switch_overrides",
+   "type": "parsed",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Nested TLV (same record format, own 2-entry tag table): sub-field 0 = list of 64-bit switch ids forced OFF, sub-field 1 = forced ON. Read by laserx 0x14a0fc(config,id): ON-list -> 1, OFF-list -> 0, else built-in default table 0x62ec40 (13 ids). Ids gate jailbreak sub-checks in jb_aggregator (laserx 0x4c6c44) and one check in 0x2041fc. All six apps that set it put 0xB4DABF81F11B71D6 (built-in default ON) in the OFF list.",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 61,
+    "offset": "0x188",
+    "getters": [
+     "0x40c49c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 70,
+    "offset": "0x218",
+    "getters": [
+     "0x79b74c"
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "name": "detector_enable_5",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1) read in early_boot_detector/orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 2,
+    "offset": "0x410",
+    "getters": [
+     "0x40d03c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 15,
+    "offset": "0xf8",
+    "getters": [
+     "0x79b1c4"
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "name": "wb2_bundle_secret",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Base64 IV|CBC|MAC32 record encrypted with whitebox table 2; decrypted by laserx 0x7cff18 (std::function) for the module 0x870684 after it compares [[NSBundle mainBundle] bundleIdentifier] with #38. Decrypts (MAC valid) to an empty string in all 7 apps.",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 70,
+    "offset": "0x5e0",
+    "getters": [
+     "0x40d388"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 65,
+    "offset": "0x5f8",
+    "getters": [
+     "0x79b860"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "name": "exit_instead_of_crash",
+   "type": "bool",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "kill_or_crash: 1 = exit(1), 0 = encoded crash (rasp-response K4); also read by exit_message_builder. 0 in every app that sets it.",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 27,
+    "offset": "0x2a2",
+    "getters": [
+     "0x40c95c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 36,
+    "offset": "0x1d8",
+    "getters": [
+     "0x79b364"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "name": "exit_message_8",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Per-detection exit message / kill URL used by early_boot_detector and orchestrator (event code not resolved).",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 49,
+    "offset": "0x0",
+    "getters": []
+   },
+   "newstatex": {
+    "handler_case": 57,
+    "offset": "0x1e0",
+    "getters": [
+     "0x79ac94"
+    ]
+   }
+  },
+  {
+   "id": 9,
+   "name": "secure_channel_server_urls",
+   "type": "list<blob>",
+   "storage": "list, entries decrypted by getter",
+   "default": null,
+   "meaning": "List read by laserx 0x665f6c; count must equal #17 (error 102 otherwise); per-entry pair with #17.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 54,
+    "offset": "0x5f8",
+    "getters": [
+     "0x40d8b0",
+     "0x40d9ec"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 60,
+    "offset": "0x658",
+    "getters": [
+     "0x79bc74",
+     "0x79be54"
+    ]
+   }
+  },
+  {
+   "id": 10,
+   "name": "lifecycle_flag_10",
+   "type": "bool",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Bool read in lc_launched around the screenshot / screen-capture / clipboard / mirroring monitors.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 69,
+    "offset": "0x2a0",
+    "getters": [
+     "0x40c2fc"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 6,
+    "offset": "0x111",
+    "getters": [
+     "0x79b4f4"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "name": "exit_message_event1",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Exit message passed to report_fatal(1, msg).",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 58,
+    "offset": "0x70",
+    "getters": [
+     "0x40c3cc"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 12,
+    "offset": "0x1c0",
+    "getters": [
+     "0x79afb8"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "name": "flag_12",
+   "type": "bool",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Bool parsed at load time; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 44,
+    "offset": "0x1d0",
+    "getters": []
+   },
+   "newstatex": {
+    "handler_case": 54,
+    "offset": "0x2fc",
+    "getters": []
+   }
+  },
+  {
+   "id": 13,
+   "name": "exit_message_screen_recording",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Exit message passed to report_fatal(6, msg) (event 6 = screen recording).",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 72,
+    "offset": "0xf0",
+    "getters": [
+     "0x40c164"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 3,
+    "offset": "0x410",
+    "getters": [
+     "0x79b4fc"
+    ]
+   }
+  },
+  {
+   "id": 14,
+   "name": "flag_14",
+   "type": "bool",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Bool parsed at load time; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 41,
+    "offset": "0x1f0",
+    "getters": []
+   },
+   "newstatex": {
+    "handler_case": 66,
+    "offset": "0x248",
+    "getters": []
+   }
+  },
+  {
+   "id": 15,
+   "name": "flag_15",
+   "type": "bool",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Bool; getter exists, no reader resolved; 0 in all six apps that set it.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 10,
+    "offset": "0x308",
+    "getters": [
+     "0x40cde0"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 63,
+    "offset": "0x78",
+    "getters": [
+     "0x79afc8"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "name": "flag_16",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy bool (default 0); no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 29,
+    "offset": "0xc0",
+    "getters": [
+     "0x40c0a4"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 47,
+    "offset": "0x1a8",
+    "getters": [
+     "0x79aef8"
+    ]
+   }
+  },
+  {
+   "id": 17,
+   "name": "secure_channel_server_ca",
+   "type": "list<blob>",
+   "storage": "list, entries decrypted by getter",
+   "default": null,
+   "meaning": "List paired with #9 (same count); when an entry equals a fixed marker string the shared CA list #31 is used instead.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 59,
+    "offset": "0x610",
+    "getters": [
+     "0x40d464",
+     "0x40d5f4"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 33,
+    "offset": "0x688",
+    "getters": [
+     "0x79b940",
+     "0x79bb5c"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "name": "screen_recording_check_enable",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy bool (default 0) read in the same function as #13 (report_fatal 6).",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 19,
+    "offset": "0x228",
+    "getters": [
+     "0x40c628"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 52,
+    "offset": "0x148",
+    "getters": [
+     "0x79a03c"
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "name": "dyld_add_image_monitor_enable",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1) read by dyld_add_image_monitor before _dyld_register_func_for_add_image.",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 18,
+    "offset": "0x1d8",
+    "getters": [
+     "0x40bbe0"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 11,
+    "offset": "0x488",
+    "getters": [
+     "0x79ae34"
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "name": "flag_20",
+   "type": "bool",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Bool parsed at load time; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 3,
+    "offset": "0x3f0",
+    "getters": []
+   },
+   "newstatex": {
+    "handler_case": 61,
+    "offset": "0x110",
+    "getters": []
+   }
+  },
+  {
+   "id": 21,
+   "name": "int_21",
+   "type": "int32",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "3000",
+   "meaning": "Lazy int32 (default 3000; newstatex 20000); no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 26,
+    "offset": "0x140",
+    "getters": [
+     "0x40c568"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 39,
+    "offset": "0x3f8",
+    "getters": [
+     "0x79aa4c"
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "name": "string_22",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Decrypted string; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 55,
+    "offset": "0x548",
+    "getters": [
+     "0x40d378"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 58,
+    "offset": "0x578",
+    "getters": [
+     "0x79b848"
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "name": "detector_enable_23",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1; newstatex 0) read in early_boot_detector, orchestrator and the event-reporting module.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 75,
+    "offset": "0x4a0",
+    "getters": [
+     "0x40cbbc"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 24,
+    "offset": "0x98",
+    "getters": [
+     "0x79ad6c"
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "name": "screen_protection_color",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "String read by the screen-protection overlay setup (laserx 0x1dc1f8: UIApplication/UIColor colorWithRed:green:blue:alpha:).",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 57,
+    "offset": "0x30",
+    "getters": [
+     "0x40bbd8"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 41,
+    "offset": "0x440",
+    "getters": [
+     "0x79b35c"
+    ]
+   }
+  },
+  {
+   "id": 25,
+   "name": "int_25",
+   "type": "int32",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Int32 parsed at load time; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 67,
+    "offset": "0x5a8",
+    "getters": [
+     "0x40d368"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 38,
+    "offset": "0x570",
+    "getters": [
+     "0x79b828"
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "name": "monitor_flag_26",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy bool (default 0; newstatex 1) read by monitor_thread, uiappmain_resolve and two debugger detectors.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 31,
+    "offset": "0x390",
+    "getters": [
+     "0x40bcb0"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 32,
+    "offset": "0x508",
+    "getters": [
+     "0x799c60"
+    ]
+   }
+  },
+  {
+   "id": 27,
+   "name": "detector_enable_27",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1; newstatex 0) read in orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 73,
+    "offset": "0x170",
+    "getters": [
+     "0x40ba54"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 71,
+    "offset": "0x2c8",
+    "getters": [
+     "0x799d20"
+    ]
+   }
+  },
+  {
+   "id": 28,
+   "name": "detector_enable_28",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1; newstatex 0) read in early_boot_detector and orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 11,
+    "offset": "0x4e8",
+    "getters": [
+     "0x40c234"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 1,
+    "offset": "0x250",
+    "getters": [
+     "0x79a8b4"
+    ]
+   }
+  },
+  {
+   "id": 29,
+   "name": "flag_29",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy bool (default 0); no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 51,
+    "offset": "0x640",
+    "getters": [
+     "0x40da44"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 7,
+    "offset": "0x628",
+    "getters": [
+     "0x79bbb4"
+    ]
+   }
+  },
+  {
+   "id": 30,
+   "name": "screenshot_check_enable",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy bool (default 0) read in the same function as #48 (report_fatal 3).",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 76,
+    "offset": "0xa8",
+    "getters": [
+     "0x40c4ac"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 29,
+    "offset": "0x30",
+    "getters": [
+     "0x79a37c"
+    ]
+   }
+  },
+  {
+   "id": 31,
+   "name": "secure_channel_ca_list",
+   "type": "list<blob>",
+   "storage": "list, entries decrypted by getter",
+   "default": null,
+   "meaning": "List used by 0x665f6c for servers whose #17 entry is the marker string.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 17,
+    "offset": "0x688",
+    "getters": [
+     "0x40d628",
+     "0x40d764"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 14,
+    "offset": "0x6a0",
+    "getters": [
+     "0x79bfa0",
+     "0x79c110"
+    ]
+   }
+  },
+  {
+   "id": 32,
+   "name": "string_32",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Decrypted string; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 6,
+    "offset": "0x560",
+    "getters": [
+     "0x40d350"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 64,
+    "offset": "0x5a8",
+    "getters": [
+     "0x79b850"
+    ]
+   }
+  },
+  {
+   "id": 33,
+   "name": "secure_channel_string_33",
+   "type": "string",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": null,
+   "meaning": "Lazily decrypted string; no reader resolved (getter next to #0).",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 1,
+    "offset": "0x628",
+    "getters": [
+     "0x40d398"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 68,
+    "offset": "0x640",
+    "getters": [
+     "0x79b870"
+    ]
+   }
+  },
+  {
+   "id": 34,
+   "name": "screen_protection_blur",
+   "type": "int32",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy int32 (default 0): >=1 makes the screen-protection overlay a CIGaussianBlur, else the image #78 is used (laserx 0x1dc1f8).",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 5,
+    "offset": "0x158",
+    "getters": [
+     "0x40ceac"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 5,
+    "offset": "0x1f8",
+    "getters": [
+     "0x79abc8"
+    ]
+   }
+  },
+  {
+   "id": 35,
+   "name": "string_35",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Decrypted string; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 15,
+    "offset": "0x88",
+    "getters": [
+     "0x40c880"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 28,
+    "offset": "0x348",
+    "getters": [
+     "0x799c58"
+    ]
+   }
+  },
+  {
+   "id": 36,
+   "name": "lifecycle_flag_36",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1; newstatex 0) read in lc_launched.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 52,
+    "offset": "0x4d0",
+    "getters": [
+     "0x40caf4"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 16,
+    "offset": "0x2b0",
+    "getters": [
+     "0x79a0fc"
+    ]
+   }
+  },
+  {
+   "id": 37,
+   "name": "config_update_schedule",
+   "type": "parsed",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Structured value read by the config-update manager (laserx 0x37bfb4, with time()) and 0x37d798.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 8,
+    "offset": "0x108",
+    "getters": [
+     "0x40c09c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 67,
+    "offset": "0x3c8",
+    "getters": [
+     "0x79b754"
+    ]
+   }
+  },
+  {
+   "id": 38,
+   "name": "bundle_id",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "App bundle identifier; compared with [[NSBundle mainBundle] bundleIdentifier] in laserx 0x870684.",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 64,
+    "offset": "0x5c8",
+    "getters": [
+     "0x40d390"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 42,
+    "offset": "0x5e0",
+    "getters": [
+     "0x79b868"
+    ]
+   }
+  },
+  {
+   "id": 39,
+   "name": "bundle_id_2",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Second bundle identifier (equal to #38 in all apps).",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 24,
+    "offset": "0xd8",
+    "getters": [
+     "0x40c878"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 37,
+    "offset": "0x4a0",
+    "getters": [
+     "0x79ac8c"
+    ]
+   }
+  },
+  {
+   "id": 40,
+   "name": "repackaging_policy_string",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "String read by repackaging_cert_policy.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 63,
+    "offset": "0x2d8",
+    "getters": [
+     "0x40c304"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 45,
+    "offset": "0x298",
+    "getters": [
+     "0x79aa3c"
+    ]
+   }
+  },
+  {
+   "id": 41,
+   "name": "screen_protection_flag_41",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1; 0 in all six apps that set it); lc_applyScreenProtection and 0xe5678 -> mask bit 0x10.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 43,
+    "offset": "0x328",
+    "getters": [
+     "0x40bd70"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 44,
+    "offset": "0x190",
+    "getters": [
+     "0x79b0ec"
+    ]
+   }
+  },
+  {
+   "id": 42,
+   "name": "detector_enable_42",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy bool (default 0) read in early_boot_detector and orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 34,
+    "offset": "0x270",
+    "getters": [
+     "0x40bb18"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 73,
+    "offset": "0x18",
+    "getters": [
+     "0x799de0"
+    ]
+   }
+  },
+  {
+   "id": 43,
+   "name": "string_43",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Decrypted string; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 37,
+    "offset": "0x578",
+    "getters": [
+     "0x40d370"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 0,
+    "offset": "0x558",
+    "getters": [
+     "0x79b830"
+    ]
+   }
+  },
+  {
+   "id": 44,
+   "name": "boot_flag_44",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1) read by boot_main, pthread_wrapper, orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 45,
+    "offset": "0x360",
+    "getters": [
+     "0x40d1bc"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 72,
+    "offset": "0x0",
+    "getters": [
+     "0x79a7f0"
+    ]
+   }
+  },
+  {
+   "id": 45,
+   "name": "int_45",
+   "type": "int32",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Int32 parsed at load time; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 23,
+    "offset": "0x5ac",
+    "getters": [
+     "0x40d360"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 76,
+    "offset": "0x5c0",
+    "getters": [
+     "0x79b838"
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "name": "lifecycle_flag_46",
+   "type": "bool",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Bool read in lc_launched next to the clipboard monitor.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 56,
+    "offset": "0xa0",
+    "getters": [
+     "0x40be30"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 34,
+    "offset": "0x3a8",
+    "getters": [
+     "0x79b1bc"
+    ]
+   }
+  },
+  {
+   "id": 47,
+   "name": "crash_signal_handlers",
+   "type": "int32",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "signal_install: installs SIGSEGV/SIGBUS/SIGILL/SIGTRAP handlers if >= 1 (rasp-response K11).",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 66,
+    "offset": "0x68",
+    "getters": [
+     "0x40c16c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 56,
+    "offset": "0x2f8",
+    "getters": [
+     "0x79a374"
+    ]
+   }
+  },
+  {
+   "id": 48,
+   "name": "exit_message_screenshot",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Exit message passed to report_fatal(3, msg) (event 3 = screenshot).",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 4,
+    "offset": "0x1f8",
+    "getters": [
+     "0x40bca8"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 22,
+    "offset": "0x280",
+    "getters": [
+     "0x79a29c"
+    ]
+   }
+  },
+  {
+   "id": 49,
+   "name": "int_49",
+   "type": "int32",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "60",
+   "meaning": "Lazy int32 (default 60); no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 35,
+    "offset": "0x670",
+    "getters": [
+     "0x40d7ec"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 53,
+    "offset": "0x670",
+    "getters": [
+     "0x79bee4"
+    ]
+   }
+  },
+  {
+   "id": 50,
+   "name": "detector_enable_50",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy bool (default 0) read in orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 48,
+    "offset": "0x518",
+    "getters": [
+     "0x40d104"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 4,
+    "offset": "0x300",
+    "getters": [
+     "0x79ab0c"
+    ]
+   }
+  },
+  {
+   "id": 51,
+   "name": "secure_app_rom_item",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Base64 IV|CBC|MAC32 record encrypted with whitebox table 2; decrypted by +[NSData dataFromSecureAppROMItem:] (laserx 0x655284). Not set in any app.",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 39,
+    "offset": "0x5b0",
+    "getters": [
+     "0x40d380"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 78,
+    "offset": "0x5c8",
+    "getters": [
+     "0x79b858"
+    ]
+   }
+  },
+  {
+   "id": 52,
+   "name": "secure_channel_list_52",
+   "type": "parsed",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Structured list read by 0x665a1c (same module as #9/#17/#31).",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 25,
+    "offset": "0x310",
+    "getters": [
+     "0x40c094"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 75,
+    "offset": "0x4d8",
+    "getters": [
+     "0x79b1b4"
+    ]
+   }
+  },
+  {
+   "id": 53,
+   "name": "config_timestamp",
+   "type": "int64",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Unix time of the config; +[PRMShieldConfig getActiveConfigTimestamp], config-update manager, exit_message_builder.",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 74,
+    "offset": "0x60",
+    "getters": [
+     "0x40d034"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 30,
+    "offset": "0x3f0",
+    "getters": [
+     "0x79aa44"
+    ]
+   }
+  },
+  {
+   "id": 54,
+   "name": "flag_54",
+   "type": "bool",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Bool parsed at load time; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 32,
+    "offset": "0x6c",
+    "getters": []
+   },
+   "newstatex": {
+    "handler_case": 50,
+    "offset": "0x538",
+    "getters": []
+   }
+  },
+  {
+   "id": 55,
+   "name": "detector_enable_55",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1) read in early_boot_detector and orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 47,
+    "offset": "0x210",
+    "getters": [
+     "0x40c30c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 19,
+    "offset": "0x470",
+    "getters": [
+     "0x79b28c"
+    ]
+   }
+  },
+  {
+   "id": 56,
+   "name": "jailbreak_check_enable_56",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1; laserx/scrollx 0) read in jb_aggregator, early_boot_detector and orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 53,
+    "offset": "0x470",
+    "getters": [
+     "0x40ca2c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 9,
+    "offset": "0x520",
+    "getters": [
+     "0x79aca4"
+    ]
+   }
+  },
+  {
+   "id": 57,
+   "name": "exit_message_57",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Exit message used in early_boot_detector and orchestrator (event not resolved).",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 20,
+    "offset": "0x18",
+    "getters": [
+     "0x40c954"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 74,
+    "offset": "0x330",
+    "getters": [
+     "0x79b4ec"
+    ]
+   }
+  },
+  {
+   "id": 58,
+   "name": "list_58",
+   "type": "list<blob>",
+   "storage": "list, entries decrypted by getter",
+   "default": null,
+   "meaning": "List read by laserx 0x7e130.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 33,
+    "offset": "0x4b8",
+    "getters": [
+     "0x40b704",
+     "0x40b830"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 46,
+    "offset": "0x3b0",
+    "getters": [
+     "0x799ea0",
+     "0x79a01c"
+    ]
+   }
+  },
+  {
+   "id": 59,
+   "name": "hooking_check_enable",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1) gating the event-5 (hooking/ObjC-IMP) report; read with #69.",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 22,
+    "offset": "0x500",
+    "getters": [
+     "0x40c88c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 26,
+    "offset": "0x80",
+    "getters": [
+     "0x79b5c0"
+    ]
+   }
+  },
+  {
+   "id": 60,
+   "name": "boot_secret_60",
+   "type": "string",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": null,
+   "meaning": "64 printable characters, read lazily through helper 0x402ba8 (splits the value in halves) by boot_main.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 14,
+    "offset": "0x530",
+    "getters": [
+     "0x40d284"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 48,
+    "offset": "0x540",
+    "getters": [
+     "0x79b75c"
+    ]
+   }
+  },
+  {
+   "id": 61,
+   "name": "exit_message_template",
+   "type": "string",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": null,
+   "meaning": "Lazily decrypted string read by exit_message_builder.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 40,
+    "offset": "0x440",
+    "getters": [
+     "0x40be38"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 31,
+    "offset": "0x428",
+    "getters": [
+     "0x79a1c4"
+    ]
+   }
+  },
+  {
+   "id": 62,
+   "name": "lifecycle_flag_62",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy bool (default 0) read in lc_launched.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 71,
+    "offset": "0x378",
+    "getters": [
+     "0x40c96c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 27,
+    "offset": "0x378",
+    "getters": [
+     "0x79b504"
+    ]
+   }
+  },
+  {
+   "id": 63,
+   "name": "exit_message_emulator",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Exit message passed to report_fatal(8, msg) (event 8 = emulator).",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 62,
+    "offset": "0x288",
+    "getters": [
+     "0x40d02c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 49,
+    "offset": "0x178",
+    "getters": [
+     "0x79ac9c"
+    ]
+   }
+  },
+  {
+   "id": 64,
+   "name": "exit_message_64",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Exit message used in early_boot_detector only.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 7,
+    "offset": "0x1b8",
+    "getters": [
+     "0x40c4a4"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 43,
+    "offset": "0x160",
+    "getters": [
+     "0x79a36c"
+    ]
+   }
+  },
+  {
+   "id": 65,
+   "name": "int_65",
+   "type": "int32",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "600",
+   "meaning": "Lazy int32 (default 600; newstatex 12000); no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 46,
+    "offset": "0x428",
+    "getters": [
+     "0x40cde8"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 2,
+    "offset": "0x268",
+    "getters": [
+     "0x79a438"
+    ]
+   }
+  },
+  {
+   "id": 66,
+   "name": "screen_protection_flag_66",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy bool (default 0; mobileappx 1); lc_applyScreenProtection and 0xe5678 -> mask bit 0x2.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 16,
+    "offset": "0x258",
+    "getters": [
+     "0x40cf68"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 18,
+    "offset": "0x360",
+    "getters": [
+     "0x79b42c"
+    ]
+   }
+  },
+  {
+   "id": 67,
+   "name": "signature_policy_route1_off",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "App-signature acceptance (laserx 0x5e776c): when 1 the certificate-policy route (repackaging_cert_policy) is not tried.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 68,
+    "offset": "0x128",
+    "getters": [
+     "0x40c174"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 69,
+    "offset": "0x4f0",
+    "getters": [
+     "0x79a97c"
+    ]
+   }
+  },
+  {
+   "id": 68,
+   "name": "signature_policy_route2_off",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Same function: when 1 the second acceptance route (0x5e7580) is not tried.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 78,
+    "offset": "0x3c0",
+    "getters": [
+     "0x40bfd4"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 25,
+    "offset": "0xe0",
+    "getters": [
+     "0x79b36c"
+    ]
+   }
+  },
+  {
+   "id": 69,
+   "name": "exit_message_hooking",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Exit message passed to report_fatal(5, msg) (event 5 = hooking).",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 77,
+    "offset": "0x48",
+    "getters": [
+     "0x40bf04"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 51,
+    "offset": "0x60",
+    "getters": [
+     "0x79ac84"
+    ]
+   }
+  },
+  {
+   "id": 70,
+   "name": "lifecycle_flag_70",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1) read in lc_launched and orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 30,
+    "offset": "0x3d8",
+    "getters": [
+     "0x40c7b0"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 21,
+    "offset": "0x318",
+    "getters": [
+     "0x79b688"
+    ]
+   }
+  },
+  {
+   "id": 71,
+   "name": "allowed_signing_certificates",
+   "type": "list<string>",
+   "storage": "list, decrypted at load",
+   "default": null,
+   "meaning": "Base64 DER certificates; laserx 0x354cfc compares each with the app signing certificate.",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 28,
+    "offset": "0x3a8",
+    "getters": [
+     "0x40cc84",
+     "0x40cd70"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 20,
+    "offset": "0x458",
+    "getters": [
+     "0x79a688",
+     "0x79a790"
+    ]
+   }
+  },
+  {
+   "id": 72,
+   "name": "allowed_team_ids",
+   "type": "list<string>",
+   "storage": "list, decrypted at load",
+   "default": null,
+   "meaning": "Strings compared with the CodeDirectory teamID (version >= 0x20200, teamOffset at +48) in laserx 0x5e7ef8.",
+   "confidence": "V",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 9,
+    "offset": "0x2f0",
+    "getters": [
+     "0x40b8f0",
+     "0x40b9dc"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 10,
+    "offset": "0xb0",
+    "getters": [
+     "0x79afd0",
+     "0x79b0d0"
+    ]
+   }
+  },
+  {
+   "id": 73,
+   "name": "detector_enable_73",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "1",
+   "meaning": "Lazy bool (default 1) read in early_boot_detector and orchestrator.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 13,
+    "offset": "0x240",
+    "getters": [
+     "0x40c6e8"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 40,
+    "offset": "0x48",
+    "getters": [
+     "0x79a4fc"
+    ]
+   }
+  },
+  {
+   "id": 74,
+   "name": "parsed_74",
+   "type": "parsed",
+   "storage": "decrypted+parsed at load",
+   "default": null,
+   "meaning": "Structured value; no reader resolved.",
+   "confidence": "U",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 60,
+    "offset": "0x340",
+    "getters": [
+     "0x40d024"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 13,
+    "offset": "0x4b8",
+    "getters": [
+     "0x79b354"
+    ]
+   }
+  },
+  {
+   "id": 75,
+   "name": "early_boot_flag_75",
+   "type": "bool",
+   "storage": "encrypted-at-rest, decrypted by getter",
+   "default": "0",
+   "meaning": "Lazy bool (default 0) read in early_boot_detector only.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 12,
+    "offset": "0x2a8",
+    "getters": [
+     "0x40bf0c"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 59,
+    "offset": "0xc8",
+    "getters": [
+     "0x79a5c8"
+    ]
+   }
+  },
+  {
+   "id": 76,
+   "name": "exit_message_76",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Exit message used in orchestrator only.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 0,
+    "offset": "0x458",
+    "getters": [
+     "0x40bfcc"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 55,
+    "offset": "0x130",
+    "getters": [
+     "0x79a294"
+    ]
+   }
+  },
+  {
+   "id": 77,
+   "name": "exit_message_77",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "Exit message used in early_boot_detector and orchestrator (event not resolved); mobileappx position 75.",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 65,
+    "offset": "0x3f8",
+    "getters": [
+     "0x40c964"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 62,
+    "offset": "0x390",
+    "getters": [
+     "0x79a5c0"
+    ]
+   }
+  },
+  {
+   "id": 78,
+   "name": "screen_protection_image",
+   "type": "string",
+   "storage": "decrypted at load",
+   "default": null,
+   "meaning": "String read by the screen-protection overlay setup (used when #34 < 1).",
+   "confidence": "I",
+   "type_consistent_in": 5,
+   "laserx": {
+    "handler_case": 38,
+    "offset": "0x488",
+    "getters": [
+     "0x40b6fc"
+    ]
+   },
+   "newstatex": {
+    "handler_case": 17,
+    "offset": "0x118",
+    "getters": [
+     "0x79afc0"
+    ]
+   }
+  }
+ ],
+ "alignments": {
+  "76": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7,
+   "8": 8,
+   "9": 9,
+   "10": 10,
+   "11": 11,
+   "12": 12,
+   "13": 14,
+   "14": 15,
+   "15": 16,
+   "16": 17,
+   "17": 18,
+   "18": 19,
+   "19": 20,
+   "20": 21,
+   "21": 22,
+   "22": 23,
+   "23": 25,
+   "24": 26,
+   "25": 27,
+   "26": 28,
+   "27": 29,
+   "28": 31,
+   "29": 32,
+   "30": 33,
+   "31": 35,
+   "32": 36,
+   "33": 37,
+   "34": 38,
+   "35": 39,
+   "36": 40,
+   "37": 41,
+   "38": 42,
+   "39": 43,
+   "40": 44,
+   "41": 45,
+   "42": 46,
+   "43": 47,
+   "44": 48,
+   "45": null,
+   "46": 49,
+   "47": 50,
+   "48": 51,
+   "49": 52,
+   "50": 53,
+   "51": 54,
+   "52": 55,
+   "53": 56,
+   "54": 57,
+   "55": 58,
+   "56": 59,
+   "57": 60,
+   "58": 61,
+   "59": 63,
+   "60": 64,
+   "61": 65,
+   "62": 66,
+   "63": null,
+   "64": 67,
+   "65": 68,
+   "66": null,
+   "67": 69,
+   "68": 70,
+   "69": 71,
+   "70": 72,
+   "71": 73,
+   "72": 75,
+   "73": 76,
+   "75": 77
+  }
+ },
+ "extra": {
+  "76": {
+   "74": {
+    "name": "exit_message_vpn",
+    "type": "string",
+    "default": null,
+    "confidence": "I",
+    "meaning": "mobileappx only: string read by the VPN detector (Dd_vpn) and passed to report_fatal(11, msg) (event 11 = VPN)."
+   }
+  }
+ }
+}

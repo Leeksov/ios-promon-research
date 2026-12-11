@@ -1,0 +1,2250 @@
+{
+ "groups": [
+  {
+   "kind": "internal",
+   "first_slot": "0x984ee0",
+   "count": 69,
+   "K": "0xab676042843bc1b0"
+  },
+  {
+   "kind": "import",
+   "first_slot": "0x985520",
+   "count": 172,
+   "K": "0x15fcde38aa00e4b2"
+  },
+  {
+   "kind": "by_name",
+   "first_slot": "0x985b60",
+   "count": 29,
+   "K": null
+  }
+ ],
+ "stubs": {
+  "0x8ac424": {
+   "kind": "import",
+   "got": "0x944000",
+   "symbol": "_CFBundleGetInfoDictionary",
+   "slot": "0x985768",
+   "name": "_CFBundleGetInfoDictionary"
+  },
+  "0x8ac430": {
+   "kind": "import",
+   "got": "0x944008",
+   "symbol": "_CFBundleGetMainBundle",
+   "slot": "0x985868",
+   "name": "_CFBundleGetMainBundle"
+  },
+  "0x8ac43c": {
+   "kind": "import",
+   "got": "0x944010",
+   "symbol": "_CFBundleGetValueForInfoDictionaryKey",
+   "slot": "0x9858b0",
+   "name": "_CFBundleGetValueForInfoDictionaryKey"
+  },
+  "0x8ac448": {
+   "kind": "import",
+   "got": "0x944018",
+   "symbol": "_CFDataCreate",
+   "slot": "0x985710",
+   "name": "_CFDataCreate"
+  },
+  "0x8ac454": {
+   "kind": "import",
+   "got": "0x944020",
+   "symbol": "_CFDataGetBytePtr",
+   "slot": "0x985620",
+   "name": "_CFDataGetBytePtr"
+  },
+  "0x8ac460": {
+   "kind": "import",
+   "got": "0x944028",
+   "symbol": "_CFDataGetLength",
+   "slot": "0x9859a8",
+   "name": "_CFDataGetLength"
+  },
+  "0x8ac46c": {
+   "kind": "import",
+   "got": "0x944030",
+   "symbol": "_CFDictionaryAddValue",
+   "slot": "0x985920",
+   "name": "_CFDictionaryAddValue"
+  },
+  "0x8ac478": {
+   "kind": "import",
+   "got": "0x944038",
+   "symbol": "_CFDictionaryContainsKey",
+   "slot": "0x9855c8",
+   "name": "_CFDictionaryContainsKey"
+  },
+  "0x8ac484": {
+   "kind": "import",
+   "got": "0x944040",
+   "symbol": "_CFDictionaryCreateMutable",
+   "slot": "0x9856c8",
+   "name": "_CFDictionaryCreateMutable"
+  },
+  "0x8ac490": {
+   "kind": "import",
+   "got": "0x944048",
+   "symbol": "_CFRelease",
+   "slot": "0x985a70",
+   "name": "_CFRelease"
+  },
+  "0x8ac49c": {
+   "kind": "import",
+   "got": "0x944050",
+   "symbol": "_CFStringCreateWithCString",
+   "slot": "0x9858f8",
+   "name": "_CFStringCreateWithCString"
+  },
+  "0x8ac4a8": {
+   "kind": "import",
+   "got": "0x944058",
+   "symbol": "_CFStringGetCString",
+   "slot": "0x985790",
+   "name": "_CFStringGetCString"
+  },
+  "0x8ac4b4": {
+   "kind": "import",
+   "got": "0x944060",
+   "symbol": "_CFStringGetLength",
+   "slot": "0x985698",
+   "name": "_CFStringGetLength"
+  },
+  "0x8ac4c0": {
+   "kind": "import",
+   "got": "0x944068",
+   "symbol": "_CFStringGetMaximumSizeForEncoding",
+   "slot": "0x9858d0",
+   "name": "_CFStringGetMaximumSizeForEncoding"
+  },
+  "0x8ac4cc": {
+   "kind": "import",
+   "got": "0x944070",
+   "symbol": "_NSClassFromString",
+   "slot": "0x9855b8",
+   "name": "_NSClassFromString"
+  },
+  "0x8ac5d4": {
+   "kind": "internal",
+   "target": "0x770180",
+   "slot": "0x984fb0",
+   "name_after": "___maskrune_l",
+   "name_before": "___memmove_chk",
+   "name_candidates_count": 6,
+   "name_candidates": [
+    "___match_D2A",
+    "___math_errhandling",
+    "___mb_cur_max",
+    "___mb_sb_limit",
+    "___memccpy_chk",
+    "___memcpy_chk"
+   ],
+   "name": "internal_770180"
+  },
+  "0x8ac5e0": {
+   "kind": "import",
+   "got": "0x944160",
+   "symbol": "___memmove_chk",
+   "slot": "0x9857e0",
+   "name": "___memmove_chk"
+  },
+  "0x8ac5ec": {
+   "kind": "internal",
+   "target": "0x7701d0",
+   "slot": "0x985080",
+   "name_after": "___memmove_chk",
+   "name_before": "___stack_chk_fail",
+   "name_candidates_count": 204,
+   "name": "internal_7701d0"
+  },
+  "0x8ac5f8": {
+   "kind": "internal",
+   "target": "0x74582c",
+   "syscalls": [
+    "shared_region_check_np"
+   ],
+   "name": "sys_shared_region_check_np",
+   "slot": "0x984ef8",
+   "name_after": "___memmove_chk",
+   "name_before": "___stack_chk_fail",
+   "name_candidates_count": 204
+  },
+  "0x8ac610": {
+   "kind": "import",
+   "got": "0x944198",
+   "symbol": "___strlcat_chk",
+   "slot": "0x985968",
+   "name": "___strlcat_chk"
+  },
+  "0x8ac61c": {
+   "kind": "import",
+   "got": "0x9441a0",
+   "symbol": "___strlcpy_chk",
+   "slot": "0x985640",
+   "name": "___strlcpy_chk"
+  },
+  "0x8ac634": {
+   "kind": "by_name",
+   "symbol": "__dyld_get_image_header",
+   "library": "/usr/lib/system/libdyld.dylib",
+   "slot": "0x985bf8",
+   "name": "__dyld_get_image_header"
+  },
+  "0x8ac640": {
+   "kind": "by_name",
+   "symbol": "__dyld_get_image_name",
+   "library": "/usr/lib/system/libdyld.dylib",
+   "slot": "0x985be8",
+   "name": "__dyld_get_image_name"
+  },
+  "0x8ac64c": {
+   "kind": "by_name",
+   "symbol": "__dyld_get_image_vmaddr_slide",
+   "library": "/usr/lib/system/libdyld.dylib",
+   "slot": "0x985c00",
+   "name": "__dyld_get_image_vmaddr_slide"
+  },
+  "0x8ac658": {
+   "kind": "by_name",
+   "symbol": "__dyld_image_count",
+   "library": "/usr/lib/system/libdyld.dylib",
+   "slot": "0x985ba8",
+   "name": "__dyld_image_count"
+  },
+  "0x8ac664": {
+   "kind": "by_name",
+   "symbol": "__dyld_register_func_for_add_image",
+   "library": "/usr/lib/system/libdyld.dylib",
+   "slot": "0x985bc8",
+   "name": "__dyld_register_func_for_add_image"
+  },
+  "0x8ac670": {
+   "kind": "internal",
+   "target": "0x1d9584",
+   "syscalls": [
+    "exit"
+   ],
+   "slot": "0x9850c8",
+   "name_after": "__dyld_register_func_for_add_image",
+   "name_before": "__os_signpost_emit_with_name_impl",
+   "name_candidates_count": 241,
+   "name": "internal_1d9584"
+  },
+  "0x8ac67c": {
+   "kind": "import",
+   "got": "0x9441e8",
+   "symbol": "__os_signpost_emit_with_name_impl",
+   "slot": "0x985690",
+   "name": "__os_signpost_emit_with_name_impl"
+  },
+  "0x8ac694": {
+   "kind": "import",
+   "got": "0x944200",
+   "symbol": "_accept",
+   "slot": "0x985980",
+   "name": "_accept"
+  },
+  "0x8ac6a0": {
+   "kind": "internal",
+   "target": "0x7fba84",
+   "syscalls": [
+    "access"
+   ],
+   "name": "sys_access",
+   "slot": "0x984ff8",
+   "name_after": "_accept",
+   "name_before": "_aligned_alloc",
+   "name_candidates_count": 81
+  },
+  "0x8ac6ac": {
+   "kind": "import",
+   "got": "0x944210",
+   "symbol": "_aligned_alloc",
+   "slot": "0x985990",
+   "name": "_aligned_alloc"
+  },
+  "0x8ac6b8": {
+   "kind": "import",
+   "got": "0x944218",
+   "symbol": "_arc4random_buf",
+   "slot": "0x985978",
+   "name": "_arc4random_buf"
+  },
+  "0x8ac6d0": {
+   "kind": "internal",
+   "target": "0x7b1080",
+   "slot": "0x984fb8",
+   "name_after": "_arc4random_uniform",
+   "name_before": "_atexit",
+   "name_candidates_count": 22,
+   "name": "internal_7b1080"
+  },
+  "0x8ac6dc": {
+   "kind": "internal",
+   "target": "0x7c65a8",
+   "slot": "0x984fd8",
+   "name_after": "_arc4random_uniform",
+   "name_before": "_atexit",
+   "name_candidates_count": 22,
+   "name": "internal_7c65a8"
+  },
+  "0x8ac6e8": {
+   "kind": "import",
+   "got": "0x944238",
+   "symbol": "_atexit",
+   "slot": "0x985750",
+   "name": "_atexit"
+  },
+  "0x8ac6f4": {
+   "kind": "import",
+   "got": "0x944240",
+   "symbol": "_atof",
+   "slot": "0x985730",
+   "name": "_atof"
+  },
+  "0x8ac700": {
+   "kind": "import",
+   "got": "0x944248",
+   "symbol": "_atoi",
+   "slot": "0x985670",
+   "name": "_atoi"
+  },
+  "0x8ac70c": {
+   "kind": "import",
+   "got": "0x944250",
+   "symbol": "_atoll",
+   "slot": "0x985998",
+   "name": "_atoll"
+  },
+  "0x8ac718": {
+   "kind": "import",
+   "got": "0x944258",
+   "symbol": "_bind",
+   "slot": "0x985530",
+   "name": "_bind"
+  },
+  "0x8ac73c": {
+   "kind": "internal",
+   "target": "0x42d250",
+   "slot": "0x984f60",
+   "name_after": "_bzero",
+   "name_before": "_catclose",
+   "name_candidates_count": 57,
+   "name": "internal_42d250"
+  },
+  "0x8ac778": {
+   "kind": "import",
+   "got": "0x944298",
+   "symbol": "_class_addMethod",
+   "slot": "0x985a58",
+   "name": "_class_addMethod"
+  },
+  "0x8ac784": {
+   "kind": "import",
+   "got": "0x9442a0",
+   "symbol": "_class_addProtocol",
+   "slot": "0x985758",
+   "name": "_class_addProtocol"
+  },
+  "0x8ac790": {
+   "kind": "import",
+   "got": "0x9442a8",
+   "symbol": "_class_copyMethodList",
+   "slot": "0x985570",
+   "name": "_class_copyMethodList"
+  },
+  "0x8ac79c": {
+   "kind": "by_name",
+   "symbol": "_class_getClassMethod",
+   "library": "/usr/lib/libobjc.A.dylib",
+   "slot": "0x985b88",
+   "name": "_class_getClassMethod"
+  },
+  "0x8ac7a8": {
+   "kind": "by_name",
+   "symbol": "_class_getInstanceMethod",
+   "library": "/usr/lib/libobjc.A.dylib",
+   "slot": "0x985bb8",
+   "name": "_class_getInstanceMethod"
+  },
+  "0x8ac7b4": {
+   "kind": "import",
+   "got": "0x9442c0",
+   "symbol": "_class_getName",
+   "slot": "0x985848",
+   "name": "_class_getName"
+  },
+  "0x8ac7c0": {
+   "kind": "import",
+   "got": "0x9442c8",
+   "symbol": "_class_respondsToSelector",
+   "slot": "0x985a48",
+   "name": "_class_respondsToSelector"
+  },
+  "0x8ac7cc": {
+   "kind": "internal",
+   "target": "0x8839cc",
+   "slot": "0x985018",
+   "name_after": "_class_respondsToSelector",
+   "name_before": "_clock_gettime",
+   "name_candidates_count": 24,
+   "name": "internal_8839cc"
+  },
+  "0x8ac7d8": {
+   "kind": "import",
+   "got": "0x9442d8",
+   "symbol": "_clock_gettime",
+   "slot": "0x9856b8",
+   "name": "_clock_gettime"
+  },
+  "0x8ac7e4": {
+   "kind": "internal",
+   "target": "0x1d304c",
+   "syscalls": [
+    "close"
+   ],
+   "name": "sys_close",
+   "slot": "0x9850d8",
+   "name_after": "_clock_gettime",
+   "name_before": "_closedir",
+   "name_candidates_count": 17
+  },
+  "0x8ac7f0": {
+   "kind": "import",
+   "got": "0x9442e8",
+   "symbol": "_closedir",
+   "slot": "0x985678",
+   "name": "_closedir"
+  },
+  "0x8ac7fc": {
+   "kind": "import",
+   "got": "0x9442f0",
+   "symbol": "_closelog",
+   "slot": "0x985a60",
+   "name": "_closelog"
+  },
+  "0x8ac808": {
+   "kind": "import",
+   "got": "0x9442f8",
+   "symbol": "_connect",
+   "slot": "0x9856b0",
+   "name": "_connect"
+  },
+  "0x8ac814": {
+   "kind": "import",
+   "got": "0x944300",
+   "symbol": "_copyfile_state_alloc",
+   "slot": "0x985760",
+   "name": "_copyfile_state_alloc"
+  },
+  "0x8ac820": {
+   "kind": "import",
+   "got": "0x944308",
+   "symbol": "_copyfile_state_free",
+   "slot": "0x9855e0",
+   "name": "_copyfile_state_free"
+  },
+  "0x8ac82c": {
+   "kind": "import",
+   "got": "0x944310",
+   "symbol": "_dispatch_after",
+   "slot": "0x9855f0",
+   "name": "_dispatch_after"
+  },
+  "0x8ac838": {
+   "kind": "import",
+   "got": "0x944318",
+   "symbol": "_dispatch_async",
+   "slot": "0x985a30",
+   "name": "_dispatch_async"
+  },
+  "0x8ac844": {
+   "kind": "import",
+   "got": "0x944320",
+   "symbol": "_dispatch_get_global_queue",
+   "slot": "0x985788",
+   "name": "_dispatch_get_global_queue"
+  },
+  "0x8ac850": {
+   "kind": "import",
+   "got": "0x944328",
+   "symbol": "_dispatch_once",
+   "slot": "0x985648",
+   "name": "_dispatch_once"
+  },
+  "0x8ac85c": {
+   "kind": "import",
+   "got": "0x944330",
+   "symbol": "_dispatch_time",
+   "slot": "0x9859a0",
+   "name": "_dispatch_time"
+  },
+  "0x8ac868": {
+   "kind": "by_name",
+   "symbol": "_dladdr",
+   "library": "/usr/lib/system/libdyld.dylib",
+   "slot": "0x985c20",
+   "name": "_dladdr"
+  },
+  "0x8ac874": {
+   "kind": "by_name",
+   "symbol": "_dlopen",
+   "library": "/usr/lib/system/libdyld.dylib",
+   "slot": "0x985b68",
+   "name": "_dlopen"
+  },
+  "0x8ac880": {
+   "kind": "import",
+   "got": "0x944348",
+   "symbol": "_dlsym",
+   "slot": "0x9859f0",
+   "name": "_dlsym"
+  },
+  "0x8ac88c": {
+   "kind": "import",
+   "got": "0x944350",
+   "symbol": "_exit",
+   "slot": "0x9857d8",
+   "name": "_exit"
+  },
+  "0x8ac898": {
+   "kind": "import",
+   "got": "0x944358",
+   "symbol": "_fchmod",
+   "slot": "0x9857f0",
+   "name": "_fchmod"
+  },
+  "0x8ac8a4": {
+   "kind": "import",
+   "got": "0x944360",
+   "symbol": "_fchmodat",
+   "slot": "0x985a50",
+   "name": "_fchmodat"
+  },
+  "0x8ac8b0": {
+   "kind": "import",
+   "got": "0x944368",
+   "symbol": "_fclose",
+   "slot": "0x985578",
+   "name": "_fclose"
+  },
+  "0x8ac8bc": {
+   "kind": "import",
+   "got": "0x944370",
+   "symbol": "_fcntl",
+   "slot": "0x9855a0",
+   "name": "_fcntl"
+  },
+  "0x8ac8c8": {
+   "kind": "import",
+   "got": "0x944378",
+   "symbol": "_fcopyfile",
+   "slot": "0x9857a8",
+   "name": "_fcopyfile"
+  },
+  "0x8ac8d4": {
+   "kind": "import",
+   "got": "0x944380",
+   "symbol": "_fdopen",
+   "slot": "0x9858c0",
+   "name": "_fdopen"
+  },
+  "0x8ac8e0": {
+   "kind": "import",
+   "got": "0x944388",
+   "symbol": "_feof",
+   "slot": "0x985740",
+   "name": "_feof"
+  },
+  "0x8ac8ec": {
+   "kind": "import",
+   "got": "0x944390",
+   "symbol": "_ferror",
+   "slot": "0x985610",
+   "name": "_ferror"
+  },
+  "0x8ac8f8": {
+   "kind": "import",
+   "got": "0x944398",
+   "symbol": "_fflush",
+   "slot": "0x9856c0",
+   "name": "_fflush"
+  },
+  "0x8ac904": {
+   "kind": "import",
+   "got": "0x9443a0",
+   "symbol": "_fgets",
+   "slot": "0x9859c8",
+   "name": "_fgets"
+  },
+  "0x8ac910": {
+   "kind": "import",
+   "got": "0x9443a8",
+   "symbol": "_fileno",
+   "slot": "0x985858",
+   "name": "_fileno"
+  },
+  "0x8ac91c": {
+   "kind": "import",
+   "got": "0x9443b0",
+   "symbol": "_fmod",
+   "slot": "0x985870",
+   "name": "_fmod"
+  },
+  "0x8ac928": {
+   "kind": "import",
+   "got": "0x9443b8",
+   "symbol": "_fopen",
+   "slot": "0x985748",
+   "name": "_fopen"
+  },
+  "0x8ac934": {
+   "kind": "import",
+   "got": "0x9443c0",
+   "symbol": "_fprintf",
+   "slot": "0x9859b0",
+   "name": "_fprintf"
+  },
+  "0x8ac940": {
+   "kind": "import",
+   "got": "0x9443c8",
+   "symbol": "_fputc",
+   "slot": "0x9857c0",
+   "name": "_fputc"
+  },
+  "0x8ac94c": {
+   "kind": "import",
+   "got": "0x9443d0",
+   "symbol": "_fputs",
+   "slot": "0x985948",
+   "name": "_fputs"
+  },
+  "0x8ac958": {
+   "kind": "import",
+   "got": "0x9443d8",
+   "symbol": "_fread",
+   "slot": "0x985528",
+   "name": "_fread"
+  },
+  "0x8ac964": {
+   "kind": "import",
+   "got": "0x9443e0",
+   "symbol": "_free",
+   "slot": "0x985590",
+   "name": "_free"
+  },
+  "0x8ac970": {
+   "kind": "import",
+   "got": "0x9443e8",
+   "symbol": "_freeaddrinfo",
+   "slot": "0x985860",
+   "name": "_freeaddrinfo"
+  },
+  "0x8ac988": {
+   "kind": "import",
+   "got": "0x9443f8",
+   "symbol": "_fseek",
+   "slot": "0x985a08",
+   "name": "_fseek"
+  },
+  "0x8ac994": {
+   "kind": "import",
+   "got": "0x944400",
+   "symbol": "_fseeko",
+   "slot": "0x985a40",
+   "name": "_fseeko"
+  },
+  "0x8ac9a0": {
+   "kind": "internal",
+   "target": "0x23fd68",
+   "syscalls": [
+    "fstat"
+   ],
+   "name": "sys_fstat",
+   "slot": "0x984f10",
+   "name_after": "_fseeko",
+   "name_before": "_ftell",
+   "name_candidates_count": 16
+  },
+  "0x8ac9ac": {
+   "kind": "import",
+   "got": "0x944410",
+   "symbol": "_ftell",
+   "slot": "0x9856f8",
+   "name": "_ftell"
+  },
+  "0x8ac9b8": {
+   "kind": "import",
+   "got": "0x944418",
+   "symbol": "_ftello",
+   "slot": "0x985a38",
+   "name": "_ftello"
+  },
+  "0x8ac9d0": {
+   "kind": "import",
+   "got": "0x944428",
+   "symbol": "_fwrite",
+   "slot": "0x985800",
+   "name": "_fwrite"
+  },
+  "0x8ac9dc": {
+   "kind": "import",
+   "got": "0x944430",
+   "symbol": "_gai_strerror",
+   "slot": "0x985a20",
+   "name": "_gai_strerror"
+  },
+  "0x8ac9f4": {
+   "kind": "internal",
+   "target": "0x883894",
+   "slot": "0x9850a8",
+   "name_after": "_getaddrinfo",
+   "name_before": "_getenv",
+   "name_candidates_count": 28,
+   "name": "internal_883894"
+  },
+  "0x8aca00": {
+   "kind": "import",
+   "got": "0x944448",
+   "symbol": "_getenv",
+   "slot": "0x9859e0",
+   "name": "_getenv"
+  },
+  "0x8aca0c": {
+   "kind": "internal",
+   "target": "0x49e060",
+   "syscalls": [
+    "getfsstat"
+   ],
+   "name": "sys_getfsstat",
+   "slot": "0x984f98",
+   "name_after": "_getenv",
+   "name_before": "_gethostbyname",
+   "name_candidates_count": 24
+  },
+  "0x8aca24": {
+   "kind": "import",
+   "got": "0x944460",
+   "symbol": "_getnameinfo",
+   "slot": "0x985558",
+   "name": "_getnameinfo"
+  },
+  "0x8aca30": {
+   "kind": "internal",
+   "target": "0x33b740",
+   "slot": "0x984f80",
+   "name_after": "_getnameinfo",
+   "name_before": "_getprogname",
+   "name_candidates_count": 20,
+   "name": "internal_33b740"
+  },
+  "0x8aca3c": {
+   "kind": "internal",
+   "target": "0x7cfac0",
+   "syscalls": [
+    "getpid"
+   ],
+   "name": "sys_getpid",
+   "slot": "0x984fa0",
+   "name_after": "_getnameinfo",
+   "name_before": "_getprogname",
+   "name_candidates_count": 20
+  },
+  "0x8aca48": {
+   "kind": "internal",
+   "target": "0x7cd4ac",
+   "syscalls": [
+    "getppid"
+   ],
+   "name": "sys_getppid",
+   "slot": "0x984f90",
+   "name_after": "_getnameinfo",
+   "name_before": "_getprogname",
+   "name_candidates_count": 20
+  },
+  "0x8aca54": {
+   "kind": "import",
+   "got": "0x944480",
+   "symbol": "_getprogname",
+   "slot": "0x9855d0",
+   "name": "_getprogname"
+  },
+  "0x8aca6c": {
+   "kind": "internal",
+   "target": "0x84e6bc",
+   "syscalls": [
+    "gettimeofday"
+   ],
+   "name": "sys_gettimeofday",
+   "slot": "0x984ef0",
+   "name_after": "_getsockopt",
+   "name_before": "_gmtime",
+   "name_candidates_count": 23
+  },
+  "0x8aca78": {
+   "kind": "internal",
+   "target": "0x33b380",
+   "syscalls": [
+    "getuid"
+   ],
+   "name": "sys_getuid",
+   "slot": "0x9850e0",
+   "name_after": "_getsockopt",
+   "name_before": "_gmtime",
+   "name_candidates_count": 23
+  },
+  "0x8aca9c": {
+   "kind": "by_name",
+   "symbol": "_inet_pton",
+   "library": "/usr/lib/system/libsystem_c.dylib",
+   "slot": "0x985c38",
+   "name": "_inet_pton"
+  },
+  "0x8acaa8": {
+   "kind": "import",
+   "got": "0x9444b8",
+   "symbol": "_inflate",
+   "slot": "0x985708",
+   "name": "_inflate"
+  },
+  "0x8acab4": {
+   "kind": "import",
+   "got": "0x9444c0",
+   "symbol": "_inflateEnd",
+   "slot": "0x985600",
+   "name": "_inflateEnd"
+  },
+  "0x8acac0": {
+   "kind": "import",
+   "got": "0x9444c8",
+   "symbol": "_inflateInit2_",
+   "slot": "0x985830",
+   "name": "_inflateInit2_"
+  },
+  "0x8acacc": {
+   "kind": "internal",
+   "target": "0x312550",
+   "slot": "0x985038",
+   "name_after": "_inflateInit2_",
+   "name_before": "_kevent",
+   "name_candidates_count": 132,
+   "name": "internal_312550"
+  },
+  "0x8acae4": {
+   "kind": "internal",
+   "target": "0x3da840",
+   "syscalls": [
+    "kill"
+   ],
+   "name": "sys_kill",
+   "slot": "0x984f40",
+   "name_after": "_kevent",
+   "name_before": "_kqueue",
+   "name_candidates_count": 19
+  },
+  "0x8acb08": {
+   "kind": "import",
+   "got": "0x944520",
+   "symbol": "_link",
+   "slot": "0x985728",
+   "name": "_link"
+  },
+  "0x8acb14": {
+   "kind": "import",
+   "got": "0x944528",
+   "symbol": "_listen",
+   "slot": "0x985630",
+   "name": "_listen"
+  },
+  "0x8acb38": {
+   "kind": "internal",
+   "target": "0x7cd0ec",
+   "syscalls": [
+    "lseek",
+    "getppid"
+   ],
+   "slot": "0x985070",
+   "name_after": "_localtime",
+   "name_before": "_lstat",
+   "name_candidates_count": 39,
+   "name": "internal_7cd0ec"
+  },
+  "0x8acb44": {
+   "kind": "by_name",
+   "symbol": "_lstat",
+   "library": "/usr/lib/system/libsystem_kernel.dylib",
+   "slot": "0x985ba0",
+   "name": "_lstat"
+  },
+  "0x8acb50": {
+   "kind": "import",
+   "got": "0x944550",
+   "symbol": "_mach_port_destroy",
+   "slot": "0x985878",
+   "name": "_mach_port_destroy"
+  },
+  "0x8acb5c": {
+   "kind": "internal",
+   "target": "0x3d2364",
+   "slot": "0x985078",
+   "name_after": "_mach_port_destroy",
+   "name_before": "_malloc",
+   "name_candidates_count": 95,
+   "name": "internal_3d2364"
+  },
+  "0x8acb68": {
+   "kind": "internal",
+   "target": "0x4032a0",
+   "syscalls": [
+    "thread_self_trap"
+   ],
+   "name": "sys_thread_self_trap",
+   "slot": "0x985030",
+   "name_after": "_mach_port_destroy",
+   "name_before": "_malloc",
+   "name_candidates_count": 95
+  },
+  "0x8acb74": {
+   "kind": "import",
+   "got": "0x944570",
+   "symbol": "_malloc",
+   "slot": "0x985718",
+   "name": "_malloc"
+  },
+  "0x8acbbc": {
+   "kind": "internal",
+   "target": "0x4eebb8",
+   "slot": "0x985098",
+   "name_after": "_mbtowc_l",
+   "name_before": "_memmove",
+   "name_candidates_count": 3,
+   "name_candidates": [
+    "_memdup2_np",
+    "_memdup_np",
+    "_memmem"
+   ],
+   "name": "internal_4eebb8"
+  },
+  "0x8acbc8": {
+   "kind": "internal",
+   "target": "0x84c074",
+   "slot": "0x9850b8",
+   "name_after": "_mbtowc_l",
+   "name_before": "_memmove",
+   "name_candidates_count": 3,
+   "name_candidates": [
+    "_memdup2_np",
+    "_memdup_np",
+    "_memmem"
+   ],
+   "name": "internal_84c074"
+  },
+  "0x8acbd4": {
+   "kind": "internal",
+   "target": "0x33b318",
+   "slot": "0x985020",
+   "name_after": "_mbtowc_l",
+   "name_before": "_memmove",
+   "name_candidates_count": 3,
+   "name_candidates": [
+    "_memdup2_np",
+    "_memdup_np",
+    "_memmem"
+   ],
+   "name": "internal_33b318"
+  },
+  "0x8acbe0": {
+   "kind": "import",
+   "got": "0x9445b8",
+   "symbol": "_memmove",
+   "slot": "0x985798",
+   "name": "_memmove"
+  },
+  "0x8acbec": {
+   "kind": "internal",
+   "target": "0x4a5010",
+   "slot": "0x985068",
+   "name_after": "_memmove",
+   "name_before": "_method_exchangeImplementations",
+   "name_candidates_count": 7,
+   "name_candidates": [
+    "_memorystatus_control",
+    "_memorystatus_get_level",
+    "_memset_s",
+    "_mergesort",
+    "_mergesort_b",
+    "_method_copyArgumentType",
+    "_method_copyReturnType"
+   ],
+   "name": "internal_4a5010"
+  },
+  "0x8acbf8": {
+   "kind": "import",
+   "got": "0x9445c8",
+   "symbol": "_method_exchangeImplementations",
+   "slot": "0x985818",
+   "name": "_method_exchangeImplementations"
+  },
+  "0x8acc04": {
+   "kind": "import",
+   "got": "0x9445d0",
+   "symbol": "_method_getImplementation",
+   "slot": "0x985700",
+   "name": "_method_getImplementation"
+  },
+  "0x8acc10": {
+   "kind": "import",
+   "got": "0x9445d8",
+   "symbol": "_method_getName",
+   "slot": "0x985930",
+   "name": "_method_getName"
+  },
+  "0x8acc1c": {
+   "kind": "internal",
+   "target": "0x3f32dc",
+   "syscalls": [
+    "mkdir"
+   ],
+   "name": "sys_mkdir",
+   "slot": "0x9850b0",
+   "name_after": "_method_getName",
+   "name_before": "_mkstemp",
+   "name_candidates_count": 35
+  },
+  "0x8acc28": {
+   "kind": "import",
+   "got": "0x9445e8",
+   "symbol": "_mkstemp",
+   "slot": "0x985738",
+   "name": "_mkstemp"
+  },
+  "0x8acc34": {
+   "kind": "import",
+   "got": "0x9445f0",
+   "symbol": "_mktime",
+   "slot": "0x985778",
+   "name": "_mktime"
+  },
+  "0x8acc40": {
+   "kind": "internal",
+   "target": "0x39e014",
+   "slot": "0x985050",
+   "name_after": "_mktime",
+   "name_before": "_modf",
+   "name_candidates_count": 3,
+   "name_candidates": [
+    "_mlock",
+    "_mlockall",
+    "_mmap"
+   ],
+   "name": "internal_39e014"
+  },
+  "0x8acc58": {
+   "kind": "internal",
+   "target": "0x280368",
+   "syscalls": [
+    "mprotect"
+   ],
+   "name": "sys_mprotect",
+   "slot": "0x985000",
+   "name_after": "_modf",
+   "name_before": "_newlocale",
+   "name_candidates_count": 148
+  },
+  "0x8acc64": {
+   "kind": "internal",
+   "target": "0x7d3fb0",
+   "syscalls": [
+    "munmap"
+   ],
+   "name": "sys_munmap",
+   "slot": "0x9850e8",
+   "name_after": "_modf",
+   "name_before": "_newlocale",
+   "name_candidates_count": 148
+  },
+  "0x8acc70": {
+   "kind": "internal",
+   "target": "0x630dbc",
+   "slot": "0x984f58",
+   "name_after": "_modf",
+   "name_before": "_newlocale",
+   "name_candidates_count": 148,
+   "name": "internal_630dbc"
+  },
+  "0x8acc88": {
+   "kind": "import",
+   "got": "0x944628",
+   "symbol": "_objc_alloc_init",
+   "slot": "0x9859d0",
+   "name": "_objc_alloc_init"
+  },
+  "0x8acc94": {
+   "kind": "import",
+   "got": "0x944630",
+   "symbol": "_objc_allocateClassPair",
+   "slot": "0x985688",
+   "name": "_objc_allocateClassPair"
+  },
+  "0x8acca0": {
+   "kind": "import",
+   "got": "0x944638",
+   "symbol": "_objc_getClass",
+   "slot": "0x985538",
+   "name": "_objc_getClass"
+  },
+  "0x8accac": {
+   "kind": "import",
+   "got": "0x944640",
+   "symbol": "_objc_getMetaClass",
+   "slot": "0x985a28",
+   "name": "_objc_getMetaClass"
+  },
+  "0x8accb8": {
+   "kind": "import",
+   "got": "0x944648",
+   "symbol": "_objc_getProperty",
+   "slot": "0x9859c0",
+   "name": "_objc_getProperty"
+  },
+  "0x8accc4": {
+   "kind": "import",
+   "got": "0x944650",
+   "symbol": "_objc_getProtocol",
+   "slot": "0x9858e8",
+   "name": "_objc_getProtocol"
+  },
+  "0x8accd0": {
+   "kind": "import",
+   "got": "0x944658",
+   "symbol": "_objc_lookUpClass",
+   "slot": "0x9858b8",
+   "name": "_objc_lookUpClass"
+  },
+  "0x8accdc": {
+   "kind": "import",
+   "got": "0x944660",
+   "symbol": "_objc_msgSend",
+   "slot": "0x985540",
+   "name": "_objc_msgSend"
+  },
+  "0x8acce8": {
+   "kind": "import",
+   "got": "0x944668",
+   "symbol": "_objc_msgSendSuper2",
+   "slot": "0x985a00",
+   "name": "_objc_msgSendSuper2"
+  },
+  "0x8accf4": {
+   "kind": "import",
+   "got": "0x944670",
+   "symbol": "_objc_registerClassPair",
+   "slot": "0x985840",
+   "name": "_objc_registerClassPair"
+  },
+  "0x8acd00": {
+   "kind": "import",
+   "got": "0x944678",
+   "symbol": "_objc_release",
+   "slot": "0x985598",
+   "name": "_objc_release"
+  },
+  "0x8acd0c": {
+   "kind": "import",
+   "got": "0x944680",
+   "symbol": "_objc_retain",
+   "slot": "0x985828",
+   "name": "_objc_retain"
+  },
+  "0x8acd18": {
+   "kind": "import",
+   "got": "0x944688",
+   "symbol": "_objc_setAssociatedObject",
+   "slot": "0x985a68",
+   "name": "_objc_setAssociatedObject"
+  },
+  "0x8acd24": {
+   "kind": "import",
+   "got": "0x944690",
+   "symbol": "_objc_setProperty_atomic",
+   "slot": "0x985918",
+   "name": "_objc_setProperty_atomic"
+  },
+  "0x8acd30": {
+   "kind": "import",
+   "got": "0x944698",
+   "symbol": "_objc_setProperty_nonatomic",
+   "slot": "0x9858e0",
+   "name": "_objc_setProperty_nonatomic"
+  },
+  "0x8acd3c": {
+   "kind": "import",
+   "got": "0x9446a0",
+   "symbol": "_objc_sync_enter",
+   "slot": "0x9858f0",
+   "name": "_objc_sync_enter"
+  },
+  "0x8acd48": {
+   "kind": "import",
+   "got": "0x9446a8",
+   "symbol": "_objc_sync_exit",
+   "slot": "0x9859b8",
+   "name": "_objc_sync_exit"
+  },
+  "0x8acd54": {
+   "kind": "import",
+   "got": "0x9446b0",
+   "symbol": "_object_getClass",
+   "slot": "0x985520",
+   "name": "_object_getClass"
+  },
+  "0x8acd60": {
+   "kind": "import",
+   "got": "0x9446b8",
+   "symbol": "_object_getClassName",
+   "slot": "0x985588",
+   "name": "_object_getClassName"
+  },
+  "0x8acd6c": {
+   "kind": "internal",
+   "target": "0x6311f0",
+   "slot": "0x984fd0",
+   "name_after": "_object_getClassName",
+   "name_before": "_opendir",
+   "name_candidates_count": 23,
+   "name": "internal_6311f0"
+  },
+  "0x8acd78": {
+   "kind": "import",
+   "got": "0x9446c8",
+   "symbol": "_opendir",
+   "slot": "0x9856d8",
+   "name": "_opendir"
+  },
+  "0x8acd84": {
+   "kind": "import",
+   "got": "0x9446d0",
+   "symbol": "_openlog",
+   "slot": "0x985608",
+   "name": "_openlog"
+  },
+  "0x8acd90": {
+   "kind": "import",
+   "got": "0x9446d8",
+   "symbol": "_os_log_create",
+   "slot": "0x985880",
+   "name": "_os_log_create"
+  },
+  "0x8acd9c": {
+   "kind": "import",
+   "got": "0x9446e0",
+   "symbol": "_os_signpost_enabled",
+   "slot": "0x985638",
+   "name": "_os_signpost_enabled"
+  },
+  "0x8acda8": {
+   "kind": "import",
+   "got": "0x9446e8",
+   "symbol": "_os_signpost_id_generate",
+   "slot": "0x985958",
+   "name": "_os_signpost_id_generate"
+  },
+  "0x8acdcc": {
+   "kind": "import",
+   "got": "0x944700",
+   "symbol": "_pipe",
+   "slot": "0x985938",
+   "name": "_pipe"
+  },
+  "0x8acdd8": {
+   "kind": "import",
+   "got": "0x944708",
+   "symbol": "_poll",
+   "slot": "0x985a10",
+   "name": "_poll"
+  },
+  "0x8acde4": {
+   "kind": "import",
+   "got": "0x944710",
+   "symbol": "_posix_memalign",
+   "slot": "0x9857f8",
+   "name": "_posix_memalign"
+  },
+  "0x8acdf0": {
+   "kind": "internal",
+   "target": "0x3d6600",
+   "syscalls": [
+    "pread"
+   ],
+   "name": "sys_pread",
+   "slot": "0x985100",
+   "name_after": "_posix_memalign",
+   "name_before": "_proc_regionfilename",
+   "name_candidates_count": 115
+  },
+  "0x8acdfc": {
+   "kind": "by_name",
+   "symbol": "_proc_regionfilename",
+   "library": "/usr/lib/system/libsystem_kernel.dylib",
+   "slot": "0x985c28",
+   "name": "_proc_regionfilename"
+  },
+  "0x8ace08": {
+   "kind": "import",
+   "got": "0x944728",
+   "symbol": "_protocol_copyMethodDescriptionList",
+   "slot": "0x985628",
+   "name": "_protocol_copyMethodDescriptionList"
+  },
+  "0x8ace14": {
+   "kind": "import",
+   "got": "0x944738",
+   "symbol": "_pthread_cond_broadcast",
+   "slot": "0x9857e8",
+   "name": "_pthread_cond_broadcast"
+  },
+  "0x8ace2c": {
+   "kind": "import",
+   "got": "0x944748",
+   "symbol": "_pthread_cond_init",
+   "slot": "0x985950",
+   "name": "_pthread_cond_init"
+  },
+  "0x8ace44": {
+   "kind": "import",
+   "got": "0x944758",
+   "symbol": "_pthread_cond_timedwait",
+   "slot": "0x9858a0",
+   "name": "_pthread_cond_timedwait"
+  },
+  "0x8ace68": {
+   "kind": "import",
+   "got": "0x944770",
+   "symbol": "_pthread_create",
+   "slot": "0x9859d8",
+   "name": "_pthread_create"
+  },
+  "0x8ace74": {
+   "kind": "import",
+   "got": "0x944778",
+   "symbol": "_pthread_detach",
+   "slot": "0x9855d8",
+   "name": "_pthread_detach"
+  },
+  "0x8ace80": {
+   "kind": "import",
+   "got": "0x944780",
+   "symbol": "_pthread_equal",
+   "slot": "0x985618",
+   "name": "_pthread_equal"
+  },
+  "0x8ace8c": {
+   "kind": "by_name",
+   "symbol": "_pthread_from_mach_thread_np",
+   "library": "/usr/lib/system/libsystem_pthread.dylib",
+   "slot": "0x985c08",
+   "name": "_pthread_from_mach_thread_np"
+  },
+  "0x8acec8": {
+   "kind": "import",
+   "got": "0x9447b0",
+   "symbol": "_pthread_mach_thread_np",
+   "slot": "0x985940",
+   "name": "_pthread_mach_thread_np"
+  },
+  "0x8acee0": {
+   "kind": "import",
+   "got": "0x9447c0",
+   "symbol": "_pthread_mutex_init",
+   "slot": "0x985898",
+   "name": "_pthread_mutex_init"
+  },
+  "0x8aceec": {
+   "kind": "import",
+   "got": "0x9447c8",
+   "symbol": "_pthread_mutex_lock",
+   "slot": "0x985820",
+   "name": "_pthread_mutex_lock"
+  },
+  "0x8acf04": {
+   "kind": "import",
+   "got": "0x9447d8",
+   "symbol": "_pthread_mutex_unlock",
+   "slot": "0x9855b0",
+   "name": "_pthread_mutex_unlock"
+  },
+  "0x8acf34": {
+   "kind": "import",
+   "got": "0x9447f8",
+   "symbol": "_pthread_once",
+   "slot": "0x985580",
+   "name": "_pthread_once"
+  },
+  "0x8acf40": {
+   "kind": "import",
+   "got": "0x944800",
+   "symbol": "_pthread_self",
+   "slot": "0x9856a8",
+   "name": "_pthread_self"
+  },
+  "0x8acf58": {
+   "kind": "import",
+   "got": "0x944810",
+   "symbol": "_pthread_sigmask",
+   "slot": "0x985658",
+   "name": "_pthread_sigmask"
+  },
+  "0x8acf64": {
+   "kind": "import",
+   "got": "0x944818",
+   "symbol": "_pthread_threadid_np",
+   "slot": "0x9857a0",
+   "name": "_pthread_threadid_np"
+  },
+  "0x8acf70": {
+   "kind": "by_name",
+   "symbol": "_ptrace",
+   "library": "/usr/lib/system/libsystem_kernel.dylib",
+   "slot": "0x985c30",
+   "name": "_ptrace"
+  },
+  "0x8acf7c": {
+   "kind": "import",
+   "got": "0x944828",
+   "symbol": "_qsort",
+   "slot": "0x9855a8",
+   "name": "_qsort"
+  },
+  "0x8acf88": {
+   "kind": "import",
+   "got": "0x944830",
+   "symbol": "_rand",
+   "slot": "0x9856a0",
+   "name": "_rand"
+  },
+  "0x8acf94": {
+   "kind": "internal",
+   "target": "0x55d190",
+   "syscalls": [
+    "read"
+   ],
+   "name": "sys_read",
+   "slot": "0x985060",
+   "name_after": "_rand",
+   "name_before": "_readdir",
+   "name_candidates_count": 14
+  },
+  "0x8acfa0": {
+   "kind": "import",
+   "got": "0x944840",
+   "symbol": "_readdir",
+   "slot": "0x985810",
+   "name": "_readdir"
+  },
+  "0x8acfac": {
+   "kind": "import",
+   "got": "0x944848",
+   "symbol": "_readlink",
+   "slot": "0x985770",
+   "name": "_readlink"
+  },
+  "0x8acfb8": {
+   "kind": "import",
+   "got": "0x944850",
+   "symbol": "_realloc",
+   "slot": "0x9856f0",
+   "name": "_realloc"
+  },
+  "0x8acfc4": {
+   "kind": "internal",
+   "target": "0x282e7c",
+   "slot": "0x984fe8",
+   "name_after": "_realloc",
+   "name_before": "_recv",
+   "name_candidates_count": 10,
+   "name_candidates": [
+    "_reallocarray$DARWIN_EXTSN",
+    "_reallocarrayf$DARWIN_EXTSN",
+    "_reallocf",
+    "_realpath",
+    "_realpath$DARWIN_EXTSN",
+    "_realpath_np",
+    "_reboot",
+    "_reboot2",
+    "_reboot3",
+    "_reboot_np"
+   ],
+   "name": "internal_282e7c"
+  },
+  "0x8acfd0": {
+   "kind": "import",
+   "got": "0x944860",
+   "symbol": "_recv",
+   "slot": "0x985988",
+   "name": "_recv"
+  },
+  "0x8acfdc": {
+   "kind": "import",
+   "got": "0x944868",
+   "symbol": "_recvfrom",
+   "slot": "0x9856e0",
+   "name": "_recvfrom"
+  },
+  "0x8acfe8": {
+   "kind": "import",
+   "got": "0x944870",
+   "symbol": "_remove",
+   "slot": "0x985680",
+   "name": "_remove"
+  },
+  "0x8acff4": {
+   "kind": "internal",
+   "target": "0x7f35d0",
+   "syscalls": [
+    "rename"
+   ],
+   "name": "sys_rename",
+   "slot": "0x985010",
+   "name_after": "_remove",
+   "name_before": "_rmdir",
+   "name_candidates_count": 27
+  },
+  "0x8ad000": {
+   "kind": "import",
+   "got": "0x944880",
+   "symbol": "_rmdir",
+   "slot": "0x985548",
+   "name": "_rmdir"
+  },
+  "0x8ad018": {
+   "kind": "import",
+   "got": "0x944890",
+   "symbol": "_sel_getName",
+   "slot": "0x985a18",
+   "name": "_sel_getName"
+  },
+  "0x8ad024": {
+   "kind": "import",
+   "got": "0x944898",
+   "symbol": "_sel_registerName",
+   "slot": "0x9858d8",
+   "name": "_sel_registerName"
+  },
+  "0x8ad030": {
+   "kind": "import",
+   "got": "0x9448a0",
+   "symbol": "_select",
+   "slot": "0x9859f8",
+   "name": "_select"
+  },
+  "0x8ad03c": {
+   "kind": "import",
+   "got": "0x9448a8",
+   "symbol": "_send",
+   "slot": "0x9856d0",
+   "name": "_send"
+  },
+  "0x8ad048": {
+   "kind": "import",
+   "got": "0x9448b0",
+   "symbol": "_sendto",
+   "slot": "0x985890",
+   "name": "_sendto"
+  },
+  "0x8ad060": {
+   "kind": "import",
+   "got": "0x9448c0",
+   "symbol": "_setsockopt",
+   "slot": "0x9855e8",
+   "name": "_setsockopt"
+  },
+  "0x8ad06c": {
+   "kind": "internal",
+   "target": "0x6480e4",
+   "syscalls": [
+    "setxattr"
+   ],
+   "name": "sys_setxattr",
+   "slot": "0x985040",
+   "name_after": "_setsockopt",
+   "name_before": "_shutdown",
+   "name_candidates_count": 22
+  },
+  "0x8ad084": {
+   "kind": "import",
+   "got": "0x9448d8",
+   "symbol": "_sigaction",
+   "slot": "0x985a78",
+   "name": "_sigaction"
+  },
+  "0x8ad090": {
+   "kind": "import",
+   "got": "0x9448e0",
+   "symbol": "_siglongjmp",
+   "slot": "0x985970",
+   "name": "_siglongjmp"
+  },
+  "0x8ad09c": {
+   "kind": "import",
+   "got": "0x9448e8",
+   "symbol": "_signal",
+   "slot": "0x985900",
+   "name": "_signal"
+  },
+  "0x8ad0a8": {
+   "kind": "import",
+   "got": "0x9448f0",
+   "symbol": "_sigprocmask",
+   "slot": "0x9855c0",
+   "name": "_sigprocmask"
+  },
+  "0x8ad0b4": {
+   "kind": "import",
+   "got": "0x9448f8",
+   "symbol": "_sigsetjmp",
+   "slot": "0x9859e8",
+   "name": "_sigsetjmp"
+  },
+  "0x8ad0c0": {
+   "kind": "internal",
+   "target": "0x44ec1c",
+   "slot": "0x984f28",
+   "name_after": "_sigsetjmp",
+   "name_before": "_snprintf",
+   "name_candidates_count": 20,
+   "name": "internal_44ec1c"
+  },
+  "0x8ad0cc": {
+   "kind": "import",
+   "got": "0x944908",
+   "symbol": "_snprintf",
+   "slot": "0x9858c8",
+   "name": "_snprintf"
+  },
+  "0x8ad0e4": {
+   "kind": "import",
+   "got": "0x944918",
+   "symbol": "_socket",
+   "slot": "0x9857c8",
+   "name": "_socket"
+  },
+  "0x8ad0f0": {
+   "kind": "import",
+   "got": "0x944920",
+   "symbol": "_sprintf",
+   "slot": "0x985660",
+   "name": "_sprintf"
+  },
+  "0x8ad0fc": {
+   "kind": "import",
+   "got": "0x944928",
+   "symbol": "_srand",
+   "slot": "0x985780",
+   "name": "_srand"
+  },
+  "0x8ad108": {
+   "kind": "import",
+   "got": "0x944930",
+   "symbol": "_sscanf",
+   "slot": "0x985720",
+   "name": "_sscanf"
+  },
+  "0x8ad120": {
+   "kind": "internal",
+   "target": "0x89104c",
+   "syscalls": [
+    "stat"
+   ],
+   "name": "sys_stat",
+   "slot": "0x984fc8",
+   "name_after": "_sscanf_l",
+   "name_before": "_strcoll_l",
+   "name_candidates_count": 28
+  },
+  "0x8ad12c": {
+   "kind": "internal",
+   "target": "0x9b8d4",
+   "slot": "0x984f00",
+   "name_after": "_sscanf_l",
+   "name_before": "_strcoll_l",
+   "name_candidates_count": 28,
+   "name": "internal_9b8d4"
+  },
+  "0x8ad138": {
+   "kind": "internal",
+   "target": "0x5373a0",
+   "slot": "0x984ff0",
+   "name_after": "_sscanf_l",
+   "name_before": "_strcoll_l",
+   "name_candidates_count": 28,
+   "name": "internal_5373a0"
+  },
+  "0x8ad144": {
+   "kind": "internal",
+   "target": "0x7ef6c8",
+   "slot": "0x984f30",
+   "name_after": "_sscanf_l",
+   "name_before": "_strcoll_l",
+   "name_candidates_count": 28,
+   "name": "internal_7ef6c8"
+  },
+  "0x8ad15c": {
+   "kind": "internal",
+   "target": "0x536d04",
+   "slot": "0x984f78",
+   "name_after": "_strcoll_l",
+   "name_before": "_strcspn",
+   "name_candidates_count": 0,
+   "name_candidates": [],
+   "name": "internal_536d04"
+  },
+  "0x8ad168": {
+   "kind": "import",
+   "got": "0x944970",
+   "symbol": "_strcspn",
+   "slot": "0x985928",
+   "name": "_strcspn"
+  },
+  "0x8ad174": {
+   "kind": "internal",
+   "target": "0x7459f8",
+   "slot": "0x984ee8",
+   "name_after": "_strcspn",
+   "name_before": "_strerror",
+   "name_candidates_count": 2,
+   "name_candidates": [
+    "_strdup",
+    "_strenvisx"
+   ],
+   "name": "internal_7459f8"
+  },
+  "0x8ad1b0": {
+   "kind": "internal",
+   "target": "0x1f7c38",
+   "slot": "0x985048",
+   "name_after": "_strftime_l",
+   "name_before": "_strnstr",
+   "name_candidates_count": 5,
+   "name_candidates": [
+    "_strmode",
+    "_strncasecmp",
+    "_strncasecmp_l",
+    "_strncat",
+    "_strndup"
+   ],
+   "name": "internal_1f7c38"
+  },
+  "0x8ad1bc": {
+   "kind": "internal",
+   "target": "0x801e44",
+   "slot": "0x9850d0",
+   "name_after": "_strftime_l",
+   "name_before": "_strnstr",
+   "name_candidates_count": 5,
+   "name_candidates": [
+    "_strmode",
+    "_strncasecmp",
+    "_strncasecmp_l",
+    "_strncat",
+    "_strndup"
+   ],
+   "name": "internal_801e44"
+  },
+  "0x8ad1c8": {
+   "kind": "internal",
+   "target": "0x551eac",
+   "slot": "0x984fc0",
+   "name_after": "_strftime_l",
+   "name_before": "_strnstr",
+   "name_candidates_count": 5,
+   "name_candidates": [
+    "_strmode",
+    "_strncasecmp",
+    "_strncasecmp_l",
+    "_strncat",
+    "_strndup"
+   ],
+   "name": "internal_551eac"
+  },
+  "0x8ad1d4": {
+   "kind": "internal",
+   "target": "0x1d9cbc",
+   "slot": "0x9850a0",
+   "name_after": "_strftime_l",
+   "name_before": "_strnstr",
+   "name_candidates_count": 5,
+   "name_candidates": [
+    "_strmode",
+    "_strncasecmp",
+    "_strncasecmp_l",
+    "_strncat",
+    "_strndup"
+   ],
+   "name": "internal_1d9cbc"
+  },
+  "0x8ad1e0": {
+   "kind": "internal",
+   "target": "0x483e94",
+   "slot": "0x984f70",
+   "name_after": "_strftime_l",
+   "name_before": "_strnstr",
+   "name_candidates_count": 5,
+   "name_candidates": [
+    "_strmode",
+    "_strncasecmp",
+    "_strncasecmp_l",
+    "_strncat",
+    "_strndup"
+   ],
+   "name": "internal_483e94"
+  },
+  "0x8ad1ec": {
+   "kind": "internal",
+   "target": "0x386984",
+   "slot": "0x984fe0",
+   "name_after": "_strftime_l",
+   "name_before": "_strnstr",
+   "name_candidates_count": 5,
+   "name_candidates": [
+    "_strmode",
+    "_strncasecmp",
+    "_strncasecmp_l",
+    "_strncat",
+    "_strndup"
+   ],
+   "name": "internal_386984"
+  },
+  "0x8ad1f8": {
+   "kind": "import",
+   "got": "0x9449d0",
+   "symbol": "_strnstr",
+   "slot": "0x9857b8",
+   "name": "_strnstr"
+  },
+  "0x8ad210": {
+   "kind": "internal",
+   "target": "0x849e88",
+   "slot": "0x984f88",
+   "name_after": "_strpbrk",
+   "name_before": "_strsep",
+   "name_candidates_count": 4,
+   "name_candidates": [
+    "_strptime",
+    "_strptime_l",
+    "_strrchr",
+    "_strsenvisx"
+   ],
+   "name": "internal_849e88"
+  },
+  "0x8ad21c": {
+   "kind": "import",
+   "got": "0x9449e8",
+   "symbol": "_strsep",
+   "slot": "0x9857d0",
+   "name": "_strsep"
+  },
+  "0x8ad228": {
+   "kind": "import",
+   "got": "0x9449f0",
+   "symbol": "_strspn",
+   "slot": "0x9857b0",
+   "name": "_strspn"
+  },
+  "0x8ad234": {
+   "kind": "internal",
+   "target": "0x341efc",
+   "slot": "0x985028",
+   "name_after": "_strspn",
+   "name_before": "_strtod",
+   "name_candidates_count": 2,
+   "name_candidates": [
+    "_strsvis",
+    "_strsvisx"
+   ],
+   "name": "internal_341efc"
+  },
+  "0x8ad270": {
+   "kind": "import",
+   "got": "0x944a20",
+   "symbol": "_strtok_r",
+   "slot": "0x985838",
+   "name": "_strtok_r"
+  },
+  "0x8ad27c": {
+   "kind": "import",
+   "got": "0x944a28",
+   "symbol": "_strtol",
+   "slot": "0x985888",
+   "name": "_strtol"
+  },
+  "0x8ad2a0": {
+   "kind": "import",
+   "got": "0x944a40",
+   "symbol": "_strtoll",
+   "slot": "0x985960",
+   "name": "_strtoll"
+  },
+  "0x8ad2c4": {
+   "kind": "import",
+   "got": "0x944a58",
+   "symbol": "_strtoul",
+   "slot": "0x985910",
+   "name": "_strtoul"
+  },
+  "0x8ad300": {
+   "kind": "import",
+   "got": "0x944a80",
+   "symbol": "_symlink",
+   "slot": "0x985808",
+   "name": "_symlink"
+  },
+  "0x8ad30c": {
+   "kind": "import",
+   "got": "0x944a88",
+   "symbol": "_sysconf",
+   "slot": "0x985668",
+   "name": "_sysconf"
+  },
+  "0x8ad318": {
+   "kind": "by_name",
+   "symbol": "_sysctl",
+   "library": "/usr/lib/system/libsystem_c.dylib",
+   "slot": "0x985c40",
+   "name": "_sysctl"
+  },
+  "0x8ad324": {
+   "kind": "internal",
+   "target": "0x341ac8",
+   "slot": "0x984f08",
+   "name_after": "_sysctl",
+   "name_before": "_syslog",
+   "name_candidates_count": 8,
+   "name_candidates": [
+    "_sysctl_get_data_np",
+    "_sysctlbyname",
+    "_sysctlbyname_get_data_np",
+    "_sysctlnametomib",
+    "_sysdir_get_next_search_path_enumeration",
+    "_sysdir_start_search_path_enumeration",
+    "_sysdir_start_search_path_enumeration_private",
+    "_sysexit_np"
+   ],
+   "name": "internal_341ac8"
+  },
+  "0x8ad330": {
+   "kind": "import",
+   "got": "0x944aa0",
+   "symbol": "_syslog",
+   "slot": "0x985908",
+   "name": "_syslog"
+  },
+  "0x8ad33c": {
+   "kind": "internal",
+   "target": "0x63f684",
+   "slot": "0x984ee0",
+   "name_after": "_syslog",
+   "name_before": "_tcgetattr",
+   "name_candidates_count": 76,
+   "name": "internal_63f684"
+  },
+  "0x8ad348": {
+   "kind": "internal",
+   "target": "0x26bc00",
+   "slot": "0x984f50",
+   "name_after": "_syslog",
+   "name_before": "_tcgetattr",
+   "name_candidates_count": 76,
+   "name": "internal_26bc00"
+  },
+  "0x8ad36c": {
+   "kind": "internal",
+   "target": "0x7cf908",
+   "slot": "0x985088",
+   "name_after": "_tcsetattr",
+   "name_before": "_time",
+   "name_candidates_count": 48,
+   "name": "internal_7cf908"
+  },
+  "0x8ad378": {
+   "kind": "internal",
+   "target": "0x7f1c98",
+   "slot": "0x985058",
+   "name_after": "_tcsetattr",
+   "name_before": "_time",
+   "name_candidates_count": 48,
+   "name": "internal_7f1c98"
+  },
+  "0x8ad384": {
+   "kind": "internal",
+   "target": "0x1e47dc",
+   "slot": "0x984f48",
+   "name_after": "_tcsetattr",
+   "name_before": "_time",
+   "name_candidates_count": 48,
+   "name": "internal_1e47dc"
+  },
+  "0x8ad390": {
+   "kind": "internal",
+   "target": "0x1ad698",
+   "slot": "0x985090",
+   "name_after": "_tcsetattr",
+   "name_before": "_time",
+   "name_candidates_count": 48,
+   "name": "internal_1ad698"
+  },
+  "0x8ad39c": {
+   "kind": "internal",
+   "target": "0x1f9508",
+   "slot": "0x984fa8",
+   "name_after": "_tcsetattr",
+   "name_before": "_time",
+   "name_candidates_count": 48,
+   "name": "internal_1f9508"
+  },
+  "0x8ad3a8": {
+   "kind": "import",
+   "got": "0x944af0",
+   "symbol": "_time",
+   "slot": "0x9856e8",
+   "name": "_time"
+  },
+  "0x8ad3b4": {
+   "kind": "import",
+   "got": "0x944af8",
+   "symbol": "_timegm",
+   "slot": "0x985560",
+   "name": "_timegm"
+  },
+  "0x8ad3c0": {
+   "kind": "import",
+   "got": "0x944b00",
+   "symbol": "_timingsafe_bcmp",
+   "slot": "0x985850",
+   "name": "_timingsafe_bcmp"
+  },
+  "0x8ad3d8": {
+   "kind": "import",
+   "got": "0x944b10",
+   "symbol": "_uname",
+   "slot": "0x9858a8",
+   "name": "_uname"
+  },
+  "0x8ad3e4": {
+   "kind": "internal",
+   "target": "0x8ac148",
+   "syscalls": [
+    "unlink"
+   ],
+   "name": "sys_unlink",
+   "slot": "0x985008",
+   "name_after": "_uname",
+   "name_before": "_usleep",
+   "name_candidates_count": 14
+  },
+  "0x8ad3f0": {
+   "kind": "import",
+   "got": "0x944b20",
+   "symbol": "_usleep",
+   "slot": "0x985650",
+   "name": "_usleep"
+  },
+  "0x8ad3fc": {
+   "kind": "import",
+   "got": "0x944b28",
+   "symbol": "_utimensat",
+   "slot": "0x985550",
+   "name": "_utimensat"
+  },
+  "0x8ad408": {
+   "kind": "internal",
+   "target": "0x47f440",
+   "slot": "0x984f68",
+   "name_after": "_utimensat",
+   "name_before": "_vfprintf",
+   "name_candidates_count": 31,
+   "name": "internal_47f440"
+  },
+  "0x8ad420": {
+   "kind": "internal",
+   "target": "0x7ee8a8",
+   "slot": "0x9850c0",
+   "name_after": "_vfprintf",
+   "name_before": "_vm_region_64",
+   "name_candidates_count": 34,
+   "name": "internal_7ee8a8"
+  },
+  "0x8ad42c": {
+   "kind": "internal",
+   "target": "0x39e09c",
+   "slot": "0x984f18",
+   "name_after": "_vfprintf",
+   "name_before": "_vm_region_64",
+   "name_candidates_count": 34,
+   "name": "internal_39e09c"
+  },
+  "0x8ad438": {
+   "kind": "internal",
+   "target": "0x1f76f8",
+   "slot": "0x984f20",
+   "name_after": "_vfprintf",
+   "name_before": "_vm_region_64",
+   "name_candidates_count": 34,
+   "name": "internal_1f76f8"
+  },
+  "0x8ad444": {
+   "kind": "internal",
+   "target": "0x295334",
+   "slot": "0x9850f8",
+   "name_after": "_vfprintf",
+   "name_before": "_vm_region_64",
+   "name_candidates_count": 34,
+   "name": "internal_295334"
+  },
+  "0x8ad450": {
+   "kind": "by_name",
+   "symbol": "_vm_region_64",
+   "library": "/usr/lib/system/libsystem_kernel.dylib",
+   "slot": "0x985b80",
+   "name": "_vm_region_64"
+  },
+  "0x8ad45c": {
+   "kind": "by_name",
+   "symbol": "_vm_region_recurse_64",
+   "library": "/usr/lib/system/libsystem_kernel.dylib",
+   "slot": "0x985bb0",
+   "name": "_vm_region_recurse_64"
+  },
+  "0x8ad468": {
+   "kind": "internal",
+   "target": "0x1f8a04",
+   "slot": "0x9850f0",
+   "name_after": "_vm_region_recurse_64",
+   "name_before": "_vsnprintf",
+   "name_candidates_count": 46,
+   "name": "internal_1f8a04"
+  },
+  "0x8ad474": {
+   "kind": "import",
+   "got": "0x944b78",
+   "symbol": "_vsnprintf",
+   "slot": "0x9855f8",
+   "name": "_vsnprintf"
+  },
+  "0x8ad48c": {
+   "kind": "import",
+   "got": "0x944b88",
+   "symbol": "_vsyslog",
+   "slot": "0x985568",
+   "name": "_vsyslog"
+  },
+  "0x8ad570": {
+   "kind": "internal",
+   "target": "0x63b878",
+   "syscalls": [
+    "write"
+   ],
+   "slot": "0x984f38",
+   "name_after": "_wmemset",
+   "name_before": "_xpc_dictionary_create",
+   "name_candidates_count": 278,
+   "name": "internal_63b878"
+  },
+  "0x8ad57c": {
+   "kind": "by_name",
+   "symbol": "_xpc_dictionary_create",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985b60",
+   "name": "_xpc_dictionary_create"
+  },
+  "0x8ad588": {
+   "kind": "by_name",
+   "symbol": "_xpc_dictionary_get_int64",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985c10",
+   "name": "_xpc_dictionary_get_int64"
+  },
+  "0x8ad594": {
+   "kind": "by_name",
+   "symbol": "_xpc_dictionary_get_string",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985b98",
+   "name": "_xpc_dictionary_get_string"
+  },
+  "0x8ad5a0": {
+   "kind": "by_name",
+   "symbol": "_xpc_dictionary_get_value",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985b78",
+   "name": "_xpc_dictionary_get_value"
+  },
+  "0x8ad5ac": {
+   "kind": "by_name",
+   "symbol": "_xpc_dictionary_set_int64",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985be0",
+   "name": "_xpc_dictionary_set_int64"
+  },
+  "0x8ad5b8": {
+   "kind": "by_name",
+   "symbol": "_xpc_dictionary_set_string",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985bd0",
+   "name": "_xpc_dictionary_set_string"
+  },
+  "0x8ad5c4": {
+   "kind": "by_name",
+   "symbol": "_xpc_dictionary_set_uint64",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985bf0",
+   "name": "_xpc_dictionary_set_uint64"
+  },
+  "0x8ad5d0": {
+   "kind": "by_name",
+   "symbol": "_xpc_get_type",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985b70",
+   "name": "_xpc_get_type"
+  },
+  "0x8ad5dc": {
+   "kind": "by_name",
+   "symbol": "_xpc_pipe_create_from_port",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985c18",
+   "name": "_xpc_pipe_create_from_port"
+  },
+  "0x8ad5e8": {
+   "kind": "by_name",
+   "symbol": "_xpc_pipe_routine",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985bd8",
+   "name": "_xpc_pipe_routine"
+  },
+  "0x8ad5f4": {
+   "kind": "by_name",
+   "symbol": "_xpc_release",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985bc0",
+   "name": "_xpc_release"
+  },
+  "0x8ad600": {
+   "kind": "by_name",
+   "symbol": "_xpc_retain",
+   "library": "/usr/lib/system/libxpc.dylib",
+   "slot": "0x985b90",
+   "name": "_xpc_retain"
+  }
+ },
+ "name_blob": {
+  "va": "0x9861a5",
+  "A": 166,
+  "B": 83,
+  "count": 29
+ },
+ "counts": {
+  "import": 172,
+  "internal": 69,
+  "by_name": 29
+ },
+ "sample": "soilx"
+}

@@ -1,0 +1,2715 @@
+{
+ "_legend": {
+  "observed": "report_fatal(code) executed in an emulation run of the original dylib",
+  "observed (override)": "fired only in a config-override experiment (RT_CFG_SET): the getter answered as if the signed config enabled the gate; protector code unchanged",
+  "gated-off (observed)": "the check ran and detected, the gate read returned 0, only the observer notification followed",
+  "static": "not executed; from pseudocode"
+ },
+ "codes": {
+  "0": {
+   "check": "jailbreak aggregator (path list, sandbox opendir/write, RWX mapping, uname, mounts, Dopamine dyld, launchd XPC probes, exception ports, SSH banner) -> detection-state id 1",
+   "gate": "#56 jailbreak_check_enable_56 (default 1; laserx sets 0) and is_device_os() (dyld platform in {2,3,4,11})",
+   "message": "#8 exit_message_8 (newstatex: URL); unset in laserx/mobileappx -> no UI",
+   "status": "observed",
+   "samples": [
+    "laserx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "evidence": [
+    {
+     "run": "laserx/cfg56_jb_path",
+     "override": true,
+     "event": 6266,
+     "thread": "main",
+     "site": "laserx!0x12ddf8",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "crash_encoded_regs(code=0)",
+     "config_reads_before": [
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "laserx!0x12d5a4",
+       "0x0"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "laserx!0x12dddc",
+       "0x8082000"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg56_jb_path",
+     "override": true,
+     "event": 22531,
+     "thread": "T5",
+     "site": "laserx!0x38f274",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=0)",
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x38fe08",
+       "0x1"
+      ],
+      [
+       "55",
+       "detector_enable_55",
+       "laserx!0x393b9c",
+       "0x1"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "laserx!0x39317c",
+       "0x0"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "laserx!0x38f258",
+       "0x8082000"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg56_jb_path",
+     "override": true,
+     "event": 26433,
+     "thread": "T6",
+     "site": "laserx!0x38f274",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=0)",
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x38fe08",
+       "0x1"
+      ],
+      [
+       "55",
+       "detector_enable_55",
+       "laserx!0x393b9c",
+       "0x1"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "laserx!0x39317c",
+       "0x0"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "laserx!0x38f258",
+       "0x8082000"
+      ]
+     ]
+    },
+    {
+     "run": "mobileappx/frida_file",
+     "override": false,
+     "event": 26389,
+     "thread": "main",
+     "site": "mobileappx!0x54fcb0",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "4",
+       "switch_overrides",
+       "mobileappx!0x8e8a24",
+       "0x80802e0"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "mobileappx!0x8e8a24",
+       "0x80802e0"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "mobileappx!0x550cf8",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "mobileappx!0x54fc94",
+       "0x8080100"
+      ]
+     ]
+    },
+    {
+     "run": "mobileappx/frida_file",
+     "override": false,
+     "event": 38551,
+     "thread": "T13",
+     "site": "mobileappx!0x1089d4",
+     "phase": "runloop idle",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "m45",
+       "mobileappx_only_m45",
+       "mobileappx!0x106920",
+       "0x1"
+      ],
+      [
+       "55",
+       "detector_enable_55",
+       "mobileappx!0x1092cc",
+       "0x1"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "mobileappx!0x106f1c",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "mobileappx!0x1089b8",
+       "0x8080100"
+      ]
+     ]
+    },
+    {
+     "run": "mobileappx/frida_file",
+     "override": false,
+     "event": 43786,
+     "thread": "T14",
+     "site": "mobileappx!0x1089d4",
+     "phase": "runloop idle",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "m45",
+       "mobileappx_only_m45",
+       "mobileappx!0x106920",
+       "0x1"
+      ],
+      [
+       "55",
+       "detector_enable_55",
+       "mobileappx!0x1092cc",
+       "0x1"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "mobileappx!0x106f1c",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "mobileappx!0x1089b8",
+       "0x8080100"
+      ]
+     ]
+    },
+    {
+     "run": "mobileappx/jb_path",
+     "override": false,
+     "event": 26239,
+     "thread": "main",
+     "site": "mobileappx!0x54fcb0",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "4",
+       "switch_overrides",
+       "mobileappx!0x8e8a24",
+       "0x80802e0"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "mobileappx!0x8e8a24",
+       "0x80802e0"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "mobileappx!0x550cf8",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "mobileappx!0x54fc94",
+       "0x8080100"
+      ]
+     ]
+    },
+    {
+     "run": "mobileappx/jb_path",
+     "override": false,
+     "event": 38054,
+     "thread": "T12",
+     "site": "mobileappx!0x1089d4",
+     "phase": "runloop idle",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "m45",
+       "mobileappx_only_m45",
+       "mobileappx!0x106920",
+       "0x1"
+      ],
+      [
+       "55",
+       "detector_enable_55",
+       "mobileappx!0x1092cc",
+       "0x1"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "mobileappx!0x106f1c",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "mobileappx!0x1089b8",
+       "0x8080100"
+      ]
+     ]
+    },
+    {
+     "run": "mobileappx/jb_path",
+     "override": false,
+     "event": 43390,
+     "thread": "T13",
+     "site": "mobileappx!0x1089d4",
+     "phase": "runloop idle",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "m45",
+       "mobileappx_only_m45",
+       "mobileappx!0x106920",
+       "0x1"
+      ],
+      [
+       "55",
+       "detector_enable_55",
+       "mobileappx!0x1092cc",
+       "0x1"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "mobileappx!0x106f1c",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "mobileappx!0x1089b8",
+       "0x8080100"
+      ]
+     ]
+    },
+    {
+     "run": "newstatex/frida_file",
+     "override": false,
+     "event": 8566,
+     "thread": "main",
+     "site": "newstatex!0x67e8c0",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "UI takeover: waits for +[UIApplication sharedApplication] (polls every 100 ms)",
+     "config_reads_before": [
+      [
+       "4",
+       "switch_overrides",
+       "newstatex!0x3ed264",
+       "0x8082218"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "newstatex!0x3ed264",
+       "0x8082218"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "newstatex!0x67e918",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "newstatex!0x67e8a4",
+       "0x80821e0"
+      ]
+     ]
+    },
+    {
+     "run": "newstatex/frida_file",
+     "override": false,
+     "event": 27360,
+     "thread": "T5",
+     "site": "newstatex!0x428678",
+     "phase": "runloop idle",
+     "outcome": null,
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "newstatex!0x4282fc",
+       "0x1"
+      ],
+      [
+       "55",
+       "detector_enable_55",
+       "newstatex!0x430c48",
+       "0x1"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "newstatex!0x42f024",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "newstatex!0x42865c",
+       "0x80821e0"
+      ]
+     ]
+    },
+    {
+     "run": "newstatex/jb_path",
+     "override": false,
+     "event": 8261,
+     "thread": "main",
+     "site": "newstatex!0x67e8c0",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "UI takeover: waits for +[UIApplication sharedApplication] (polls every 100 ms)",
+     "config_reads_before": [
+      [
+       "4",
+       "switch_overrides",
+       "newstatex!0x3ed264",
+       "0x8082218"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "newstatex!0x3ed264",
+       "0x8082218"
+      ],
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "newstatex!0x67e918",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "newstatex!0x67e8a4",
+       "0x80821e0"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 13
+  },
+  "1": {
+   "check": "debugger: sysctl P_TRACED, getppid()!=1, ioctl(2,FIODTYPE)==D_TTY",
+   "gate": "always",
+   "message": "#11",
+   "status": "static",
+   "samples": [],
+   "evidence": [],
+   "n_reports": 0,
+   "note": "not re-run here; observed in research/runtime (debugger/ppid/tty scenarios, previous harness)."
+  },
+  "2": {
+   "check": "code-integrity gate (on-disk main executable vs ii.txt) -> state id 2",
+   "gate": "always",
+   "message": "none (empty)",
+   "status": "observed",
+   "samples": [
+    "laserx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "evidence": [
+    {
+     "run": "laserx/capture",
+     "override": false,
+     "event": 6629,
+     "thread": "main",
+     "site": "laserx!0x12f230",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "28",
+       "detector_enable_28",
+       "laserx!0x12a248",
+       "0x1"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/capture",
+     "override": false,
+     "event": 26908,
+     "thread": "T5",
+     "site": "laserx!0x39170c",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x3a8834",
+       "0x1"
+      ],
+      [
+       "27",
+       "detector_enable_27",
+       "laserx!0x393c44",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "0x8000ed0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/capture",
+     "override": false,
+     "event": 35542,
+     "thread": "T6",
+     "site": "laserx!0x39170c",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x3a8834",
+       "0x1"
+      ],
+      [
+       "27",
+       "detector_enable_27",
+       "laserx!0x393c44",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "0x80015c0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg18_capture",
+     "override": true,
+     "event": 6629,
+     "thread": "main",
+     "site": "laserx!0x12f230",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "28",
+       "detector_enable_28",
+       "laserx!0x12a248",
+       "0x1"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg18_capture",
+     "override": true,
+     "event": 26908,
+     "thread": "T5",
+     "site": "laserx!0x39170c",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x3a8834",
+       "0x1"
+      ],
+      [
+       "27",
+       "detector_enable_27",
+       "laserx!0x393c44",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "0x8000ee0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg18_capture",
+     "override": true,
+     "event": 35607,
+     "thread": "T6",
+     "site": "laserx!0x39170c",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x3a8834",
+       "0x1"
+      ],
+      [
+       "27",
+       "detector_enable_27",
+       "laserx!0x393c44",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "0x8001610",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg30_shot",
+     "override": true,
+     "event": 6629,
+     "thread": "main",
+     "site": "laserx!0x12f230",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "28",
+       "detector_enable_28",
+       "laserx!0x12a248",
+       "0x1"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg30_shot",
+     "override": true,
+     "event": 26908,
+     "thread": "T5",
+     "site": "laserx!0x39170c",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x3a8834",
+       "0x1"
+      ],
+      [
+       "27",
+       "detector_enable_27",
+       "laserx!0x393c44",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "0x8000ed0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg30_shot",
+     "override": true,
+     "event": 35543,
+     "thread": "T6",
+     "site": "laserx!0x39170c",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x3a8834",
+       "0x1"
+      ],
+      [
+       "27",
+       "detector_enable_27",
+       "laserx!0x393c44",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "0x80015d0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg50_devmode",
+     "override": true,
+     "event": 6629,
+     "thread": "main",
+     "site": "laserx!0x12f230",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "28",
+       "detector_enable_28",
+       "laserx!0x12a248",
+       "0x1"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg50_devmode",
+     "override": true,
+     "event": 26919,
+     "thread": "T5",
+     "site": "laserx!0x39170c",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "37",
+       "config_update_schedule",
+       "laserx!0x37c028",
+       "0x8082108"
+      ],
+      [
+       "7",
+       "exit_instead_of_crash",
+       "laserx!0x6056f4",
+       "0x0"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "0x8000ef0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg56_jb_path",
+     "override": true,
+     "event": 23259,
+     "thread": "T5",
+     "site": "laserx!0x39170c",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=2)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x3a8834",
+       "0x1"
+      ],
+      [
+       "27",
+       "detector_enable_27",
+       "laserx!0x393c44",
+       "0x1"
+      ],
+      [
+       "8",
+       "exit_message_8",
+       "0x8000d70",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 93
+  },
+  "3": {
+   "check": "UIApplicationUserDidTakeScreenshotNotification handler (laserx 0x818cb4)",
+   "gate": "#30 screenshot_check_enable (default 0)",
+   "message": "#48",
+   "status": "observed (override)",
+   "samples": [
+    "laserx"
+   ],
+   "evidence": [
+    {
+     "run": "laserx/cfg30_shot",
+     "override": true,
+     "event": 34595,
+     "thread": "main",
+     "site": "laserx!0x818ea8",
+     "phase": "notification UIApplicationUserDidTakeScreenshotNotification",
+     "outcome": "crash_encoded_regs(code=3)",
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "30",
+       "screenshot_check_enable",
+       "laserx!0x818f68",
+       "0x0"
+      ],
+      [
+       "48",
+       "exit_message_screenshot",
+       "laserx!0x818e8c",
+       "0x80821f8"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 1,
+   "note": "laserx #30=0: the notification produces screenshotDetected only (observed); code 3 observed with RT_CFG_SET=30=1. newstatex registers no screenshot observer (#36=0)."
+  },
+  "4": {
+   "check": "injected / hook-framework images + per-image signature/team-id pass -> state id 4",
+   "gate": "#3 detector_enable_3",
+   "message": "#77",
+   "status": "observed",
+   "samples": [
+    "laserx",
+    "mobileappx",
+    "newstatex"
+   ],
+   "evidence": [
+    {
+     "run": "laserx/capture",
+     "override": false,
+     "event": 22717,
+     "thread": "T5",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "8",
+       "exit_message_8",
+       "0x8000ca0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/capture",
+     "override": false,
+     "event": 31375,
+     "thread": "T6",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "5",
+       "detector_enable_5",
+       "laserx!0x393424",
+       "0x1"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg18_capture",
+     "override": true,
+     "event": 22717,
+     "thread": "T5",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "8",
+       "exit_message_8",
+       "0x8000cb0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg18_capture",
+     "override": true,
+     "event": 31375,
+     "thread": "T6",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "5",
+       "detector_enable_5",
+       "laserx!0x393424",
+       "0x1"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg30_shot",
+     "override": true,
+     "event": 22717,
+     "thread": "T5",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "8",
+       "exit_message_8",
+       "0x8000ca0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg30_shot",
+     "override": true,
+     "event": 31375,
+     "thread": "T6",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "5",
+       "detector_enable_5",
+       "laserx!0x393424",
+       "0x1"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg50_devmode",
+     "override": true,
+     "event": 22717,
+     "thread": "T5",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "8",
+       "exit_message_8",
+       "0x8000ca0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg50_devmode",
+     "override": true,
+     "event": 31386,
+     "thread": "T6",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "5",
+       "detector_enable_5",
+       "laserx!0x393424",
+       "0x1"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg56_jb_path",
+     "override": true,
+     "event": 22509,
+     "thread": "T5",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "8",
+       "exit_message_8",
+       "0x8000cb0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/cfg56_jb_path",
+     "override": true,
+     "event": 26372,
+     "thread": "T6",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "5",
+       "detector_enable_5",
+       "laserx!0x393424",
+       "0x1"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/clean",
+     "override": false,
+     "event": 22684,
+     "thread": "T5",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "8",
+       "exit_message_8",
+       "0x8000ca0",
+       "0x2409adbe0"
+      ],
+      [
+       "72",
+       "allowed_team_ids",
+       "laserx!0x5e7f6c",
+       "0x2409adbe0"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/clean",
+     "override": false,
+     "event": 30594,
+     "thread": "T6",
+     "site": "laserx!0x393958",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=4)",
+     "config_reads_before": [
+      [
+       "5",
+       "detector_enable_5",
+       "laserx!0x393424",
+       "0x1"
+      ],
+      [
+       "4",
+       "switch_overrides",
+       "laserx!0x14a124",
+       "0x8082188"
+      ],
+      [
+       "3",
+       "detector_enable_3",
+       "laserx!0x392de8",
+       "0x1"
+      ],
+      [
+       "77",
+       "exit_message_77",
+       "laserx!0x39393c",
+       "0x80823f8"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 68
+  },
+  "5": {
+   "check": "monitor check list (injected threads, symbol origin, ObjC-method origin), ObjC-call guard, thread-start verifier",
+   "gate": "#59 hooking_check_enable",
+   "message": "#69",
+   "status": "observed",
+   "samples": [
+    "laserx",
+    "newstatex"
+   ],
+   "evidence": [
+    {
+     "run": "laserx/mac",
+     "override": false,
+     "event": 20321,
+     "thread": "T2",
+     "site": "laserx!0x77fcac",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=5)",
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x77fc38",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "laserx!0x77fc90",
+       "0x8082048"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/mac",
+     "override": false,
+     "event": 22500,
+     "thread": "T6",
+     "site": "laserx!0x393cf0",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=5)",
+     "config_reads_before": [
+      [
+       "7",
+       "exit_instead_of_crash",
+       "laserx!0x6056f4",
+       "0x0"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x38fe08",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x390f98",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "laserx!0x393cd4",
+       "0x8082048"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/mac_csr",
+     "override": true,
+     "event": 20322,
+     "thread": "T2",
+     "site": "laserx!0x77fcac",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=5)",
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x77fc38",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "laserx!0x77fc90",
+       "0x8082048"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/mac_csr",
+     "override": true,
+     "event": 22511,
+     "thread": "T6",
+     "site": "laserx!0x393cf0",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=5)",
+     "config_reads_before": [
+      [
+       "7",
+       "exit_instead_of_crash",
+       "laserx!0x6056f4",
+       "0x0"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x38fe08",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x390f98",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "laserx!0x393cd4",
+       "0x8082048"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/mac_failed_map_platform0",
+     "override": false,
+     "event": 18985,
+     "thread": "T2",
+     "site": "laserx!0x77fcac",
+     "phase": "app registers observer",
+     "outcome": "crash_encoded_regs(code=5)",
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x77fc38",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "laserx!0x77fc90",
+       "0x8082048"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/mac_failed_map_platform0",
+     "override": false,
+     "event": 21724,
+     "thread": "T5",
+     "site": "laserx!0x393cf0",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=5)",
+     "config_reads_before": [
+      [
+       "7",
+       "exit_instead_of_crash",
+       "laserx!0x6056f4",
+       "0x0"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x38fe08",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x390f98",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "laserx!0x393cd4",
+       "0x8082048"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/mac_failed_map_platform0",
+     "override": false,
+     "event": 25242,
+     "thread": "T6",
+     "site": "laserx!0x393cf0",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=5)",
+     "config_reads_before": [
+      [
+       "7",
+       "exit_instead_of_crash",
+       "laserx!0x6056f4",
+       "0x0"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x38fe08",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x390f98",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "laserx!0x393cd4",
+       "0x8082048"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/no_dyld",
+     "override": false,
+     "event": 18986,
+     "thread": "T2",
+     "site": "laserx!0x77fcac",
+     "phase": "app registers observer",
+     "outcome": "crash_encoded_regs(code=5)",
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x77fc38",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "laserx!0x77fc90",
+       "0x8082048"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/no_dyld",
+     "override": false,
+     "event": 21679,
+     "thread": "T5",
+     "site": "laserx!0x393cf0",
+     "phase": "notification UIApplicationDidFinishLaunchingNotification",
+     "outcome": "crash_encoded_regs(code=5)",
+     "config_reads_before": [
+      [
+       "7",
+       "exit_instead_of_crash",
+       "laserx!0x6056f4",
+       "0x0"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x38fe08",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x390f98",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "laserx!0x393cd4",
+       "0x8082048"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/no_dyld",
+     "override": false,
+     "event": 25771,
+     "thread": "T6",
+     "site": "laserx!0x393cf0",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=5)",
+     "config_reads_before": [
+      [
+       "7",
+       "exit_instead_of_crash",
+       "laserx!0x6056f4",
+       "0x0"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x38fe08",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x390f98",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "laserx!0x393cd4",
+       "0x8082048"
+      ]
+     ]
+    },
+    {
+     "run": "newstatex/mac",
+     "override": false,
+     "event": 24418,
+     "thread": "T2",
+     "site": "newstatex!0x696b6c",
+     "phase": "runloop idle",
+     "outcome": null,
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "newstatex!0x891e98",
+       "0x1"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "newstatex!0x891e98",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "newstatex!0x696af8",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "newstatex!0x696b50",
+       "0x8082060"
+      ]
+     ]
+    },
+    {
+     "run": "newstatex/mac",
+     "override": false,
+     "event": 28886,
+     "thread": "T6",
+     "site": "newstatex!0x428b28",
+     "phase": "runloop idle",
+     "outcome": null,
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "newstatex!0x891e98",
+       "0x1"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "newstatex!0x4282fc",
+       "0x1"
+      ],
+      [
+       "59",
+       "hooking_check_enable",
+       "newstatex!0x4260dc",
+       "0x1"
+      ],
+      [
+       "69",
+       "exit_message_hooking",
+       "newstatex!0x428b0c",
+       "0x8082060"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 17,
+   "note": "every report comes from a run with dyld platform != 2 (no_dyld, *_failed_map_platform0, mac*). With the dyld image modelled (platform 2) code 5 never fires in laserx/newstatex/mobileappx clean or scenario runs: the earlier clean-run hit was an environment artefact, not an iOS-version effect."
+  },
+  "6": {
+   "check": "screen capture: UIScreen.captured at UIScreenCapturedDidChangeNotification and the orchestrator probe (laserx 0x3fb5b4)",
+   "gate": "#18 screen_recording_check_enable (laserx 0, mobileappx 1)",
+   "message": "#13",
+   "status": "observed (override)",
+   "samples": [
+    "laserx"
+   ],
+   "evidence": [
+    {
+     "run": "laserx/cfg18_capture",
+     "override": true,
+     "event": 34622,
+     "thread": "main",
+     "site": "laserx!0x3fbb10",
+     "phase": "screen capture on: -[UIScreen isCaptured] = YES + UIScreenCapturedDidChangeNotification",
+     "outcome": "crash_encoded_regs(code=6)",
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "44",
+       "boot_flag_44",
+       "laserx!0x14633c",
+       "0x1"
+      ],
+      [
+       "18",
+       "screen_recording_check_enable",
+       "laserx!0x3fb930",
+       "0x0"
+      ],
+      [
+       "13",
+       "exit_message_screen_recording",
+       "laserx!0x3fbaf4",
+       "0x80820f0"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 1
+  },
+  "7": {
+   "check": "iOS app hosted on macOS: main-exe platform == 2 and dyld platform == 1 (laserx 0x8702d4)",
+   "gate": "#75 early_boot_flag_75 == 0 (default 0)",
+   "message": "#64",
+   "status": "observed",
+   "samples": [
+    "laserx",
+    "newstatex"
+   ],
+   "evidence": [
+    {
+     "run": "laserx/mac",
+     "override": false,
+     "event": 1100,
+     "thread": "main",
+     "site": "laserx!0x12a8f8",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "crash_encoded_regs(code=7)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x3a8834",
+       "0x1"
+      ],
+      [
+       "19",
+       "dyld_add_image_monitor_enable",
+       "laserx!0x165480",
+       "0x1"
+      ],
+      [
+       "75",
+       "early_boot_flag_75",
+       "laserx!0x129714",
+       "0x0"
+      ],
+      [
+       "64",
+       "exit_message_64",
+       "laserx!0x12a8dc",
+       "0x80821b8"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/mac_csr",
+     "override": true,
+     "event": 1100,
+     "thread": "main",
+     "site": "laserx!0x12a8f8",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "crash_encoded_regs(code=7)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x3a8834",
+       "0x1"
+      ],
+      [
+       "19",
+       "dyld_add_image_monitor_enable",
+       "laserx!0x165480",
+       "0x1"
+      ],
+      [
+       "75",
+       "early_boot_flag_75",
+       "laserx!0x129714",
+       "0x0"
+      ],
+      [
+       "64",
+       "exit_message_64",
+       "laserx!0x12a8dc",
+       "0x80821b8"
+      ]
+     ]
+    },
+    {
+     "run": "newstatex/mac",
+     "override": false,
+     "event": 2109,
+     "thread": "main",
+     "site": "newstatex!0x67f44c",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "newstatex!0xb5664",
+       "0x1"
+      ],
+      [
+       "19",
+       "dyld_add_image_monitor_enable",
+       "newstatex!0x7821a8",
+       "0x1"
+      ],
+      [
+       "75",
+       "early_boot_flag_75",
+       "newstatex!0x67e6c0",
+       "0x0"
+      ],
+      [
+       "64",
+       "exit_message_64",
+       "newstatex!0x67f430",
+       "0x8082160"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 3
+  },
+  "8": {
+   "check": "Corellium / frida-uart device files (6 paths, laserx 0x845010) and the loopback WebSocket probe (laserx 0x845694 -> 127.0.0.1:32)",
+   "gate": "is_device_os(); #28 for the early-boot block (newstatex sets 0)",
+   "message": "#63",
+   "status": "observed",
+   "samples": [
+    "laserx",
+    "mobileappx"
+   ],
+   "evidence": [
+    {
+     "run": "laserx/frida_file",
+     "override": false,
+     "event": 6576,
+     "thread": "main",
+     "site": "laserx!0x12dbd8",
+     "phase": "objc map_images/load_images (+load)",
+     "outcome": "crash_encoded_regs(code=8)",
+     "config_reads_before": [
+      [
+       "56",
+       "jailbreak_check_enable_56",
+       "laserx!0x12d5a4",
+       "0x0"
+      ],
+      [
+       "28",
+       "detector_enable_28",
+       "laserx!0x12a248",
+       "0x1"
+      ],
+      [
+       "23",
+       "detector_enable_23",
+       "laserx!0x12b9fc",
+       "0x1"
+      ],
+      [
+       "63",
+       "exit_message_emulator",
+       "laserx!0x12dbbc",
+       "0x8082288"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/frida_file",
+     "override": false,
+     "event": 22706,
+     "thread": "T5",
+     "site": "laserx!0x391f84",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=8)",
+     "config_reads_before": [
+      [
+       "73",
+       "detector_enable_73",
+       "laserx!0x38da14",
+       "0x1"
+      ],
+      [
+       "28",
+       "detector_enable_28",
+       "laserx!0x392a90",
+       "0x1"
+      ],
+      [
+       "23",
+       "detector_enable_23",
+       "laserx!0x38f314",
+       "0x1"
+      ],
+      [
+       "63",
+       "exit_message_emulator",
+       "laserx!0x391f68",
+       "0x8082288"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/frida_file",
+     "override": false,
+     "event": 26528,
+     "thread": "T6",
+     "site": "laserx!0x391f84",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=8)",
+     "config_reads_before": [
+      [
+       "73",
+       "detector_enable_73",
+       "laserx!0x38da14",
+       "0x1"
+      ],
+      [
+       "28",
+       "detector_enable_28",
+       "laserx!0x392a90",
+       "0x1"
+      ],
+      [
+       "23",
+       "detector_enable_23",
+       "laserx!0x38f314",
+       "0x1"
+      ],
+      [
+       "63",
+       "exit_message_emulator",
+       "laserx!0x391f68",
+       "0x8082288"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/frida_port",
+     "override": false,
+     "event": 27059,
+     "thread": "T11",
+     "site": "laserx!0x845a40",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=8)",
+     "config_reads_before": [
+      [
+       "23",
+       "detector_enable_23",
+       "laserx!0x845b10",
+       "0x1"
+      ],
+      [
+       "63",
+       "exit_message_emulator",
+       "laserx!0x845a24",
+       "0x8082288"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/frida_port",
+     "override": false,
+     "event": 35769,
+     "thread": "T15",
+     "site": "laserx!0x845a40",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=8)",
+     "config_reads_before": [
+      [
+       "23",
+       "detector_enable_23",
+       "laserx!0x845b10",
+       "0x1"
+      ],
+      [
+       "63",
+       "exit_message_emulator",
+       "laserx!0x845a24",
+       "0x8082288"
+      ]
+     ]
+    },
+    {
+     "run": "mobileappx/frida_file",
+     "override": false,
+     "event": 38587,
+     "thread": "T13",
+     "site": "mobileappx!0x101edc",
+     "phase": "runloop idle",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "73",
+       "detector_enable_73",
+       "mobileappx!0x108fd8",
+       "0x1"
+      ],
+      [
+       "28",
+       "detector_enable_28",
+       "mobileappx!0x106ec8",
+       "0x1"
+      ],
+      [
+       "23",
+       "detector_enable_23",
+       "mobileappx!0x10914c",
+       "0x1"
+      ],
+      [
+       "63",
+       "exit_message_emulator",
+       "mobileappx!0x101ec0",
+       "0x8080210"
+      ]
+     ]
+    },
+    {
+     "run": "mobileappx/frida_file",
+     "override": false,
+     "event": 43821,
+     "thread": "T14",
+     "site": "mobileappx!0x101edc",
+     "phase": "runloop idle",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "73",
+       "detector_enable_73",
+       "mobileappx!0x108fd8",
+       "0x1"
+      ],
+      [
+       "28",
+       "detector_enable_28",
+       "mobileappx!0x106ec8",
+       "0x1"
+      ],
+      [
+       "23",
+       "detector_enable_23",
+       "mobileappx!0x10914c",
+       "0x1"
+      ],
+      [
+       "63",
+       "exit_message_emulator",
+       "mobileappx!0x101ec0",
+       "0x8080210"
+      ]
+     ]
+    },
+    {
+     "run": "mobileappx/frida_port",
+     "override": false,
+     "event": 43812,
+     "thread": "T22",
+     "site": "mobileappx!0x8f7570",
+     "phase": "runloop idle",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "23",
+       "detector_enable_23",
+       "mobileappx!0x8f7504",
+       "0x1"
+      ],
+      [
+       "63",
+       "exit_message_emulator",
+       "mobileappx!0x8f7554",
+       "0x8080210"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 8
+  },
+  "9": {
+   "check": "developer mode (sysctl security.mac.amfi.developer_mode_status == 1, laserx 0x3d3c44)",
+   "gate": "#50 detector_enable_50 (default 0)",
+   "message": "orchestrator message getter (static)",
+   "status": "observed (override)",
+   "samples": [
+    "laserx"
+   ],
+   "evidence": [
+    {
+     "run": "laserx/cfg50_devmode",
+     "override": true,
+     "event": 26243,
+     "thread": "T5",
+     "site": "laserx!0x3900d4",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=9)",
+     "config_reads_before": [
+      [
+       "59",
+       "hooking_check_enable",
+       "laserx!0x3a8834",
+       "0x1"
+      ],
+      [
+       "27",
+       "detector_enable_27",
+       "laserx!0x393c44",
+       "0x1"
+      ],
+      [
+       "50",
+       "detector_enable_50",
+       "laserx!0x394074",
+       "0x0"
+      ],
+      [
+       "76",
+       "exit_message_76",
+       "laserx!0x3900b8",
+       "0x8082458"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 1
+  },
+  "11": {
+   "check": "VPN: nw_path_monitor update handler, nw_path_uses_interface_type(path, other) (mobileappx 0xc8c08 -> 0xc82d0)",
+   "gate": "mobileappx-only field m66 (default 0)",
+   "message": "m74 exit_message_vpn",
+   "status": "observed (override)",
+   "samples": [
+    "mobileappx"
+   ],
+   "evidence": [
+    {
+     "run": "mobileappx/cfgm66_vpn",
+     "override": true,
+     "event": 42431,
+     "thread": "main",
+     "site": "mobileappx!0xc8950",
+     "phase": "runloop idle",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "mobileappx!0x437808",
+       "0x1"
+      ],
+      [
+       "26",
+       "monitor_flag_26",
+       "mobileappx!0xf7758",
+       "0x0"
+      ],
+      [
+       "m66",
+       "mobileappx_only_m66",
+       "mobileappx!0xc8874",
+       "0x0"
+      ],
+      [
+       "m74",
+       "exit_message_vpn",
+       "mobileappx!0xc8934",
+       "0x8080480"
+      ]
+     ]
+    },
+    {
+     "run": "mobileappx/cfgm66_vpn",
+     "override": true,
+     "event": 47784,
+     "thread": "T13",
+     "site": "mobileappx!0xc8950",
+     "phase": "runloop idle",
+     "outcome": "exit(1)",
+     "config_reads_before": [
+      [
+       "44",
+       "boot_flag_44",
+       "mobileappx!0x1064dc",
+       "0x1"
+      ],
+      [
+       "m45",
+       "vpn_monitor_enable (mobileappx)",
+       "mobileappx!0x106920",
+       "0x1"
+      ],
+      [
+       "m66",
+       "mobileappx_only_m66",
+       "mobileappx!0xc8874",
+       "0x0"
+      ],
+      [
+       "m74",
+       "exit_message_vpn",
+       "mobileappx!0xc8934",
+       "0x8080480"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 2
+  },
+  "16": {
+   "check": "SIP disabled on a Mac host: platform == macOS and csrctl active config != 0",
+   "gate": "#73 then #42 (default 0)",
+   "message": "static",
+   "status": "observed (override)",
+   "samples": [
+    "laserx"
+   ],
+   "evidence": [
+    {
+     "run": "laserx/mac_csr",
+     "override": true,
+     "event": 19611,
+     "thread": "T5",
+     "site": "laserx!0x394bc4",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=16)",
+     "config_reads_before": [
+      [
+       "70",
+       "lifecycle_flag_70",
+       "laserx!0x3918d4",
+       "0x1"
+      ],
+      [
+       "73",
+       "detector_enable_73",
+       "laserx!0x38da14",
+       "0x1"
+      ],
+      [
+       "42",
+       "detector_enable_42",
+       "laserx!0x392e58",
+       "0x0"
+      ],
+      [
+       "57",
+       "exit_message_57",
+       "laserx!0x394ba8",
+       "0x8082018"
+      ]
+     ]
+    },
+    {
+     "run": "laserx/mac_csr",
+     "override": true,
+     "event": 22532,
+     "thread": "T6",
+     "site": "laserx!0x394bc4",
+     "phase": "runloop idle",
+     "outcome": "crash_encoded_regs(code=16)",
+     "config_reads_before": [
+      [
+       "70",
+       "lifecycle_flag_70",
+       "laserx!0x3918d4",
+       "0x1"
+      ],
+      [
+       "73",
+       "detector_enable_73",
+       "laserx!0x38da14",
+       "0x1"
+      ],
+      [
+       "42",
+       "detector_enable_42",
+       "laserx!0x392e58",
+       "0x0"
+      ],
+      [
+       "57",
+       "exit_message_57",
+       "laserx!0x394ba8",
+       "0x8082018"
+      ]
+     ]
+    }
+   ],
+   "n_reports": 2
+  }
+ },
+ "observer_notifications": {
+  "libraryInjectionDetected 0x77f28": [
+   "laserx/capture",
+   "laserx/cfg18_capture",
+   "laserx/cfg30_shot",
+   "laserx/cfg50_devmode",
+   "laserx/cfg56_jb_path",
+   "laserx/clean",
+   "laserx/devmode",
+   "laserx/exc_ports",
+   "laserx/exc_ports_dbg",
+   "laserx/frida_file",
+   "laserx/frida_port",
+   "laserx/jb_path",
+   "laserx/mac",
+   "laserx/mac_csr",
+   "laserx/mac_failed_map_platform0",
+   "laserx/no_dyld",
+   "laserx/screenshot",
+   "mobileappx/capture",
+   "mobileappx/cfgm66_vpn",
+   "mobileappx/clean",
+   "mobileappx/devmode",
+   "mobileappx/frida_file",
+   "mobileappx/frida_port",
+   "mobileappx/jb_path",
+   "mobileappx/screenshot",
+   "mobileappx/vpn",
+   "newstatex/capture",
+   "newstatex/clean",
+   "newstatex/devmode",
+   "newstatex/frida_file",
+   "newstatex/frida_port",
+   "newstatex/jb_path",
+   "newstatex/mac",
+   "newstatex/mac_failed_map_platform0",
+   "newstatex/screenshot"
+  ],
+  "jailbreakStatus: 0x0": [
+   "laserx/capture",
+   "laserx/cfg18_capture",
+   "laserx/cfg30_shot",
+   "laserx/cfg50_devmode",
+   "laserx/clean",
+   "laserx/devmode",
+   "laserx/exc_ports",
+   "laserx/exc_ports_dbg",
+   "laserx/frida_port",
+   "laserx/screenshot",
+   "mobileappx/capture",
+   "mobileappx/cfgm66_vpn",
+   "mobileappx/clean",
+   "mobileappx/devmode",
+   "mobileappx/frida_port",
+   "mobileappx/screenshot",
+   "mobileappx/vpn",
+   "newstatex/capture",
+   "newstatex/clean",
+   "newstatex/devmode",
+   "newstatex/frida_port",
+   "newstatex/screenshot"
+  ],
+  "systemIntegrityProtectionStatus: 0x0": [
+   "laserx/capture",
+   "laserx/cfg18_capture",
+   "laserx/cfg30_shot",
+   "laserx/cfg50_devmode",
+   "laserx/cfg56_jb_path",
+   "laserx/exc_ports",
+   "laserx/exc_ports_dbg",
+   "laserx/frida_port",
+   "laserx/mac",
+   "laserx/mac_failed_map_platform0",
+   "laserx/no_dyld",
+   "mobileappx/capture",
+   "mobileappx/cfgm66_vpn",
+   "mobileappx/devmode",
+   "mobileappx/frida_file",
+   "mobileappx/frida_port",
+   "mobileappx/jb_path",
+   "mobileappx/vpn",
+   "newstatex/capture",
+   "newstatex/devmode",
+   "newstatex/frida_port",
+   "newstatex/mac",
+   "newstatex/screenshot"
+  ],
+  "developerModeStatus: 0x0": [
+   "laserx/capture",
+   "laserx/cfg18_capture",
+   "laserx/cfg30_shot",
+   "laserx/cfg56_jb_path",
+   "laserx/exc_ports",
+   "laserx/exc_ports_dbg",
+   "laserx/frida_port",
+   "mobileappx/capture",
+   "mobileappx/cfgm66_vpn",
+   "mobileappx/frida_file",
+   "mobileappx/frida_port",
+   "mobileappx/jb_path",
+   "mobileappx/vpn"
+  ],
+  "repackagingStatus: 0x1": [
+   "laserx/capture",
+   "laserx/cfg18_capture",
+   "laserx/cfg30_shot",
+   "laserx/cfg50_devmode",
+   "laserx/cfg56_jb_path",
+   "laserx/exc_ports",
+   "laserx/exc_ports_dbg",
+   "laserx/frida_port",
+   "laserx/jb_path",
+   "laserx/mac",
+   "laserx/mac_csr",
+   "laserx/mac_failed_map_platform0",
+   "laserx/no_dyld",
+   "mobileappx/capture",
+   "mobileappx/cfgm66_vpn",
+   "mobileappx/devmode",
+   "mobileappx/frida_file",
+   "mobileappx/frida_port",
+   "mobileappx/jb_path",
+   "mobileappx/vpn",
+   "newstatex/capture",
+   "newstatex/devmode",
+   "newstatex/frida_port",
+   "newstatex/mac",
+   "newstatex/screenshot"
+  ],
+  "debuggerStatus: 0x0": [
+   "laserx/capture",
+   "laserx/cfg18_capture",
+   "laserx/cfg30_shot",
+   "laserx/cfg50_devmode",
+   "laserx/cfg56_jb_path",
+   "laserx/exc_ports",
+   "laserx/exc_ports_dbg",
+   "laserx/frida_port",
+   "laserx/mac",
+   "laserx/mac_csr",
+   "laserx/no_dyld",
+   "mobileappx/capture",
+   "mobileappx/cfgm66_vpn",
+   "mobileappx/devmode",
+   "mobileappx/frida_file",
+   "mobileappx/frida_port",
+   "mobileappx/jb_path",
+   "mobileappx/vpn",
+   "newstatex/capture",
+   "newstatex/devmode",
+   "newstatex/frida_port",
+   "newstatex/mac",
+   "newstatex/screenshot"
+  ],
+  "screenRecordStatusChanged: 0x0": [
+   "laserx/capture",
+   "laserx/cfg18_capture",
+   "laserx/cfg30_shot",
+   "laserx/cfg50_devmode",
+   "laserx/cfg56_jb_path",
+   "laserx/clean",
+   "laserx/devmode",
+   "laserx/exc_ports",
+   "laserx/exc_ports_dbg",
+   "laserx/frida_file",
+   "laserx/frida_port",
+   "laserx/mac",
+   "laserx/mac_csr",
+   "laserx/mac_failed_map_platform0",
+   "laserx/no_dyld",
+   "laserx/screenshot",
+   "mobileappx/capture",
+   "mobileappx/cfgm66_vpn",
+   "mobileappx/clean",
+   "mobileappx/devmode",
+   "mobileappx/frida_file",
+   "mobileappx/frida_port",
+   "mobileappx/jb_path",
+   "mobileappx/screenshot",
+   "mobileappx/vpn",
+   "newstatex/capture",
+   "newstatex/clean",
+   "newstatex/devmode",
+   "newstatex/frida_port",
+   "newstatex/mac",
+   "newstatex/screenshot"
+  ],
+  "screenRecordingStatus: 0x0": [
+   "laserx/capture",
+   "laserx/cfg18_capture",
+   "laserx/cfg30_shot",
+   "laserx/cfg50_devmode",
+   "laserx/cfg56_jb_path",
+   "laserx/clean",
+   "laserx/devmode",
+   "laserx/exc_ports",
+   "laserx/exc_ports_dbg",
+   "laserx/frida_file",
+   "laserx/frida_port",
+   "laserx/mac",
+   "laserx/mac_csr",
+   "laserx/mac_failed_map_platform0",
+   "laserx/no_dyld",
+   "laserx/screenshot",
+   "mobileappx/capture",
+   "mobileappx/cfgm66_vpn",
+   "mobileappx/clean",
+   "mobileappx/devmode",
+   "mobileappx/frida_file",
+   "mobileappx/frida_port",
+   "mobileappx/jb_path",
+   "mobileappx/screenshot",
+   "mobileappx/vpn",
+   "newstatex/capture",
+   "newstatex/clean",
+   "newstatex/devmode",
+   "newstatex/frida_port",
+   "newstatex/mac",
+   "newstatex/screenshot"
+  ],
+  "screenRecordStatusChanged: 0x1": [
+   "laserx/cfg18_capture",
+   "mobileappx/capture",
+   "newstatex/capture"
+  ],
+  "screenRecordingStatus: 0x1": [
+   "laserx/cfg18_capture",
+   "mobileappx/capture",
+   "newstatex/capture"
+  ],
+  "developerModeStatus: 0x1": [
+   "laserx/cfg50_devmode",
+   "mobileappx/devmode"
+  ],
+  "jailbreakStatus: 0x1": [
+   "laserx/cfg56_jb_path",
+   "laserx/frida_file",
+   "laserx/jb_path",
+   "mobileappx/frida_file",
+   "mobileappx/jb_path"
+  ],
+  "emulatorDetected 0x77f28": [
+   "laserx/frida_port",
+   "mobileappx/frida_file",
+   "mobileappx/frida_port"
+  ],
+  "hookingFrameworksDetected 0x77f28": [
+   "laserx/mac",
+   "laserx/mac_csr",
+   "laserx/no_dyld",
+   "newstatex/mac"
+  ],
+  "systemIntegrityProtectionStatus: 0x1": [
+   "laserx/mac_csr"
+  ],
+  "screenshotDetected 0x77f28": [
+   "laserx/screenshot",
+   "mobileappx/screenshot"
+  ],
+  "VPNDetectionStatus: 0x0": [
+   "mobileappx/capture",
+   "mobileappx/frida_port"
+  ],
+  "VPNDetectionStatus: 0x1": [
+   "mobileappx/vpn"
+  ]
+ },
+ "reconciliation_config_readers_events_json": {
+  "0": "agree: run gate #55 (read =1 before the aggregator), report gate #56, message #8. Observed: newstatex/mobileappx (default #56=1) report 0 under jb_path/frida_file; laserx reports only with #56 overridden to 1, otherwise jailbreakStatus:1 notification.",
+  "3": "agree: report gate #30 (laserx read 0 -> screenshotDetected notification only; override #30=1 -> code 3). Run gate #36: newstatex sets #36=0 and registers no screenshot observer (observed).",
+  "6": "agree: report gate #18 (laserx/newstatex read 0 -> screenRecord* notifications; override -> code 6). mobileappx capture handler only notifies (screenRecordStatusChanged:1, screenRecordingStatus:1); no code-6 site.",
+  "7": "agree: #75==0 then platform pair (main exe 2, dyld 1) -> code 7, observed in laserx and newstatex with the macOS dyld.",
+  "8": "agree: run gate #28 (newstatex sets 0: no code 8 in newstatex, the frida probe thread never connects). Added: the WebSocket probe connects to 127.0.0.1:32 (not 27042) in laserx and mobileappx and looks for \"Missing operation in frida message request\" in the reply.",
+  "9": "agree: report gate #50 (default 0 -> developerModeStatus: notification only; override #50=1 -> code 9 at laserx 0x3900d4).",
+  "11": "partly differs: run gate m45 confirmed (read =1 before nw_path_monitor_create); report gate observed = mobileappx-only field m66 (getter 0x453390, read at 0xc8874; config-readers lists none). Unset -> VPNDetectionStatus:1 only; override m66=1 -> code 11 -> exit(1).",
+  "16": "agree: #73 then csrctl on a macOS host then #42 (default 0); override #42=1 -> code 16 at laserx 0x394bc4.",
+  "5": "config-readers: gate #59, msg #69 - agree. New: code 5 fires only when the dyld platform is not 2 (no dyld image, or macOS dyld); in every platform-2 run of the three samples it never fires."
+ }
+}

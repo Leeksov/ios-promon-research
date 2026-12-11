@@ -1,0 +1,44 @@
+{
+ "comment": "Rules for make_schema.py. reference_samples: builds with the canonical 79-entry tag table (field id = table position). alignments: builds with another table size, mapped onto the canonical ids by a constrained global alignment of per-position type tokens (type, lazy default, storage kind). 'anchors' are pairs fixed by code evidence (getter/reader identified in that build); 'extra' positions are fields that exist only in that build and are never aligned. Evidence for each rule is in 'why'.",
+ "reference": "laserx",
+ "reference_samples": [
+  "laserx",
+  "scrollx",
+  "magicx",
+  "reefx",
+  "newstatex"
+ ],
+ "canonical_size": 79,
+ "alignments": {
+  "76": {
+   "sample": "mobileappx",
+   "gap_penalty": -2,
+   "anchors": {
+    "4": 4,
+    "6": 6,
+    "11": 11,
+    "34": 38,
+    "35": 39,
+    "50": 53,
+    "59": 63,
+    "67": 69,
+    "69": 71,
+    "75": 77
+   },
+   "extra": {
+    "74": {
+     "name": "exit_message_vpn",
+     "type": "string",
+     "default": null,
+     "confidence": "I",
+     "meaning": "mobileappx only: string read by the VPN detector (Dd_vpn) and passed to report_fatal(11, msg) (event 11 = VPN)."
+    }
+   },
+   "why": {
+    "4,6,11,34,35,50,59,67,69": "anchors confirmed by readers in mobileappx (config-semantics REPORT section 1)",
+    "74": "config-semantics: mobileappx-only field exit_message_vpn, passed to report_fatal(11) by the VPN detector. Excluded from alignment.",
+    "75": "string field set in the mobileappx config; config-semantics mapped it to canonical #77 by hand (#77 meaning: 'mobileappx position 75'); without this anchor the type-only alignment puts #77 at 74 and #78 at 75. Inferred, not code-anchored."
+   }
+  }
+ }
+}

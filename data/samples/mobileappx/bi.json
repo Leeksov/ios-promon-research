@@ -1,0 +1,446 @@
+{
+ "sample": "mobileappx",
+ "cipher": {
+  "keyfn": "0x872448",
+  "noncefn": "0x8724fc",
+  "initfn": "0xf5748",
+  "xorfn": "0xf5b90",
+  "bi_ctor_callsite": "0x611d4c",
+  "key": "e0949c8ca667a2071221bfe4fa2cd7ffe8dd7f08f21f8766fd6b504daf9dc484",
+  "nonce": "24de02d7e0e8715b",
+  "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+ },
+ "header": {
+  "magic": "BI1\\n",
+  "nA": 0,
+  "nB": 3
+ },
+ "A_records": [],
+ "images": [
+  {
+   "uuid": "6C0D057C-9A43-37EB-8B6C-0150B9FE926D",
+   "image": "dylib",
+   "records": [
+    {
+     "type": 6,
+     "file_off": 144,
+     "size": 9141,
+     "count": 356,
+     "verified_against_dylib_binds": 356,
+     "first": [
+      [
+       "0x994000",
+       "_CFBundleGetInfoDictionary"
+      ],
+      [
+       "0x994008",
+       "_CFBundleGetMainBundle"
+      ],
+      [
+       "0x994010",
+       "_CFBundleGetValueForInfoDictionaryKey"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "uuid": "B44D0EEB-3510-360D-AF28-BC81BAC06126",
+   "image": "unknown",
+   "records": [
+    {
+     "type": 6,
+     "file_off": 9285,
+     "size": 9157,
+     "count": 357,
+     "verified_against_dylib_binds": 0,
+     "first": [
+      [
+       "0xdd8000",
+       "_CFBundleGetInfoDictionary"
+      ],
+      [
+       "0xdd8008",
+       "_CFBundleGetMainBundle"
+      ],
+      [
+       "0xdd8010",
+       "_CFBundleGetValueForInfoDictionaryKey"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "uuid": "F5285567-F87A-3611-BE05-B5E0F7EF5F9C",
+   "image": "main_executable",
+   "records": [
+    {
+     "type": 5,
+     "file_off": 18442,
+     "size": 358405,
+     "hex_head": "d11000000000000000000000d0c90000310000000000000008ca0000580000000000000036ca0000a5000000000000008aca0000cc00000000000000b8ca0000650100000000000058cb0000bf01000000000000b9cb00000002000000000000"
+    },
+    {
+     "type": 3,
+     "file_off": 376847,
+     "size": 1733,
+     "count": 108,
+     "word": 8,
+     "patches": [
+      [
+       "0x102565ad0",
+       "0x101d8f838",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565ad8",
+       "0x101d8f868",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565ae0",
+       "0x101d8f8a0",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565ae8",
+       "0x101d8f8d0",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565af0",
+       "0x101d8f900",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565af8",
+       "0x101d8f930",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b00",
+       "0x101d8f960",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b08",
+       "0x101d8f990",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b10",
+       "0x101d8f9c0",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b18",
+       "0x101d8f9f0",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b20",
+       "0x101d8fa20",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b28",
+       "0x101d8fa50",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b30",
+       "0x101d8fa80",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b38",
+       "0x101d8fab0",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b40",
+       "0x101d8fae0",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b48",
+       "0x101d8fb10",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b50",
+       "0x101d8fb40",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b58",
+       "0x101d8fb70",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b60",
+       "0x101d8fba0",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b68",
+       "0x101d8fbd0",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b70",
+       "0x101d8fc00",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b78",
+       "0x101d8fc30",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b80",
+       "0x101d8fc60",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b88",
+       "0x101d8fc90",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b90",
+       "0x101d8fcc0",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565b98",
+       "0x101d8fcf0",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565ba0",
+       "0x101d8fd20",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565ba8",
+       "0x101d8fd50",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565bb0",
+       "0x101d8fd78",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565bb8",
+       "0x101d8fda8",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565bc0",
+       "0x101d8fdd8",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565bc8",
+       "0x101d8fe08",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565bd0",
+       "0x101d8fe38",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565bd8",
+       "0x101d8fe68",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565be0",
+       "0x101d8fe98",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565be8",
+       "0x101d8fec8",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565bf0",
+       "0x101d8fef8",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565bf8",
+       "0x101d8ff28",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c00",
+       "0x101d8ff58",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c08",
+       "0x101d8ff88",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c10",
+       "0x101d8ffb8",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c18",
+       "0x101d8ffe8",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c20",
+       "0x101d90018",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c28",
+       "0x101d90048",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c30",
+       "0x101d90078",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c38",
+       "0x101d900a8",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c40",
+       "0x101d900d8",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c48",
+       "0x101d90108",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c50",
+       "0x101d90138",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ],
+      [
+       "0x102565c58",
+       "0x101d90168",
+       "0000000000000000",
+       "__mod_init_func",
+       "__text"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

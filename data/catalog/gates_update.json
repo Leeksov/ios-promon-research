@@ -1,0 +1,484 @@
+{
+ "75": {
+  "reads": {
+   "laserx": [
+    "0x12ec50 in early_boot 0x127dbc"
+   ],
+   "scrollx": [
+    "0x8ba39c in 0x8b487c"
+   ],
+   "magicx": [
+    "0x14abb4 in 0x145318"
+   ],
+   "reefx": [
+    "0x400170 in 0x3f7f74"
+   ],
+   "newstatex": [
+    "0x680638 in 0x67b930"
+   ],
+   "mobileappx": [
+    "position 72, 0x54ec30/0x55310c in 0x54e290"
+   ]
+  },
+  "only_reader": "early_boot_detector (no other code reads it; boot_main, watchdog_thread, dbg_tty_fiodtype 0x1254dc, dbg_ptrace_libc 0x1324e0 read no config field)",
+  "mac_predicate": {
+   "laserx": "0x8702d4",
+   "scrollx": "0x94f134",
+   "magicx": "0x286728",
+   "reefx": "0xc261c",
+   "newstatex": "0x74e9c0",
+   "mobileappx": "0xc4874"
+  },
+  "behaviour": {
+   "#75=1": "iOS-on-Mac predicate not called; early boot continues: hook-image scan (#5/#3), is_device_os jailbreak block, csrctl, emulator, then the debugger probes getpid+sysctl(KERN_PROC_PID) P_TRACED (svc 202), getppid (svc 39), ioctl(2,FIODTYPE) tty check, XXH64 text self-check, spin-thread PC probe (thread_self + helper thread)",
+   "#75=0, not Mac-hosted": "identical to #75=1 except one extra call to the predicate",
+   "#75=0, Mac-hosted": "report_fatal(7, #64) (mobileappx m60); every later early-boot check is skipped (no image scan, no jailbreak/csr/emulator block, no sysctl/getppid/tty/self-check/spin probe); early_boot returns 0 so boot_main skips boot_wait (integrity wait)",
+   "watchdog": "started by boot_main via pthread_wrapper in every case; boot_main call sequence differs only by boot_wait (V-emu bootmain.py, all 6)"
+  },
+  "verified": "V-emu f75.py (8 runs x 6 samples), bootmain.py (4 runs x 6 samples)"
+ },
+ "switch_b4dabf81f11b71d6": {
+  "auth_handler": [
+   {
+    "challenge": "nil challenge",
+    "webView": "0x0",
+    "completion_called": true,
+    "completion_args": {
+     "block": "0x803f0000",
+     "disposition": 2,
+     "credential": "0x0"
+    },
+    "other_calls": [],
+    "stop": "ret"
+   },
+   {
+    "challenge": "nil challenge",
+    "webView": "0x803e2000",
+    "completion_called": true,
+    "completion_args": {
+     "block": "0x803f0000",
+     "disposition": 2,
+     "credential": "0x0"
+    },
+    "other_calls": [],
+    "stop": "ret"
+   },
+   {
+    "challenge": "server-trust challenge object",
+    "webView": "0x0",
+    "completion_called": true,
+    "completion_args": {
+     "block": "0x803f0000",
+     "disposition": 2,
+     "credential": "0x0"
+    },
+    "other_calls": [],
+    "stop": "ret"
+   },
+   {
+    "challenge": "server-trust challenge object",
+    "webView": "0x803e2000",
+    "completion_called": true,
+    "completion_args": {
+     "block": "0x803f0000",
+     "disposition": 2,
+     "credential": "0x0"
+    },
+    "other_calls": [],
+    "stop": "ret"
+   },
+   {
+    "challenge": "client-cert challenge object",
+    "webView": "0x0",
+    "completion_called": true,
+    "completion_args": {
+     "block": "0x803f0000",
+     "disposition": 2,
+     "credential": "0x0"
+    },
+    "other_calls": [],
+    "stop": "ret"
+   },
+   {
+    "challenge": "client-cert challenge object",
+    "webView": "0x803e2000",
+    "completion_called": true,
+    "completion_args": {
+     "block": "0x803f0000",
+     "disposition": 2,
+     "credential": "0x0"
+    },
+    "other_calls": [],
+    "stop": "ret"
+   }
+  ],
+  "did_commit": {
+   "flag_before": 0,
+   "flag_after": 1,
+   "calls": 0
+  },
+  "probe": [
+   {
+    "flag": 0,
+    "ret": 0,
+    "stop": "ret",
+    "ncalls": 1
+   },
+   {
+    "flag": 1,
+    "ret": 1,
+    "stop": "ret",
+    "ncalls": 0
+   }
+  ],
+  "check": [
+   {
+    "switch": 0,
+    "probe_ret": 0,
+    "probe_called": false,
+    "switch_read": [
+     "sw:b4dabf81f11b71d6"
+    ],
+    "check_ret": 0,
+    "stop": "ret"
+   },
+   {
+    "switch": 0,
+    "probe_ret": 1,
+    "probe_called": false,
+    "switch_read": [
+     "sw:b4dabf81f11b71d6"
+    ],
+    "check_ret": 0,
+    "stop": "ret"
+   },
+   {
+    "switch": 1,
+    "probe_ret": 0,
+    "probe_called": true,
+    "switch_read": [
+     "sw:b4dabf81f11b71d6"
+    ],
+    "check_ret": 0,
+    "stop": "ret"
+   },
+   {
+    "switch": 1,
+    "probe_ret": 1,
+    "probe_called": true,
+    "switch_read": [
+     "sw:b4dabf81f11b71d6"
+    ],
+    "check_ret": 1,
+    "stop": "ret"
+   }
+  ]
+ },
+ "switch_9f49434943a20f57": {
+  "sample": "mobileappx",
+  "sites": [
+   "0x685b68",
+   "0x685ef4 (swids)"
+  ],
+  "function": "0x685b3c = +0x10 check of the 5th monitor check object (vtable 0x9bbf50, record +0x20 0x6860c4)",
+  "emulation": [
+   {
+    "switch": 0,
+    "case": "page mapped, untouched (vec=0)",
+    "check_ret": 0,
+    "sticky_after": 0,
+    "calls": [],
+    "switch_reads": [
+     "sw:9f49434943a20f57"
+    ],
+    "stop": "ret"
+   },
+   {
+    "switch": 0,
+    "case": "page mapped, reported resident (vec=1)",
+    "check_ret": 0,
+    "sticky_after": 0,
+    "calls": [],
+    "switch_reads": [
+     "sw:9f49434943a20f57"
+    ],
+    "stop": "ret"
+   },
+   {
+    "switch": 0,
+    "case": "mincore fails (-1)",
+    "check_ret": 0,
+    "sticky_after": 0,
+    "calls": [],
+    "switch_reads": [
+     "sw:9f49434943a20f57"
+    ],
+    "stop": "ret"
+   },
+   {
+    "switch": 0,
+    "case": "mmap failed (page ptr 0)",
+    "check_ret": 0,
+    "sticky_after": 0,
+    "calls": [],
+    "switch_reads": [
+     "sw:9f49434943a20f57"
+    ],
+    "stop": "ret"
+   },
+   {
+    "switch": 0,
+    "case": "sticky flag already set",
+    "check_ret": 0,
+    "sticky_after": 1,
+    "calls": [],
+    "switch_reads": [
+     "sw:9f49434943a20f57"
+    ],
+    "stop": "ret"
+   },
+   {
+    "switch": 1,
+    "case": "page mapped, untouched (vec=0)",
+    "check_ret": 0,
+    "sticky_after": 0,
+    "calls": [
+     "getpagesize",
+     "mincore(0x80000000,0x4000)"
+    ],
+    "switch_reads": [
+     "sw:9f49434943a20f57"
+    ],
+    "stop": "ret"
+   },
+   {
+    "switch": 1,
+    "case": "page mapped, reported resident (vec=1)",
+    "check_ret": 1,
+    "sticky_after": 1,
+    "calls": [
+     "getpagesize",
+     "mincore(0x80000000,0x4000)"
+    ],
+    "switch_reads": [
+     "sw:9f49434943a20f57"
+    ],
+    "stop": "ret"
+   },
+   {
+    "switch": 1,
+    "case": "mincore fails (-1)",
+    "check_ret": 0,
+    "sticky_after": 0,
+    "calls": [
+     "getpagesize",
+     "mincore(0x80000000,0x4000)"
+    ],
+    "switch_reads": [
+     "sw:9f49434943a20f57"
+    ],
+    "stop": "ret"
+   },
+   {
+    "switch": 1,
+    "case": "mmap failed (page ptr 0)",
+    "check_ret": 0,
+    "sticky_after": 0,
+    "calls": [],
+    "switch_reads": [
+     "sw:9f49434943a20f57"
+    ],
+    "stop": "ret"
+   },
+   {
+    "switch": 1,
+    "case": "sticky flag already set",
+    "check_ret": 1,
+    "sticky_after": 1,
+    "calls": [],
+    "switch_reads": [
+     "sw:9f49434943a20f57"
+    ],
+    "stop": "ret"
+   }
+  ]
+ },
+ "switch_f1c9c224767dd02d": {
+  "sample": "mobileappx",
+  "site": "0x77b9ec in the jailbreak aggregator 0x7781d4",
+  "emulation": [
+   {
+    "switch": 0,
+    "case": "all pids: kill ok (0)",
+    "kills": [],
+    "detstate_set(id,flags)": [
+     [
+      1,
+      12
+     ]
+    ],
+    "stop": "tail-out@0 lr=0",
+    "fatal": []
+   },
+   {
+    "switch": 0,
+    "case": "all pids: -1 EPERM",
+    "kills": [],
+    "detstate_set(id,flags)": [
+     [
+      1,
+      12
+     ]
+    ],
+    "stop": "tail-out@0 lr=0",
+    "fatal": []
+   },
+   {
+    "switch": 0,
+    "case": "all pids: -1 ESRCH",
+    "kills": [],
+    "detstate_set(id,flags)": [
+     [
+      1,
+      12
+     ]
+    ],
+    "stop": "tail-out@0 lr=0",
+    "fatal": []
+   },
+   {
+    "switch": 0,
+    "case": "pid 2 ok, rest EPERM",
+    "kills": [],
+    "detstate_set(id,flags)": [
+     [
+      1,
+      12
+     ]
+    ],
+    "stop": "tail-out@0 lr=0",
+    "fatal": []
+   },
+   {
+    "switch": 1,
+    "case": "all pids: kill ok (0)",
+    "kills": [
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ]
+    ],
+    "detstate_set(id,flags)": [
+     [
+      1,
+      4
+     ]
+    ],
+    "stop": "tail-out@0 lr=0",
+    "fatal": []
+   },
+   {
+    "switch": 1,
+    "case": "all pids: -1 EPERM",
+    "kills": [
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ]
+    ],
+    "detstate_set(id,flags)": [
+     [
+      1,
+      4
+     ]
+    ],
+    "stop": "tail-out@0 lr=0",
+    "fatal": []
+   },
+   {
+    "switch": 1,
+    "case": "all pids: -1 ESRCH",
+    "kills": [
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ]
+    ],
+    "detstate_set(id,flags)": [
+     [
+      1,
+      12
+     ]
+    ],
+    "stop": "tail-out@0 lr=0",
+    "fatal": []
+   },
+   {
+    "switch": 1,
+    "case": "pid 2 ok, rest EPERM",
+    "kills": [
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ]
+    ],
+    "detstate_set(id,flags)": [
+     [
+      1,
+      4
+     ]
+    ],
+    "stop": "tail-out@0 lr=0",
+    "fatal": []
+   }
+  ]
+ }
+}

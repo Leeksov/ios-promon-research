@@ -1,0 +1,111 @@
+{
+ "sample": "reefx",
+ "cipher": {
+  "keyfn": "0x81aa2c",
+  "noncefn": "0x81aae0",
+  "initfn": "0x4db008",
+  "xorfn": "0x4db434",
+  "bi_ctor_callsite": "0x88437c",
+  "key": "da6098dd71f80b653fa90a75f0236d513b1b9b88a34bd5c1dbd3fd5b8247ca48",
+  "nonce": "1ba9ed8c1de71c50",
+  "algorithm": "Salsa20-family core (rotl 7/9/13/18, obfuscated state constants), seekable by file offset"
+ },
+ "header": {
+  "magic": "BI1\\n",
+  "nA": 0,
+  "nB": 2
+ },
+ "A_records": [],
+ "images": [
+  {
+   "uuid": "63FC991E-C897-37DF-9932-89DBBF92BDD0",
+   "image": "dylib",
+   "records": [
+    {
+     "type": 6,
+     "file_off": 92,
+     "size": 9355,
+     "count": 364,
+     "verified_against_dylib_binds": 364,
+     "first": [
+      [
+       "0x924000",
+       "_CFBundleGetInfoDictionary"
+      ],
+      [
+       "0x924008",
+       "_CFBundleGetMainBundle"
+      ],
+      [
+       "0x924010",
+       "_CFBundleGetValueForInfoDictionaryKey"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "uuid": "E842624E-87F5-3DA3-89C3-CFB4D8E2E5F2",
+   "image": "main_executable",
+   "records": [
+    {
+     "type": 2,
+     "file_off": 9447,
+     "size": 90208,
+     "count": 1754,
+     "parsed_bytes": 90208,
+     "slots_zero_in_exe": 1754,
+     "sections": {
+      "__got": 1754
+     },
+     "top_libraries": [
+      [
+       "/usr/lib/swift/libswiftCore.dylib",
+       429
+      ],
+      [
+       "/usr/lib/libSystem.B.dylib",
+       357
+      ],
+      [
+       "/usr/lib/swift/libswiftFoundation.dylib",
+       306
+      ],
+      [
+       "/usr/lib/libc++.1.dylib",
+       143
+      ],
+      [
+       "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+       86
+      ],
+      [
+       "/usr/lib/libobjc.A.dylib",
+       72
+      ]
+     ],
+     "first": [
+      [
+       "0x101836410",
+       2,
+       0,
+       "_$sS2SycfC"
+      ],
+      [
+       "0x101836418",
+       2,
+       0,
+       "_$sS2ayxGycfC"
+      ],
+      [
+       "0x101836420",
+       2,
+       0,
+       "_$sSD11descriptionSSvg"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

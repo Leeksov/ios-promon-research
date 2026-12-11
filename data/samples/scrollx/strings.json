@@ -1,0 +1,9801 @@
+{
+ "summary": {
+  "roots": 1224,
+  "text": 1077,
+  "binary": 147
+ },
+ "strings": [
+  {
+   "root": "0x84438",
+   "callsites": [
+    "0x844f4"
+   ],
+   "kind": "text",
+   "text": "security.mac.amfi.developer_mode_status"
+  },
+  {
+   "root": "0x9adfc",
+   "callsites": [
+    "0x9af7c"
+   ],
+   "kind": "text",
+   "text": "/"
+  },
+  {
+   "root": "0x9ae58",
+   "callsites": [
+    "0x9b030"
+   ],
+   "kind": "text",
+   "text": "/usr/lib"
+  },
+  {
+   "root": "0x9aec0",
+   "callsites": [
+    "0x9b0e4"
+   ],
+   "kind": "text",
+   "text": "/binpack"
+  },
+  {
+   "root": "0x9bf6c",
+   "callsites": [
+    "0x9c5cc"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x9bfd4",
+   "callsites": [
+    "0x9c680"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x9c03c",
+   "callsites": [
+    "0x9ccd4"
+   ],
+   "kind": "text",
+   "text": "NSBundle"
+  },
+  {
+   "root": "0x9c0a4",
+   "callsites": [
+    "0x9cd88"
+   ],
+   "kind": "text",
+   "text": "mainBundle"
+  },
+  {
+   "root": "0x9c10c",
+   "callsites": [
+    "0x9ce3c"
+   ],
+   "kind": "text",
+   "text": "bundleIdentifier"
+  },
+  {
+   "root": "0x9c174",
+   "callsites": [
+    "0x9cef0"
+   ],
+   "kind": "text",
+   "text": "fileSystemRepresentation"
+  },
+  {
+   "root": "0x9c1dc",
+   "callsites": [
+    "0x9cfa4"
+   ],
+   "kind": "text",
+   "text": "/"
+  },
+  {
+   "root": "0x9c238",
+   "callsites": [
+    "0x9c734"
+   ],
+   "kind": "text",
+   "text": "stringByExpandingTildeInPath"
+  },
+  {
+   "root": "0x9c2a0",
+   "callsites": [
+    "0x9c7e8"
+   ],
+   "kind": "text",
+   "text": "UTF8String"
+  },
+  {
+   "root": "0x9c308",
+   "callsites": [
+    "0x9c89c"
+   ],
+   "kind": "text",
+   "text": "~/Documents"
+  },
+  {
+   "root": "0x9c370",
+   "callsites": [
+    "0x9c950"
+   ],
+   "kind": "text",
+   "text": "NSFileManager"
+  },
+  {
+   "root": "0x9c3d8",
+   "callsites": [
+    "0x9ca04"
+   ],
+   "kind": "text",
+   "text": "defaultManager"
+  },
+  {
+   "root": "0x9c440",
+   "callsites": [
+    "0x9cab8"
+   ],
+   "kind": "text",
+   "text": "URLsForDirectory:inDomains:"
+  },
+  {
+   "root": "0x9c4a8",
+   "callsites": [
+    "0x9cb6c"
+   ],
+   "kind": "text",
+   "text": "count"
+  },
+  {
+   "root": "0x9c510",
+   "callsites": [
+    "0x9cc20"
+   ],
+   "kind": "text",
+   "text": "objectAtIndex:"
+  },
+  {
+   "root": "0xa4e74",
+   "callsites": [
+    "0xa6770"
+   ],
+   "kind": "binary",
+   "hex": "dca8111700000000"
+  },
+  {
+   "root": "0xa4edc",
+   "callsites": [
+    "0xa6824"
+   ],
+   "kind": "binary",
+   "hex": "f897a53300000000"
+  },
+  {
+   "root": "0xa4f44",
+   "callsites": [
+    "0xa68d8"
+   ],
+   "kind": "text",
+   "text": "iOS"
+  },
+  {
+   "root": "0xa4fac",
+   "callsites": [
+    "0xa698c"
+   ],
+   "kind": "text",
+   "text": "macOS"
+  },
+  {
+   "root": "0xa5014",
+   "callsites": [
+    "0xa6a40"
+   ],
+   "kind": "text",
+   "text": "tvOS"
+  },
+  {
+   "root": "0xa507c",
+   "callsites": [
+    "0xa6af4"
+   ],
+   "kind": "text",
+   "text": "visionOS"
+  },
+  {
+   "root": "0xa50e4",
+   "callsites": [
+    "0xa6ba8"
+   ],
+   "kind": "text",
+   "text": "watchOS"
+  },
+  {
+   "root": "0xa514c",
+   "callsites": [
+    "0xa6c5c"
+   ],
+   "kind": "text",
+   "text": "Generic x86"
+  },
+  {
+   "root": "0xa51b4",
+   "callsites": [
+    "0xa6d10"
+   ],
+   "kind": "text",
+   "text": "Generic x86-64"
+  },
+  {
+   "root": "0xa521c",
+   "callsites": [
+    "0xa6dc4"
+   ],
+   "kind": "text",
+   "text": "x86-64 haswell"
+  },
+  {
+   "root": "0xa5284",
+   "callsites": [
+    "0xa6e78"
+   ],
+   "kind": "text",
+   "text": "Generic ARM"
+  },
+  {
+   "root": "0xa52ec",
+   "callsites": [
+    "0xa6f2c"
+   ],
+   "kind": "text",
+   "text": "ARMv7-A/ARMv7-R"
+  },
+  {
+   "root": "0xa5354",
+   "callsites": [
+    "0xa6fe0"
+   ],
+   "kind": "text",
+   "text": "ARMv7-F"
+  },
+  {
+   "root": "0xa53bc",
+   "callsites": [
+    "0xa7094"
+   ],
+   "kind": "text",
+   "text": "ARMv7-K"
+  },
+  {
+   "root": "0xa5424",
+   "callsites": [
+    "0xa7148"
+   ],
+   "kind": "text",
+   "text": "ARMv8"
+  },
+  {
+   "root": "0xa548c",
+   "callsites": [
+    "0xa71fc"
+   ],
+   "kind": "text",
+   "text": "Generic ARM64"
+  },
+  {
+   "root": "0xa54f4",
+   "callsites": [
+    "0xa72b0"
+   ],
+   "kind": "text",
+   "text": "ARM64v8"
+  },
+  {
+   "root": "0xa555c",
+   "callsites": [
+    "0xa7364"
+   ],
+   "kind": "text",
+   "text": "ARM64v8+lib64/ptrauth-abi"
+  },
+  {
+   "root": "0xa55c4",
+   "callsites": [
+    "0xa7418"
+   ],
+   "kind": "text",
+   "text": "ARM64e"
+  },
+  {
+   "root": "0xa562c",
+   "callsites": [
+    "0xa74cc"
+   ],
+   "kind": "text",
+   "text": "ARM64e+lib64/ptrauth-abi"
+  },
+  {
+   "root": "0xa5694",
+   "callsites": [
+    "0xa7580"
+   ],
+   "kind": "text",
+   "text": "Unknown architecture"
+  },
+  {
+   "root": "0xa56fc",
+   "callsites": [
+    "0xa7634"
+   ],
+   "kind": "text",
+   "text": "NSLocale"
+  },
+  {
+   "root": "0xa5764",
+   "callsites": [
+    "0xa76e8"
+   ],
+   "kind": "text",
+   "text": "currentLocale"
+  },
+  {
+   "root": "0xa57cc",
+   "callsites": [
+    "0xa779c"
+   ],
+   "kind": "text",
+   "text": "languageCode"
+  },
+  {
+   "root": "0xa5834",
+   "callsites": [
+    "0xa7850"
+   ],
+   "kind": "text",
+   "text": "UTF8String"
+  },
+  {
+   "root": "0xa589c",
+   "callsites": [
+    "0xa7904"
+   ],
+   "kind": "text",
+   "text": "regionCode"
+  },
+  {
+   "root": "0xa5904",
+   "callsites": [
+    "0xa79b8"
+   ],
+   "kind": "text",
+   "text": "countryCode"
+  },
+  {
+   "root": "0xa596c",
+   "callsites": [
+    "0xa7a6c"
+   ],
+   "kind": "text",
+   "text": "NSTimeZone"
+  },
+  {
+   "root": "0xa59d4",
+   "callsites": [
+    "0xa7b20"
+   ],
+   "kind": "text",
+   "text": "resetSystemTimeZone"
+  },
+  {
+   "root": "0xa5a3c",
+   "callsites": [
+    "0xa7bd4"
+   ],
+   "kind": "text",
+   "text": "systemTimeZone"
+  },
+  {
+   "root": "0xa5aa4",
+   "callsites": [
+    "0xa7c88"
+   ],
+   "kind": "text",
+   "text": "name"
+  },
+  {
+   "root": "0xa5b0c",
+   "callsites": [
+    "0xa7d3c"
+   ],
+   "kind": "text",
+   "text": "secondsFromGMT"
+  },
+  {
+   "root": "0xa5b74",
+   "callsites": [
+    "0xa7df0"
+   ],
+   "kind": "text",
+   "text": "hw.logicalcpu_max"
+  },
+  {
+   "root": "0xa5bdc",
+   "callsites": [
+    "0xa7ea4"
+   ],
+   "kind": "text",
+   "text": "hw.memsize"
+  },
+  {
+   "root": "0xa5c44",
+   "callsites": [
+    "0xa7f58"
+   ],
+   "kind": "text",
+   "text": "emulatorDetected"
+  },
+  {
+   "root": "0xa5cac",
+   "callsites": [
+    "0xa800c"
+   ],
+   "kind": "text",
+   "text": "screenshotDetected"
+  },
+  {
+   "root": "0xa5d14",
+   "callsites": [
+    "0xa80c0"
+   ],
+   "kind": "text",
+   "text": "libraryInjectionPrevented"
+  },
+  {
+   "root": "0xa5d7c",
+   "callsites": [
+    "0xa8174"
+   ],
+   "kind": "text",
+   "text": "libraryInjectionDetected"
+  },
+  {
+   "root": "0xa5de4",
+   "callsites": [
+    "0xa8228"
+   ],
+   "kind": "text",
+   "text": "hookingFrameworksDetected"
+  },
+  {
+   "root": "0xa5e4c",
+   "callsites": [
+    "0xa82dc"
+   ],
+   "kind": "text",
+   "text": "jailbreakStatus:"
+  },
+  {
+   "root": "0xa5eb4",
+   "callsites": [
+    "0xa8390"
+   ],
+   "kind": "text",
+   "text": "debuggerStatus:"
+  },
+  {
+   "root": "0xa5f1c",
+   "callsites": [
+    "0xa8444"
+   ],
+   "kind": "text",
+   "text": "repackagingStatus:"
+  },
+  {
+   "root": "0xa5f84",
+   "callsites": [
+    "0xa84f8"
+   ],
+   "kind": "text",
+   "text": "screenRecordStatusChanged:"
+  },
+  {
+   "root": "0xa5fec",
+   "callsites": [
+    "0xa85ac"
+   ],
+   "kind": "text",
+   "text": "screenRecordingStatus:"
+  },
+  {
+   "root": "0xa6054",
+   "callsites": [
+    "0xa8660"
+   ],
+   "kind": "text",
+   "text": "developerModeStatus:"
+  },
+  {
+   "root": "0xa60bc",
+   "callsites": [
+    "0xa8714"
+   ],
+   "kind": "text",
+   "text": ":"
+  },
+  {
+   "root": "0xa6118",
+   "callsites": [
+    "0xa87c8"
+   ],
+   "kind": "text",
+   "text": "/"
+  },
+  {
+   "root": "0xa6174",
+   "callsites": [
+    "0xa887c"
+   ],
+   "kind": "text",
+   "text": "https://"
+  },
+  {
+   "root": "0xa61dc",
+   "callsites": [
+    "0xa8930"
+   ],
+   "kind": "text",
+   "text": "google.com"
+  },
+  {
+   "root": "0xa6244",
+   "callsites": [
+    "0xa89e4"
+   ],
+   "kind": "text",
+   "text": "(no insight)"
+  },
+  {
+   "root": "0xa62ac",
+   "callsites": [
+    "0xa64a0"
+   ],
+   "kind": "binary",
+   "hex": "fce0512b00000000"
+  },
+  {
+   "root": "0xa6314",
+   "callsites": [
+    "0xa6554"
+   ],
+   "kind": "binary",
+   "hex": "c24ad12400000000"
+  },
+  {
+   "root": "0xa637c",
+   "callsites": [
+    "0xa6608"
+   ],
+   "kind": "binary",
+   "hex": "becc6f1f00000000"
+  },
+  {
+   "root": "0xa63e4",
+   "callsites": [
+    "0xa66bc"
+   ],
+   "kind": "binary",
+   "hex": "6274840d00000000"
+  },
+  {
+   "root": "0xc8140",
+   "callsites": [
+    "0xc824c"
+   ],
+   "kind": "text",
+   "text": "\n"
+  },
+  {
+   "root": "0xc819c",
+   "callsites": [
+    "0xc8300"
+   ],
+   "kind": "text",
+   "text": ";"
+  },
+  {
+   "root": "0xcb888",
+   "callsites": [
+    "0xcb944"
+   ],
+   "kind": "text",
+   "text": "com.apple.MobileBackup"
+  },
+  {
+   "root": "0xd4454",
+   "callsites": [
+    "0xd45e0"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/system/libsystem_kernel.dylib"
+  },
+  {
+   "root": "0xd44bc",
+   "callsites": [
+    "0xd4694"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/system/libsystem_c.dylib"
+  },
+  {
+   "root": "0xd4524",
+   "callsites": [
+    "0xd4748"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/system/libdyld.dylib"
+  },
+  {
+   "root": "0xd89bc",
+   "callsites": [
+    "0xd8a78"
+   ],
+   "kind": "text",
+   "text": "Security.framework"
+  },
+  {
+   "root": "0xe2140",
+   "callsites": [
+    "0xe22cc"
+   ],
+   "kind": "text",
+   "text": "/System/Library/Frameworks/CFNetwork.framework/CFNetwork"
+  },
+  {
+   "root": "0xe21a8",
+   "callsites": [
+    "0xe2380"
+   ],
+   "kind": "text",
+   "text": "CFNetworkCopyProxiesForURL"
+  },
+  {
+   "root": "0xe2210",
+   "callsites": [
+    "0xe2434"
+   ],
+   "kind": "text",
+   "text": "CFNetworkCopySystemProxySettings"
+  },
+  {
+   "root": "0x113150",
+   "callsites": [
+    "0x113e0c"
+   ],
+   "kind": "text",
+   "text": "pinServerCertificate"
+  },
+  {
+   "root": "0x1131b8",
+   "callsites": [
+    "0x113ec0"
+   ],
+   "kind": "text",
+   "text": "verifyUsingRootCACertificate"
+  },
+  {
+   "root": "0x113220",
+   "callsites": [
+    "0x114514"
+   ],
+   "kind": "text",
+   "text": "GET"
+  },
+  {
+   "root": "0x113288",
+   "callsites": [
+    "0x1145c8"
+   ],
+   "kind": "text",
+   "text": "https"
+  },
+  {
+   "root": "0x1132f0",
+   "callsites": [
+    "0x11467c"
+   ],
+   "kind": "text",
+   "text": "http"
+  },
+  {
+   "root": "0x113358",
+   "callsites": [
+    "0x114730"
+   ],
+   "kind": "text",
+   "text": "If-Modified-Since"
+  },
+  {
+   "root": "0x1133c0",
+   "callsites": [
+    "0x1147e4"
+   ],
+   "kind": "text",
+   "text": "Content-Length"
+  },
+  {
+   "root": "0x113428",
+   "callsites": [
+    "0x114898"
+   ],
+   "kind": "text",
+   "text": "User-Agent"
+  },
+  {
+   "root": "0x113490",
+   "callsites": [
+    "0x11494c"
+   ],
+   "kind": "text",
+   "text": "Shield/"
+  },
+  {
+   "root": "0x1134f8",
+   "callsites": [
+    "0x114a00"
+   ],
+   "kind": "text",
+   "text": "."
+  },
+  {
+   "root": "0x113554",
+   "callsites": [
+    "0x114ab4"
+   ],
+   "kind": "text",
+   "text": " ("
+  },
+  {
+   "root": "0x1135bc",
+   "callsites": [
+    "0x114b68"
+   ],
+   "kind": "text",
+   "text": ")"
+  },
+  {
+   "root": "0x113618",
+   "callsites": [
+    "0x113f74"
+   ],
+   "kind": "text",
+   "text": "none"
+  },
+  {
+   "root": "0x113680",
+   "callsites": [
+    "0x114c1c"
+   ],
+   "kind": "text",
+   "text": "Host"
+  },
+  {
+   "root": "0x1136e8",
+   "callsites": [
+    "0x114cd0"
+   ],
+   "kind": "text",
+   "text": "Accept"
+  },
+  {
+   "root": "0x113750",
+   "callsites": [
+    "0x114d84"
+   ],
+   "kind": "text",
+   "text": "*/*"
+  },
+  {
+   "root": "0x1137b8",
+   "callsites": [
+    "0x114e38"
+   ],
+   "kind": "text",
+   "text": "Connection"
+  },
+  {
+   "root": "0x113820",
+   "callsites": [
+    "0x114eec"
+   ],
+   "kind": "text",
+   "text": "close"
+  },
+  {
+   "root": "0x113888",
+   "callsites": [
+    "0x114fa0"
+   ],
+   "kind": "text",
+   "text": "\r\n\r\n"
+  },
+  {
+   "root": "0x1138f0",
+   "callsites": [
+    "0x115054"
+   ],
+   "kind": "text",
+   "text": "Transfer-Encoding"
+  },
+  {
+   "root": "0x113958",
+   "callsites": [
+    "0x115108"
+   ],
+   "kind": "text",
+   "text": "chunked"
+  },
+  {
+   "root": "0x1139c0",
+   "callsites": [
+    "0x1151bc"
+   ],
+   "kind": "text",
+   "text": " "
+  },
+  {
+   "root": "0x113a1c",
+   "callsites": [
+    "0x115270"
+   ],
+   "kind": "text",
+   "text": "Last-Modified"
+  },
+  {
+   "root": "0x113a84",
+   "callsites": [
+    "0x114028"
+   ],
+   "kind": "text",
+   "text": "\n"
+  },
+  {
+   "root": "0x113ae0",
+   "callsites": [
+    "0x115324"
+   ],
+   "kind": "text",
+   "text": "Date"
+  },
+  {
+   "root": "0x113b48",
+   "callsites": [
+    "0x1140dc"
+   ],
+   "kind": "text",
+   "text": "\r\n"
+  },
+  {
+   "root": "0x113bb0",
+   "callsites": [
+    "0x114190"
+   ],
+   "kind": "text",
+   "text": "url:"
+  },
+  {
+   "root": "0x113c18",
+   "callsites": [
+    "0x114244"
+   ],
+   "kind": "text",
+   "text": "lastmod:"
+  },
+  {
+   "root": "0x113c80",
+   "callsites": [
+    "0x1142f8"
+   ],
+   "kind": "text",
+   "text": "date:"
+  },
+  {
+   "root": "0x113ce8",
+   "callsites": [
+    "0x1143ac"
+   ],
+   "kind": "text",
+   "text": "\ndate:"
+  },
+  {
+   "root": "0x113d50",
+   "callsites": [
+    "0x114460"
+   ],
+   "kind": "text",
+   "text": "\nlastmod:"
+  },
+  {
+   "root": "0x15835c",
+   "callsites": [
+    "0x1587c0"
+   ],
+   "kind": "text",
+   "text": "__objc_nlclslist"
+  },
+  {
+   "root": "0x1583c4",
+   "callsites": [
+    "0x158e14"
+   ],
+   "kind": "binary",
+   "hex": "3c06d82200000000"
+  },
+  {
+   "root": "0x15842c",
+   "callsites": [
+    "0x158874"
+   ],
+   "kind": "text",
+   "text": "__objc_nlcatlist"
+  },
+  {
+   "root": "0x158494",
+   "callsites": [
+    "0x158928"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/libSystem.B.dylib"
+  },
+  {
+   "root": "0x1584fc",
+   "callsites": [
+    "0x1589dc"
+   ],
+   "kind": "text",
+   "text": "_fstat"
+  },
+  {
+   "root": "0x158564",
+   "callsites": [
+    "0x158a90"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/system/libdyld.dylib"
+  },
+  {
+   "root": "0x1585cc",
+   "callsites": [
+    "0x158b44"
+   ],
+   "kind": "text",
+   "text": "__dyld4"
+  },
+  {
+   "root": "0x158634",
+   "callsites": [
+    "0x158bf8"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/dyld"
+  },
+  {
+   "root": "0x15869c",
+   "callsites": [
+    "0x158cac"
+   ],
+   "kind": "text",
+   "text": "__ZN5dyld44APIs25_dyld_lookup_section_infoEPK11mach_headerP29_dyld_section_location_info_s27_dyld_section_location_kind"
+  },
+  {
+   "root": "0x158704",
+   "callsites": [
+    "0x158d60"
+   ],
+   "kind": "binary",
+   "hex": "3c06d82200000000"
+  },
+  {
+   "root": "0x164408",
+   "callsites": [
+    "0x1644c4"
+   ],
+   "kind": "binary",
+   "hex": "d279f60700000000"
+  },
+  {
+   "root": "0x164d08",
+   "callsites": [
+    "0x164fb4"
+   ],
+   "kind": "text",
+   "text": "://"
+  },
+  {
+   "root": "0x164d70",
+   "callsites": [
+    "0x165068"
+   ],
+   "kind": "text",
+   "text": "/"
+  },
+  {
+   "root": "0x164dcc",
+   "callsites": [
+    "0x16511c"
+   ],
+   "kind": "text",
+   "text": ":"
+  },
+  {
+   "root": "0x164e28",
+   "callsites": [
+    "0x1651d0"
+   ],
+   "kind": "text",
+   "text": "https"
+  },
+  {
+   "root": "0x164e90",
+   "callsites": [
+    "0x165284"
+   ],
+   "kind": "text",
+   "text": "443"
+  },
+  {
+   "root": "0x164ef8",
+   "callsites": [
+    "0x165338"
+   ],
+   "kind": "text",
+   "text": "80"
+  },
+  {
+   "root": "0x16f0d0",
+   "callsites": [
+    "0x16f18c"
+   ],
+   "kind": "text",
+   "text": ".new"
+  },
+  {
+   "root": "0x182c1c",
+   "callsites": [
+    "0x1835f0"
+   ],
+   "kind": "text",
+   "text": "@:@"
+  },
+  {
+   "root": "0x182c84",
+   "callsites": [
+    "0x1836a4"
+   ],
+   "kind": "text",
+   "text": "NSNotificationCenter"
+  },
+  {
+   "root": "0x182cec",
+   "callsites": [
+    "0x183758"
+   ],
+   "kind": "text",
+   "text": "defaultCenter"
+  },
+  {
+   "root": "0x182d54",
+   "callsites": [
+    "0x18380c"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x182dbc",
+   "callsites": [
+    "0x1838c0"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x182e24",
+   "callsites": [
+    "0x183974"
+   ],
+   "kind": "text",
+   "text": "UIApplicationUserDidTakeScreenshotNotification"
+  },
+  {
+   "root": "0x182e8c",
+   "callsites": [
+    "0x183a28"
+   ],
+   "kind": "text",
+   "text": "addObserver:selector:name:object:"
+  },
+  {
+   "root": "0x182ef4",
+   "callsites": [
+    "0x1831b8"
+   ],
+   "kind": "binary",
+   "hex": "205d943d00000000"
+  },
+  {
+   "root": "0x182f5c",
+   "callsites": [
+    "0x18326c"
+   ],
+   "kind": "binary",
+   "hex": "28db590c00000000"
+  },
+  {
+   "root": "0x182fc4",
+   "callsites": [
+    "0x183320"
+   ],
+   "kind": "binary",
+   "hex": "8e3baf2d00000000"
+  },
+  {
+   "root": "0x18302c",
+   "callsites": [
+    "0x1833d4"
+   ],
+   "kind": "text",
+   "text": "NSObject"
+  },
+  {
+   "root": "0x183094",
+   "callsites": [
+    "0x183488"
+   ],
+   "kind": "text",
+   "text": "ScreenshotMonitor"
+  },
+  {
+   "root": "0x1830fc",
+   "callsites": [
+    "0x18353c"
+   ],
+   "kind": "text",
+   "text": "screenshotTaken"
+  },
+  {
+   "root": "0x1c97fc",
+   "callsites": [
+    "0x1c99f0"
+   ],
+   "kind": "text",
+   "text": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+  },
+  {
+   "root": "0x1c9864",
+   "callsites": [
+    "0x1c9aa4"
+   ],
+   "kind": "text",
+   "text": "-----BEGIN "
+  },
+  {
+   "root": "0x1c98cc",
+   "callsites": [
+    "0x1c9b58"
+   ],
+   "kind": "text",
+   "text": "-----"
+  },
+  {
+   "root": "0x1c9934",
+   "callsites": [
+    "0x1c9c0c"
+   ],
+   "kind": "text",
+   "text": "-----END "
+  },
+  {
+   "root": "0x1df7b4",
+   "callsites": [
+    "0x1df8d8"
+   ],
+   "kind": "binary",
+   "hex": "84c7c68b35c02f777a2eb2b1ce450cc5"
+  },
+  {
+   "root": "0x1df81c",
+   "callsites": [
+    "0x1df98c"
+   ],
+   "kind": "binary",
+   "hex": "84c7c68b35c02f757e2eb2b1ce450cc5"
+  },
+  {
+   "root": "0x3626a0",
+   "callsites": [
+    "0x3628fc"
+   ],
+   "kind": "binary",
+   "hex": "e8dc971b00000000"
+  },
+  {
+   "root": "0x362708",
+   "callsites": [
+    "0x3629b0"
+   ],
+   "kind": "binary",
+   "hex": "aeaba60000000000"
+  },
+  {
+   "root": "0x362770",
+   "callsites": [
+    "0x362a64"
+   ],
+   "kind": "binary",
+   "hex": "a2acc30500000000"
+  },
+  {
+   "root": "0x3627d8",
+   "callsites": [
+    "0x362b18"
+   ],
+   "kind": "text",
+   "text": "/Developer/"
+  },
+  {
+   "root": "0x362840",
+   "callsites": [
+    "0x362bcc"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/"
+  },
+  {
+   "root": "0x365024",
+   "callsites": [
+    "0x365558"
+   ],
+   "kind": "text",
+   "text": "UTF8String"
+  },
+  {
+   "root": "0x36508c",
+   "callsites": [
+    "0x36560c"
+   ],
+   "kind": "text",
+   "text": "lengthOfBytesUsingEncoding:"
+  },
+  {
+   "root": "0x3650f4",
+   "callsites": [
+    "0x365c60"
+   ],
+   "kind": "text",
+   "text": "languageCode"
+  },
+  {
+   "root": "0x36515c",
+   "callsites": [
+    "0x365d14"
+   ],
+   "kind": "text",
+   "text": "secondsFromGMT"
+  },
+  {
+   "root": "0x3651c4",
+   "callsites": [
+    "0x3656c0"
+   ],
+   "kind": "text",
+   "text": "/System/Library/CoreServices/SystemVersion.plist"
+  },
+  {
+   "root": "0x36522c",
+   "callsites": [
+    "0x365774"
+   ],
+   "kind": "text",
+   "text": "NSLocale"
+  },
+  {
+   "root": "0x365294",
+   "callsites": [
+    "0x365828"
+   ],
+   "kind": "text",
+   "text": "currentLocale"
+  },
+  {
+   "root": "0x3652fc",
+   "callsites": [
+    "0x3658dc"
+   ],
+   "kind": "text",
+   "text": "NSTimeZone"
+  },
+  {
+   "root": "0x365364",
+   "callsites": [
+    "0x365990"
+   ],
+   "kind": "text",
+   "text": "systemTimeZone"
+  },
+  {
+   "root": "0x3653cc",
+   "callsites": [
+    "0x365a44"
+   ],
+   "kind": "text",
+   "text": "hw.model"
+  },
+  {
+   "root": "0x365434",
+   "callsites": [
+    "0x365af8"
+   ],
+   "kind": "text",
+   "text": "hw.machine"
+  },
+  {
+   "root": "0x36549c",
+   "callsites": [
+    "0x365bac"
+   ],
+   "kind": "text",
+   "text": "localeIdentifier"
+  },
+  {
+   "root": "0x36fa88",
+   "callsites": [
+    "0x370e5c"
+   ],
+   "kind": "text",
+   "text": "pointerAtIndex:"
+  },
+  {
+   "root": "0x36faf0",
+   "callsites": [
+    "0x370f10"
+   ],
+   "kind": "text",
+   "text": "count"
+  },
+  {
+   "root": "0x36fb58",
+   "callsites": [
+    "0x371564"
+   ],
+   "kind": "text",
+   "text": "bottomAnchor"
+  },
+  {
+   "root": "0x36fbc0",
+   "callsites": [
+    "0x371618"
+   ],
+   "kind": "text",
+   "text": "addObject:"
+  },
+  {
+   "root": "0x36fc28",
+   "callsites": [
+    "0x3716cc"
+   ],
+   "kind": "text",
+   "text": "NSLayoutConstraint"
+  },
+  {
+   "root": "0x36fc90",
+   "callsites": [
+    "0x371780"
+   ],
+   "kind": "text",
+   "text": "class"
+  },
+  {
+   "root": "0x36fcf8",
+   "callsites": [
+    "0x371834"
+   ],
+   "kind": "text",
+   "text": "activateConstraints:"
+  },
+  {
+   "root": "0x36fd60",
+   "callsites": [
+    "0x3718e8"
+   ],
+   "kind": "text",
+   "text": "insertSubview:aboveSubview:"
+  },
+  {
+   "root": "0x36fdc8",
+   "callsites": [
+    "0x37199c"
+   ],
+   "kind": "text",
+   "text": "setFrame:"
+  },
+  {
+   "root": "0x36fe30",
+   "callsites": [
+    "0x371a50"
+   ],
+   "kind": "text",
+   "text": "setTranslatesAutoresizingMaskIntoConstraints:"
+  },
+  {
+   "root": "0x36fe98",
+   "callsites": [
+    "0x371b04"
+   ],
+   "kind": "text",
+   "text": "setUserInteractionEnabled:"
+  },
+  {
+   "root": "0x36ff00",
+   "callsites": [
+    "0x371bb8"
+   ],
+   "kind": "text",
+   "text": "setHidden:"
+  },
+  {
+   "root": "0x36ff68",
+   "callsites": [
+    "0x370fc4"
+   ],
+   "kind": "text",
+   "text": "objectAtIndex:"
+  },
+  {
+   "root": "0x36ffd0",
+   "callsites": [
+    "0x371c6c"
+   ],
+   "kind": "text",
+   "text": "removeFromSuperview"
+  },
+  {
+   "root": "0x370038",
+   "callsites": [
+    "0x371d20"
+   ],
+   "kind": "text",
+   "text": "layoutIfNeeded"
+  },
+  {
+   "root": "0x3700a0",
+   "callsites": [
+    "0x371dd4"
+   ],
+   "kind": "text",
+   "text": "delegate"
+  },
+  {
+   "root": "0x370108",
+   "callsites": [
+    "0x371e88"
+   ],
+   "kind": "text",
+   "text": "superview"
+  },
+  {
+   "root": "0x370170",
+   "callsites": [
+    "0x371f3c"
+   ],
+   "kind": "text",
+   "text": "frame"
+  },
+  {
+   "root": "0x3701d8",
+   "callsites": [
+    "0x371ff0"
+   ],
+   "kind": "text",
+   "text": "UIColor"
+  },
+  {
+   "root": "0x370240",
+   "callsites": [
+    "0x3720a4"
+   ],
+   "kind": "text",
+   "text": "systemBackgroundColor"
+  },
+  {
+   "root": "0x3702a8",
+   "callsites": [
+    "0x372158"
+   ],
+   "kind": "text",
+   "text": "presentedViewController"
+  },
+  {
+   "root": "0x370310",
+   "callsites": [
+    "0x37220c"
+   ],
+   "kind": "text",
+   "text": "childViewControllers"
+  },
+  {
+   "root": "0x370378",
+   "callsites": [
+    "0x3722c0"
+   ],
+   "kind": "text",
+   "text": "UIApplication"
+  },
+  {
+   "root": "0x3703e0",
+   "callsites": [
+    "0x371078"
+   ],
+   "kind": "text",
+   "text": "removePointerAtIndex:"
+  },
+  {
+   "root": "0x370448",
+   "callsites": [
+    "0x372374"
+   ],
+   "kind": "text",
+   "text": "sharedApplication"
+  },
+  {
+   "root": "0x3704b0",
+   "callsites": [
+    "0x372428"
+   ],
+   "kind": "text",
+   "text": "windows"
+  },
+  {
+   "root": "0x370518",
+   "callsites": [
+    "0x3724dc"
+   ],
+   "kind": "text",
+   "text": "rootViewController"
+  },
+  {
+   "root": "0x370580",
+   "callsites": [
+    "0x372590"
+   ],
+   "kind": "text",
+   "text": "alloc"
+  },
+  {
+   "root": "0x3705e8",
+   "callsites": [
+    "0x372644"
+   ],
+   "kind": "text",
+   "text": "initWithFrame:"
+  },
+  {
+   "root": "0x370650",
+   "callsites": [
+    "0x3726f8"
+   ],
+   "kind": "text",
+   "text": "view"
+  },
+  {
+   "root": "0x3706b8",
+   "callsites": [
+    "0x3727ac"
+   ],
+   "kind": "text",
+   "text": "layer"
+  },
+  {
+   "root": "0x370720",
+   "callsites": [
+    "0x372860"
+   ],
+   "kind": "text",
+   "text": "bounds"
+  },
+  {
+   "root": "0x370788",
+   "callsites": [
+    "0x372914"
+   ],
+   "kind": "text",
+   "text": "addSubview:"
+  },
+  {
+   "root": "0x3707f0",
+   "callsites": [
+    "0x3729c8"
+   ],
+   "kind": "text",
+   "text": "UIView"
+  },
+  {
+   "root": "0x370858",
+   "callsites": [
+    "0x37112c"
+   ],
+   "kind": "text",
+   "text": "NSMutableArray"
+  },
+  {
+   "root": "0x3708c0",
+   "callsites": [
+    "0x372a7c"
+   ],
+   "kind": "text",
+   "text": "init"
+  },
+  {
+   "root": "0x370928",
+   "callsites": [
+    "0x372b30"
+   ],
+   "kind": "text",
+   "text": "UIImageView"
+  },
+  {
+   "root": "0x370990",
+   "callsites": [
+    "0x372be4"
+   ],
+   "kind": "text",
+   "text": "setImage:"
+  },
+  {
+   "root": "0x3709f8",
+   "callsites": [
+    "0x372c98"
+   ],
+   "kind": "text",
+   "text": "setContentMode:"
+  },
+  {
+   "root": "0x370a60",
+   "callsites": [
+    "0x372d4c"
+   ],
+   "kind": "text",
+   "text": "setAlpha:"
+  },
+  {
+   "root": "0x370ac8",
+   "callsites": [
+    "0x372e00"
+   ],
+   "kind": "text",
+   "text": "setBackgroundColor:"
+  },
+  {
+   "root": "0x370b30",
+   "callsites": [
+    "0x372eb4"
+   ],
+   "kind": "text",
+   "text": "CGColor"
+  },
+  {
+   "root": "0x370b98",
+   "callsites": [
+    "0x372f68"
+   ],
+   "kind": "text",
+   "text": "addPointer:"
+  },
+  {
+   "root": "0x370c00",
+   "callsites": [
+    "0x3711e0"
+   ],
+   "kind": "text",
+   "text": "array"
+  },
+  {
+   "root": "0x370c68",
+   "callsites": [
+    "0x371294"
+   ],
+   "kind": "text",
+   "text": "leadingAnchor"
+  },
+  {
+   "root": "0x370cd0",
+   "callsites": [
+    "0x371348"
+   ],
+   "kind": "text",
+   "text": "constraintEqualToAnchor:"
+  },
+  {
+   "root": "0x370d38",
+   "callsites": [
+    "0x3713fc"
+   ],
+   "kind": "text",
+   "text": "trailingAnchor"
+  },
+  {
+   "root": "0x370da0",
+   "callsites": [
+    "0x3714b0"
+   ],
+   "kind": "text",
+   "text": "topAnchor"
+  },
+  {
+   "root": "0x395f3c",
+   "callsites": [
+    "0x3960bc"
+   ],
+   "kind": "text",
+   "text": "0123456789abcdef"
+  },
+  {
+   "root": "0x395fa4",
+   "callsites": [
+    "0x396170"
+   ],
+   "kind": "text",
+   "text": "/"
+  },
+  {
+   "root": "0x396000",
+   "callsites": [
+    "0x396224"
+   ],
+   "kind": "text",
+   "text": "PRMCR\n"
+  },
+  {
+   "root": "0x3981b4",
+   "callsites": [
+    "0x398478"
+   ],
+   "kind": "text",
+   "text": "RC4-SHA:HIGH:!ADH:!AECDH:!CAMELLIA"
+  },
+  {
+   "root": "0x39821c",
+   "callsites": [
+    "0x39852c"
+   ],
+   "kind": "text",
+   "text": "CONNECT "
+  },
+  {
+   "root": "0x398284",
+   "callsites": [
+    "0x3985e0"
+   ],
+   "kind": "text",
+   "text": " HTTP/1.0\r\n"
+  },
+  {
+   "root": "0x3982ec",
+   "callsites": [
+    "0x398694"
+   ],
+   "kind": "text",
+   "text": "Host: "
+  },
+  {
+   "root": "0x398354",
+   "callsites": [
+    "0x398748"
+   ],
+   "kind": "text",
+   "text": "\r\n"
+  },
+  {
+   "root": "0x3983bc",
+   "callsites": [
+    "0x3987fc"
+   ],
+   "kind": "text",
+   "text": "\r\n\r\n"
+  },
+  {
+   "root": "0x3a7368",
+   "callsites": [
+    "0x3a748c"
+   ],
+   "kind": "text",
+   "text": "superclass"
+  },
+  {
+   "root": "0x3a73d0",
+   "callsites": [
+    "0x3a7540"
+   ],
+   "kind": "text",
+   "text": "respondsToSelector:"
+  },
+  {
+   "root": "0x3a8a8c",
+   "callsites": [
+    "0x3aaa90"
+   ],
+   "kind": "text",
+   "text": "AppMonitor"
+  },
+  {
+   "root": "0x3a8af4",
+   "callsites": [
+    "0x3aab44"
+   ],
+   "kind": "text",
+   "text": "NSObject"
+  },
+  {
+   "root": "0x3a8b5c",
+   "callsites": [
+    "0x3ab198"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x3a8bc4",
+   "callsites": [
+    "0x3ad628"
+   ],
+   "kind": "binary",
+   "hex": "ee95ca3e00000000"
+  },
+  {
+   "root": "0x3a8c2c",
+   "callsites": [
+    "0x3ad6dc"
+   ],
+   "kind": "binary",
+   "hex": "f0819f1500000000"
+  },
+  {
+   "root": "0x3a8c94",
+   "callsites": [
+    "0x3ad790"
+   ],
+   "kind": "text",
+   "text": "release"
+  },
+  {
+   "root": "0x3a8cfc",
+   "callsites": [
+    "0x3ad844"
+   ],
+   "kind": "binary",
+   "hex": "06b34b1600000000"
+  },
+  {
+   "root": "0x3a8d64",
+   "callsites": [
+    "0x3ad8f8"
+   ],
+   "kind": "binary",
+   "hex": "04a4093600000000"
+  },
+  {
+   "root": "0x3a8dcc",
+   "callsites": [
+    "0x3ad9ac"
+   ],
+   "kind": "binary",
+   "hex": "e690d12000000000"
+  },
+  {
+   "root": "0x3a8e34",
+   "callsites": [
+    "0x3ada60"
+   ],
+   "kind": "binary",
+   "hex": "2eeb6f2f00000000"
+  },
+  {
+   "root": "0x3a8e9c",
+   "callsites": [
+    "0x3adb14"
+   ],
+   "kind": "binary",
+   "hex": "6880d82900000000"
+  },
+  {
+   "root": "0x3a8f04",
+   "callsites": [
+    "0x3ab24c"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x3a8f6c",
+   "callsites": [
+    "0x3adbc8"
+   ],
+   "kind": "binary",
+   "hex": "c6f04d0c00000000"
+  },
+  {
+   "root": "0x3a8fd4",
+   "callsites": [
+    "0x3adc7c"
+   ],
+   "kind": "binary",
+   "hex": "303cb11b00000000"
+  },
+  {
+   "root": "0x3a903c",
+   "callsites": [
+    "0x3add30"
+   ],
+   "kind": "binary",
+   "hex": "70b3612900000000"
+  },
+  {
+   "root": "0x3a90a4",
+   "callsites": [
+    "0x3adde4"
+   ],
+   "kind": "binary",
+   "hex": "86a9311f00000000"
+  },
+  {
+   "root": "0x3a910c",
+   "callsites": [
+    "0x3ade98"
+   ],
+   "kind": "binary",
+   "hex": "4e97281e00000000"
+  },
+  {
+   "root": "0x3a9174",
+   "callsites": [
+    "0x3adf4c"
+   ],
+   "kind": "text",
+   "text": "UIDevice"
+  },
+  {
+   "root": "0x3a91dc",
+   "callsites": [
+    "0x3ae000"
+   ],
+   "kind": "text",
+   "text": "currentDevice"
+  },
+  {
+   "root": "0x3a9244",
+   "callsites": [
+    "0x3ae0b4"
+   ],
+   "kind": "text",
+   "text": "batteryState"
+  },
+  {
+   "root": "0x3a92ac",
+   "callsites": [
+    "0x3ab300"
+   ],
+   "kind": "text",
+   "text": "NSNotificationCenter"
+  },
+  {
+   "root": "0x3a9314",
+   "callsites": [
+    "0x3ab3b4"
+   ],
+   "kind": "text",
+   "text": "defaultCenter"
+  },
+  {
+   "root": "0x3a937c",
+   "callsites": [
+    "0x3ab468"
+   ],
+   "kind": "text",
+   "text": "addObserver:selector:name:object:"
+  },
+  {
+   "root": "0x3a93e4",
+   "callsites": [
+    "0x3aabf8"
+   ],
+   "kind": "text",
+   "text": "launched:"
+  },
+  {
+   "root": "0x3a944c",
+   "callsites": [
+    "0x3aacac"
+   ],
+   "kind": "text",
+   "text": "@:@"
+  },
+  {
+   "root": "0x3a94b4",
+   "callsites": [
+    "0x3aad60"
+   ],
+   "kind": "text",
+   "text": "foreground:"
+  },
+  {
+   "root": "0x3a951c",
+   "callsites": [
+    "0x3aae14"
+   ],
+   "kind": "text",
+   "text": "active:"
+  },
+  {
+   "root": "0x3a9584",
+   "callsites": [
+    "0x3ab51c"
+   ],
+   "kind": "binary",
+   "hex": "eff16f1f00000000"
+  },
+  {
+   "root": "0x3a95ec",
+   "callsites": [
+    "0x3ab5d0"
+   ],
+   "kind": "binary",
+   "hex": "8bc5102000000000"
+  },
+  {
+   "root": "0x3a9654",
+   "callsites": [
+    "0x3ab684"
+   ],
+   "kind": "text",
+   "text": "NSApplicationDidFinishLaunchingNotification"
+  },
+  {
+   "root": "0x3a96bc",
+   "callsites": [
+    "0x3ab738"
+   ],
+   "kind": "text",
+   "text": "UIApplicationDidFinishLaunchingNotification"
+  },
+  {
+   "root": "0x3a9724",
+   "callsites": [
+    "0x3ab7ec"
+   ],
+   "kind": "text",
+   "text": "NSApplicationWillBecomeActiveNotification"
+  },
+  {
+   "root": "0x3a978c",
+   "callsites": [
+    "0x3ab8a0"
+   ],
+   "kind": "text",
+   "text": "UIApplicationWillEnterForegroundNotification"
+  },
+  {
+   "root": "0x3a97f4",
+   "callsites": [
+    "0x3ab954"
+   ],
+   "kind": "text",
+   "text": "NSApplicationDidBecomeActiveNotification"
+  },
+  {
+   "root": "0x3a985c",
+   "callsites": [
+    "0x3aba08"
+   ],
+   "kind": "text",
+   "text": "UIApplicationDidBecomeActiveNotification"
+  },
+  {
+   "root": "0x3a98c4",
+   "callsites": [
+    "0x3ababc"
+   ],
+   "kind": "text",
+   "text": "NSApplicationWillResignActiveNotification"
+  },
+  {
+   "root": "0x3a992c",
+   "callsites": [
+    "0x3aaec8"
+   ],
+   "kind": "text",
+   "text": "preBackground:"
+  },
+  {
+   "root": "0x3a9994",
+   "callsites": [
+    "0x3abb70"
+   ],
+   "kind": "text",
+   "text": "UIApplicationWillResignActiveNotification"
+  },
+  {
+   "root": "0x3a99fc",
+   "callsites": [
+    "0x3abc24"
+   ],
+   "kind": "text",
+   "text": "NSApplicationDidResignActiveNotification"
+  },
+  {
+   "root": "0x3a9a64",
+   "callsites": [
+    "0x3abcd8"
+   ],
+   "kind": "text",
+   "text": "UIApplicationDidEnterBackgroundNotification"
+  },
+  {
+   "root": "0x3a9acc",
+   "callsites": [
+    "0x3abd8c"
+   ],
+   "kind": "text",
+   "text": "UIDeviceBatteryStateDidChangeNotification"
+  },
+  {
+   "root": "0x3a9b34",
+   "callsites": [
+    "0x3abe40"
+   ],
+   "kind": "text",
+   "text": "batteryStatusChanged:"
+  },
+  {
+   "root": "0x3a9b9c",
+   "callsites": [
+    "0x3abef4"
+   ],
+   "kind": "text",
+   "text": "UISceneWillConnectNotification"
+  },
+  {
+   "root": "0x3a9c04",
+   "callsites": [
+    "0x3abfa8"
+   ],
+   "kind": "text",
+   "text": "applyScreenProtection:"
+  },
+  {
+   "root": "0x3a9c6c",
+   "callsites": [
+    "0x3ac05c"
+   ],
+   "kind": "text",
+   "text": "UIWindowDidBecomeKeyNotification"
+  },
+  {
+   "root": "0x3a9cd4",
+   "callsites": [
+    "0x3ac110"
+   ],
+   "kind": "text",
+   "text": "UIDevice"
+  },
+  {
+   "root": "0x3a9d3c",
+   "callsites": [
+    "0x3ac1c4"
+   ],
+   "kind": "text",
+   "text": "currentDevice"
+  },
+  {
+   "root": "0x3a9da4",
+   "callsites": [
+    "0x3aaf7c"
+   ],
+   "kind": "text",
+   "text": "postBackground:"
+  },
+  {
+   "root": "0x3a9e0c",
+   "callsites": [
+    "0x3ac278"
+   ],
+   "kind": "text",
+   "text": "setBatteryMonitoringEnabled:"
+  },
+  {
+   "root": "0x3a9e74",
+   "callsites": [
+    "0x3ac32c"
+   ],
+   "kind": "text",
+   "text": "NSAutoreleasePool"
+  },
+  {
+   "root": "0x3a9edc",
+   "callsites": [
+    "0x3ac3e0"
+   ],
+   "kind": "text",
+   "text": "alloc"
+  },
+  {
+   "root": "0x3a9f44",
+   "callsites": [
+    "0x3ac494"
+   ],
+   "kind": "text",
+   "text": "init"
+  },
+  {
+   "root": "0x3a9fac",
+   "callsites": [
+    "0x3ac548"
+   ],
+   "kind": "binary",
+   "hex": "f4b2a62500000000"
+  },
+  {
+   "root": "0x3aa014",
+   "callsites": [
+    "0x3ac5fc"
+   ],
+   "kind": "binary",
+   "hex": "8c6dbc3800000000"
+  },
+  {
+   "root": "0x3aa07c",
+   "callsites": [
+    "0x3ac6b0"
+   ],
+   "kind": "binary",
+   "hex": "c496e80f00000000"
+  },
+  {
+   "root": "0x3aa0e4",
+   "callsites": [
+    "0x3ac764"
+   ],
+   "kind": "binary",
+   "hex": "8861d80500000000"
+  },
+  {
+   "root": "0x3aa14c",
+   "callsites": [
+    "0x3ab030"
+   ],
+   "kind": "text",
+   "text": "applyScreenProtection:"
+  },
+  {
+   "root": "0x3aa1b4",
+   "callsites": [
+    "0x3ac818"
+   ],
+   "kind": "binary",
+   "hex": "6aca991b00000000"
+  },
+  {
+   "root": "0x3aa21c",
+   "callsites": [
+    "0x3ac8cc"
+   ],
+   "kind": "binary",
+   "hex": "4ac9c93300000000"
+  },
+  {
+   "root": "0x3aa284",
+   "callsites": [
+    "0x3ac980"
+   ],
+   "kind": "binary",
+   "hex": "427cdb3b00000000"
+  },
+  {
+   "root": "0x3aa2ec",
+   "callsites": [
+    "0x3aca34"
+   ],
+   "kind": "binary",
+   "hex": "2221fc2400000000"
+  },
+  {
+   "root": "0x3aa354",
+   "callsites": [
+    "0x3acae8"
+   ],
+   "kind": "binary",
+   "hex": "cc739e1200000000"
+  },
+  {
+   "root": "0x3aa3bc",
+   "callsites": [
+    "0x3acb9c"
+   ],
+   "kind": "binary",
+   "hex": "1675370000000000"
+  },
+  {
+   "root": "0x3aa424",
+   "callsites": [
+    "0x3acc50"
+   ],
+   "kind": "binary",
+   "hex": "6880d82900000000"
+  },
+  {
+   "root": "0x3aa48c",
+   "callsites": [
+    "0x3acd04"
+   ],
+   "kind": "binary",
+   "hex": "0a0f8a3100000000"
+  },
+  {
+   "root": "0x3aa4f4",
+   "callsites": [
+    "0x3acdb8"
+   ],
+   "kind": "binary",
+   "hex": "986a582500000000"
+  },
+  {
+   "root": "0x3aa55c",
+   "callsites": [
+    "0x3ace6c"
+   ],
+   "kind": "binary",
+   "hex": "1ac3f53900000000"
+  },
+  {
+   "root": "0x3aa5c4",
+   "callsites": [
+    "0x3ab0e4"
+   ],
+   "kind": "text",
+   "text": "batteryStatusChanged:"
+  },
+  {
+   "root": "0x3aa62c",
+   "callsites": [
+    "0x3acf20"
+   ],
+   "kind": "binary",
+   "hex": "caa70c3300000000"
+  },
+  {
+   "root": "0x3aa694",
+   "callsites": [
+    "0x3acfd4"
+   ],
+   "kind": "binary",
+   "hex": "e0f4501900000000"
+  },
+  {
+   "root": "0x3aa6fc",
+   "callsites": [
+    "0x3ad088"
+   ],
+   "kind": "binary",
+   "hex": "2a73073c00000000"
+  },
+  {
+   "root": "0x3aa764",
+   "callsites": [
+    "0x3ad13c"
+   ],
+   "kind": "binary",
+   "hex": "b07f523300000000"
+  },
+  {
+   "root": "0x3aa7cc",
+   "callsites": [
+    "0x3ad1f0"
+   ],
+   "kind": "binary",
+   "hex": "6c98672b00000000"
+  },
+  {
+   "root": "0x3aa834",
+   "callsites": [
+    "0x3ad2a4"
+   ],
+   "kind": "binary",
+   "hex": "94e9ff2800000000"
+  },
+  {
+   "root": "0x3aa89c",
+   "callsites": [
+    "0x3ad358"
+   ],
+   "kind": "binary",
+   "hex": "06b34b1600000000"
+  },
+  {
+   "root": "0x3aa904",
+   "callsites": [
+    "0x3ad40c"
+   ],
+   "kind": "binary",
+   "hex": "dc74601000000000"
+  },
+  {
+   "root": "0x3aa96c",
+   "callsites": [
+    "0x3ad4c0"
+   ],
+   "kind": "binary",
+   "hex": "5e3bd23a00000000"
+  },
+  {
+   "root": "0x3aa9d4",
+   "callsites": [
+    "0x3ad574"
+   ],
+   "kind": "binary",
+   "hex": "0e5b3f0300000000"
+  },
+  {
+   "root": "0x3d79a0",
+   "callsites": [
+    "0x3d834c"
+   ],
+   "kind": "text",
+   "text": "No error"
+  },
+  {
+   "root": "0x3d7a08",
+   "callsites": [
+    "0x3d8400"
+   ],
+   "kind": "text",
+   "text": "Server URL invalid."
+  },
+  {
+   "root": "0x3d7a70",
+   "callsites": [
+    "0x3d8a54"
+   ],
+   "kind": "text",
+   "text": "Empty parameter."
+  },
+  {
+   "root": "0x3d7ad8",
+   "callsites": [
+    "0x3d8b08"
+   ],
+   "kind": "text",
+   "text": "Could not generate UDID."
+  },
+  {
+   "root": "0x3d7b40",
+   "callsites": [
+    "0x3d8bbc"
+   ],
+   "kind": "text",
+   "text": "Could not calculate device bound key."
+  },
+  {
+   "root": "0x3d7ba8",
+   "callsites": [
+    "0x3d8c70"
+   ],
+   "kind": "text",
+   "text": "Out of memory."
+  },
+  {
+   "root": "0x3d7c10",
+   "callsites": [
+    "0x3d8d24"
+   ],
+   "kind": "text",
+   "text": "Server key not cached."
+  },
+  {
+   "root": "0x3d7c78",
+   "callsites": [
+    "0x3d8dd8"
+   ],
+   "kind": "text",
+   "text": "Internal error."
+  },
+  {
+   "root": "0x3d7ce0",
+   "callsites": [
+    "0x3d8e8c"
+   ],
+   "kind": "text",
+   "text": "Connection error"
+  },
+  {
+   "root": "0x3d7d48",
+   "callsites": [
+    "0x3d8f40"
+   ],
+   "kind": "text",
+   "text": "Server certificate validation failed."
+  },
+  {
+   "root": "0x3d7db0",
+   "callsites": [
+    "0x3d8ff4"
+   ],
+   "kind": "text",
+   "text": "HTTP error."
+  },
+  {
+   "root": "0x3d7e18",
+   "callsites": [
+    "0x3d90a8"
+   ],
+   "kind": "text",
+   "text": "Invalid server response."
+  },
+  {
+   "root": "0x3d7e80",
+   "callsites": [
+    "0x3d84b4"
+   ],
+   "kind": "text",
+   "text": "Given server URL not configured."
+  },
+  {
+   "root": "0x3d7ee8",
+   "callsites": [
+    "0x3d915c"
+   ],
+   "kind": "text",
+   "text": "Communication timeout."
+  },
+  {
+   "root": "0x3d7f50",
+   "callsites": [
+    "0x3d9210"
+   ],
+   "kind": "text",
+   "text": "Communication canceled."
+  },
+  {
+   "root": "0x3d7fb8",
+   "callsites": [
+    "0x3d92c4"
+   ],
+   "kind": "text",
+   "text": "Unknown error: "
+  },
+  {
+   "root": "0x3d8020",
+   "callsites": [
+    "0x3d8568"
+   ],
+   "kind": "text",
+   "text": "Number of configured servers and CAs dont match."
+  },
+  {
+   "root": "0x3d8088",
+   "callsites": [
+    "0x3d861c"
+   ],
+   "kind": "text",
+   "text": "Could not load configured CA certificates."
+  },
+  {
+   "root": "0x3d80f0",
+   "callsites": [
+    "0x3d86d0"
+   ],
+   "kind": "text",
+   "text": "Server: Malformed request."
+  },
+  {
+   "root": "0x3d8158",
+   "callsites": [
+    "0x3d8784"
+   ],
+   "kind": "text",
+   "text": "Server: Database error."
+  },
+  {
+   "root": "0x3d81c0",
+   "callsites": [
+    "0x3d8838"
+   ],
+   "kind": "text",
+   "text": "Server: Rate limit reached."
+  },
+  {
+   "root": "0x3d8228",
+   "callsites": [
+    "0x3d88ec"
+   ],
+   "kind": "text",
+   "text": "Server: Server error."
+  },
+  {
+   "root": "0x3d8290",
+   "callsites": [
+    "0x3d89a0"
+   ],
+   "kind": "text",
+   "text": "Crypto error."
+  },
+  {
+   "root": "0x3ef8f4",
+   "callsites": [
+    "0x3efa68"
+   ],
+   "kind": "text",
+   "text": "TimeShieldSDK"
+  },
+  {
+   "root": "0x3ef95c",
+   "callsites": [
+    "0x3efb64"
+   ],
+   "kind": "text",
+   "text": "TimeShieldSDK: TIMING:%*c%s"
+  },
+  {
+   "root": "0x3ef9c4",
+   "callsites": [
+    "0x3efc00"
+   ],
+   "kind": "text",
+   "text": "TimeShieldSDK: TIMING:%*c%s %.2f us"
+  },
+  {
+   "root": "0x401884",
+   "callsites": [
+    "0x401940"
+   ],
+   "kind": "text",
+   "text": "1.3.6.1.4.1.11129.2.1.17"
+  },
+  {
+   "root": "0x408a90",
+   "callsites": [
+    "0x408b4c"
+   ],
+   "kind": "text",
+   "text": "com.apple.MobileBackup"
+  },
+  {
+   "root": "0x40a968",
+   "callsites": [
+    "0x40bb34"
+   ],
+   "kind": "binary",
+   "hex": "80dcad0100000000"
+  },
+  {
+   "root": "0x40a9d0",
+   "callsites": [
+    "0x40bbe8"
+   ],
+   "kind": "binary",
+   "hex": "b28ee21600000000"
+  },
+  {
+   "root": "0x40aa38",
+   "callsites": [
+    "0x40bc9c"
+   ],
+   "kind": "binary",
+   "hex": "80dcad0100000000"
+  },
+  {
+   "root": "0x40aaa0",
+   "callsites": [
+    "0x40bd50"
+   ],
+   "kind": "binary",
+   "hex": "54034d3e00000000"
+  },
+  {
+   "root": "0x40ab08",
+   "callsites": [
+    "0x40be04"
+   ],
+   "kind": "binary",
+   "hex": "aba9f20500000000"
+  },
+  {
+   "root": "0x40ab70",
+   "callsites": [
+    "0x40beb8"
+   ],
+   "kind": "text",
+   "text": "UIApplicationMain"
+  },
+  {
+   "root": "0x40abd8",
+   "callsites": [
+    "0x40bf6c"
+   ],
+   "kind": "text",
+   "text": "$s5UIKit17UIApplicationMainys5Int32VAD_SpySpys4Int8VGGSgSSSgAJtF"
+  },
+  {
+   "root": "0x40ac40",
+   "callsites": [
+    "0x40c020"
+   ],
+   "kind": "binary",
+   "hex": "2c28962f00000000"
+  },
+  {
+   "root": "0x40aca8",
+   "callsites": [
+    "0x40c0d4"
+   ],
+   "kind": "text",
+   "text": "objc_retain"
+  },
+  {
+   "root": "0x40ad10",
+   "callsites": [
+    "0x40c188"
+   ],
+   "kind": "text",
+   "text": "swift_release"
+  },
+  {
+   "root": "0x40ad78",
+   "callsites": [
+    "0x40c23c"
+   ],
+   "kind": "binary",
+   "hex": "c6ad9c2900000000"
+  },
+  {
+   "root": "0x40ade0",
+   "callsites": [
+    "0x40c2f0"
+   ],
+   "kind": "binary",
+   "hex": "18ac1f1d00000000"
+  },
+  {
+   "root": "0x40ae48",
+   "callsites": [
+    "0x40c3a4"
+   ],
+   "kind": "binary",
+   "hex": "a0dc4b3600000000"
+  },
+  {
+   "root": "0x40aeb0",
+   "callsites": [
+    "0x40c458"
+   ],
+   "kind": "binary",
+   "hex": "32e08c3b00000000"
+  },
+  {
+   "root": "0x40af18",
+   "callsites": [
+    "0x40c50c"
+   ],
+   "kind": "binary",
+   "hex": "a0a9a50e00000000"
+  },
+  {
+   "root": "0x40af80",
+   "callsites": [
+    "0x40c5c0"
+   ],
+   "kind": "binary",
+   "hex": "3468d43a00000000"
+  },
+  {
+   "root": "0x40afe8",
+   "callsites": [
+    "0x40c674"
+   ],
+   "kind": "binary",
+   "hex": "24a0ac1f00000000"
+  },
+  {
+   "root": "0x40b050",
+   "callsites": [
+    "0x40c728"
+   ],
+   "kind": "binary",
+   "hex": "9a39833200000000"
+  },
+  {
+   "root": "0x40b0b8",
+   "callsites": [
+    "0x40c7dc"
+   ],
+   "kind": "binary",
+   "hex": "2630050200000000"
+  },
+  {
+   "root": "0x40b120",
+   "callsites": [
+    "0x40c890"
+   ],
+   "kind": "binary",
+   "hex": "8c26f62f00000000"
+  },
+  {
+   "root": "0x40b188",
+   "callsites": [
+    "0x40c944"
+   ],
+   "kind": "binary",
+   "hex": "a854ff3700000000"
+  },
+  {
+   "root": "0x40b1f0",
+   "callsites": [
+    "0x40c9f8"
+   ],
+   "kind": "binary",
+   "hex": "4899561200000000"
+  },
+  {
+   "root": "0x40b258",
+   "callsites": [
+    "0x40caac"
+   ],
+   "kind": "binary",
+   "hex": "0ed9510700000000"
+  },
+  {
+   "root": "0x40b2c0",
+   "callsites": [
+    "0x40cb60"
+   ],
+   "kind": "binary",
+   "hex": "ec30d31a00000000"
+  },
+  {
+   "root": "0x40b328",
+   "callsites": [
+    "0x40cc14"
+   ],
+   "kind": "binary",
+   "hex": "fe2b2f2600000000"
+  },
+  {
+   "root": "0x40b390",
+   "callsites": [
+    "0x40ccc8"
+   ],
+   "kind": "binary",
+   "hex": "fefc272800000000"
+  },
+  {
+   "root": "0x40b3f8",
+   "callsites": [
+    "0x40cd7c"
+   ],
+   "kind": "binary",
+   "hex": "2003913a00000000"
+  },
+  {
+   "root": "0x40b460",
+   "callsites": [
+    "0x40ce30"
+   ],
+   "kind": "binary",
+   "hex": "e65d4c3800000000"
+  },
+  {
+   "root": "0x40b4c8",
+   "callsites": [
+    "0x40cee4"
+   ],
+   "kind": "binary",
+   "hex": "8cbe720000000000"
+  },
+  {
+   "root": "0x40b530",
+   "callsites": [
+    "0x40cf98"
+   ],
+   "kind": "binary",
+   "hex": "c89de60500000000"
+  },
+  {
+   "root": "0x40b598",
+   "callsites": [
+    "0x40d04c"
+   ],
+   "kind": "binary",
+   "hex": "1c6f590e00000000"
+  },
+  {
+   "root": "0x40b600",
+   "callsites": [
+    "0x40d100"
+   ],
+   "kind": "binary",
+   "hex": "38a58b3e00000000"
+  },
+  {
+   "root": "0x40b668",
+   "callsites": [
+    "0x40d1b4"
+   ],
+   "kind": "binary",
+   "hex": "8540043000000000"
+  },
+  {
+   "root": "0x40b6d0",
+   "callsites": [
+    "0x40d268"
+   ],
+   "kind": "binary",
+   "hex": "eeaa602a00000000"
+  },
+  {
+   "root": "0x40b738",
+   "callsites": [
+    "0x40d31c"
+   ],
+   "kind": "binary",
+   "hex": "b6a4d50000000000"
+  },
+  {
+   "root": "0x40b7a0",
+   "callsites": [
+    "0x40d3d0"
+   ],
+   "kind": "binary",
+   "hex": "1cba7b0600000000"
+  },
+  {
+   "root": "0x40b808",
+   "callsites": [
+    "0x40d484"
+   ],
+   "kind": "binary",
+   "hex": "e8d0211e00000000"
+  },
+  {
+   "root": "0x40b870",
+   "callsites": [
+    "0x40d538"
+   ],
+   "kind": "binary",
+   "hex": "92675f1200000000"
+  },
+  {
+   "root": "0x40b8d8",
+   "callsites": [
+    "0x40d5ec"
+   ],
+   "kind": "binary",
+   "hex": "9e908b2100000000"
+  },
+  {
+   "root": "0x40b940",
+   "callsites": [
+    "0x40d6a0"
+   ],
+   "kind": "binary",
+   "hex": "68cbd51400000000"
+  },
+  {
+   "root": "0x40b9a8",
+   "callsites": [
+    "0x40d754"
+   ],
+   "kind": "text",
+   "text": "d8N\n"
+  },
+  {
+   "root": "0x40ba10",
+   "callsites": [
+    "0x40d808"
+   ],
+   "kind": "binary",
+   "hex": "f87e301300000000"
+  },
+  {
+   "root": "0x40ba78",
+   "callsites": [
+    "0x40d8bc"
+   ],
+   "kind": "binary",
+   "hex": "4ee33d0700000000"
+  },
+  {
+   "root": "0x4514c4",
+   "callsites": [
+    "0x451580"
+   ],
+   "kind": "text",
+   "text": "xn--"
+  },
+  {
+   "root": "0x45afdc",
+   "callsites": [
+    "0x45f818"
+   ],
+   "kind": "text",
+   "text": "/bin/bash"
+  },
+  {
+   "root": "0x45b044",
+   "callsites": [
+    "0x45f8cc"
+   ],
+   "kind": "text",
+   "text": "/bin/bunzip2"
+  },
+  {
+   "root": "0x45b0ac",
+   "callsites": [
+    "0x45ff20"
+   ],
+   "kind": "text",
+   "text": "/bin/gzip"
+  },
+  {
+   "root": "0x45b114",
+   "callsites": [
+    "0x463e68"
+   ],
+   "kind": "text",
+   "text": "/private/var/mobile/Media/panguaxe.installed"
+  },
+  {
+   "root": "0x45b17c",
+   "callsites": [
+    "0x463f1c"
+   ],
+   "kind": "text",
+   "text": "/private/var/stash"
+  },
+  {
+   "root": "0x45b1e4",
+   "callsites": [
+    "0x463fd0"
+   ],
+   "kind": "text",
+   "text": "/private/var/tmp/cydia.log"
+  },
+  {
+   "root": "0x45b24c",
+   "callsites": [
+    "0x464084"
+   ],
+   "kind": "text",
+   "text": "/sbin/gdb"
+  },
+  {
+   "root": "0x45b2b4",
+   "callsites": [
+    "0x464138"
+   ],
+   "kind": "text",
+   "text": "/sbin/lldb"
+  },
+  {
+   "root": "0x45b31c",
+   "callsites": [
+    "0x4641ec"
+   ],
+   "kind": "text",
+   "text": "/System/Library/LaunchDaemons/com.evad3rs.evasi0n7.untether.plist"
+  },
+  {
+   "root": "0x45b384",
+   "callsites": [
+    "0x4642a0"
+   ],
+   "kind": "text",
+   "text": "/System/Library/LaunchDaemons/com.ikey.bbot.plist"
+  },
+  {
+   "root": "0x45b3ec",
+   "callsites": [
+    "0x464354"
+   ],
+   "kind": "text",
+   "text": "/System/Library/LaunchDaemons/com.saurik.Cydia.Startup.plist"
+  },
+  {
+   "root": "0x45b454",
+   "callsites": [
+    "0x464408"
+   ],
+   "kind": "text",
+   "text": "/System/Library/LaunchDaemons/io.pangu.axe.untether.plist"
+  },
+  {
+   "root": "0x45b4bc",
+   "callsites": [
+    "0x4644bc"
+   ],
+   "kind": "text",
+   "text": "/System/Library/LaunchDaemons/io.pangu.untether.plist"
+  },
+  {
+   "root": "0x45b524",
+   "callsites": [
+    "0x45ffd4"
+   ],
+   "kind": "text",
+   "text": "/bin/kill"
+  },
+  {
+   "root": "0x45b58c",
+   "callsites": [
+    "0x464570"
+   ],
+   "kind": "text",
+   "text": "/taig/taig"
+  },
+  {
+   "root": "0x45b5f4",
+   "callsites": [
+    "0x464624"
+   ],
+   "kind": "text",
+   "text": "/tmp/amfidebilitate.out"
+  },
+  {
+   "root": "0x45b65c",
+   "callsites": [
+    "0x4646d8"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/libjailbreak.dylib"
+  },
+  {
+   "root": "0x45b6c4",
+   "callsites": [
+    "0x46478c"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/libsubstitute.0.dylib"
+  },
+  {
+   "root": "0x45b72c",
+   "callsites": [
+    "0x464840"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/libsubstitute.dylib"
+  },
+  {
+   "root": "0x45b794",
+   "callsites": [
+    "0x4648f4"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/libsubstrate.dylib"
+  },
+  {
+   "root": "0x45b7fc",
+   "callsites": [
+    "0x4649a8"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/systemhook.dylib"
+  },
+  {
+   "root": "0x45b864",
+   "callsites": [
+    "0x464a5c"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/SBInject"
+  },
+  {
+   "root": "0x45b8cc",
+   "callsites": [
+    "0x464b10"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/SBInject.dylib"
+  },
+  {
+   "root": "0x45b934",
+   "callsites": [
+    "0x464bc4"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/TweakInject"
+  },
+  {
+   "root": "0x45b99c",
+   "callsites": [
+    "0x460088"
+   ],
+   "kind": "text",
+   "text": "/bin/ln"
+  },
+  {
+   "root": "0x45ba04",
+   "callsites": [
+    "0x464c78"
+   ],
+   "kind": "text",
+   "text": "/usr/libexec/cydia"
+  },
+  {
+   "root": "0x45ba6c",
+   "callsites": [
+    "0x464d2c"
+   ],
+   "kind": "text",
+   "text": "/usr/libexec/sftp-server"
+  },
+  {
+   "root": "0x45bad4",
+   "callsites": [
+    "0x464de0"
+   ],
+   "kind": "text",
+   "text": "/usr/libexec/ssh-keysign"
+  },
+  {
+   "root": "0x45bb3c",
+   "callsites": [
+    "0x464e94"
+   ],
+   "kind": "text",
+   "text": "/usr/sbin/frida-server"
+  },
+  {
+   "root": "0x45bba4",
+   "callsites": [
+    "0x464f48"
+   ],
+   "kind": "text",
+   "text": "/usr/sbin/gdb"
+  },
+  {
+   "root": "0x45bc0c",
+   "callsites": [
+    "0x464ffc"
+   ],
+   "kind": "text",
+   "text": "/usr/sbin/lldb"
+  },
+  {
+   "root": "0x45bc74",
+   "callsites": [
+    "0x4650b0"
+   ],
+   "kind": "text",
+   "text": "/usr/sbin/sshd"
+  },
+  {
+   "root": "0x45bcdc",
+   "callsites": [
+    "0x465164"
+   ],
+   "kind": "text",
+   "text": "/var/cache/apt"
+  },
+  {
+   "root": "0x45bd44",
+   "callsites": [
+    "0x465218"
+   ],
+   "kind": "text",
+   "text": "/var/cache/clutch.plist"
+  },
+  {
+   "root": "0x45bdac",
+   "callsites": [
+    "0x4652cc"
+   ],
+   "kind": "text",
+   "text": "/var/cache/clutch_cracked.plist"
+  },
+  {
+   "root": "0x45be14",
+   "callsites": [
+    "0x46013c"
+   ],
+   "kind": "text",
+   "text": "/bin/ls"
+  },
+  {
+   "root": "0x45be7c",
+   "callsites": [
+    "0x465380"
+   ],
+   "kind": "text",
+   "text": "/var/jb"
+  },
+  {
+   "root": "0x45bee4",
+   "callsites": [
+    "0x465434"
+   ],
+   "kind": "text",
+   "text": "/var/lib/apt"
+  },
+  {
+   "root": "0x45bf4c",
+   "callsites": [
+    "0x4654e8"
+   ],
+   "kind": "text",
+   "text": "/var/lib/cdia"
+  },
+  {
+   "root": "0x45bfb4",
+   "callsites": [
+    "0x46559c"
+   ],
+   "kind": "text",
+   "text": "/var/lib/clutch/overdrive.dylib"
+  },
+  {
+   "root": "0x45c01c",
+   "callsites": [
+    "0x465650"
+   ],
+   "kind": "text",
+   "text": "/var/lib/cydia"
+  },
+  {
+   "root": "0x45c084",
+   "callsites": [
+    "0x465704"
+   ],
+   "kind": "text",
+   "text": "/var/log/syslog"
+  },
+  {
+   "root": "0x45c0ec",
+   "callsites": [
+    "0x4657b8"
+   ],
+   "kind": "text",
+   "text": "/var/mobile/Library/PPTDevice"
+  },
+  {
+   "root": "0x45c154",
+   "callsites": [
+    "0x46586c"
+   ],
+   "kind": "text",
+   "text": "/var/root/Documents/Cracked"
+  },
+  {
+   "root": "0x45c1bc",
+   "callsites": [
+    "0x465920"
+   ],
+   "kind": "text",
+   "text": "/var/run/jailbreakd.pid"
+  },
+  {
+   "root": "0x45c224",
+   "callsites": [
+    "0x4659d4"
+   ],
+   "kind": "text",
+   "text": "/var/tmp/cydia.log"
+  },
+  {
+   "root": "0x45c28c",
+   "callsites": [
+    "0x4601f0"
+   ],
+   "kind": "text",
+   "text": "/bin/mkdir"
+  },
+  {
+   "root": "0x45c2f4",
+   "callsites": [
+    "0x465a88"
+   ],
+   "kind": "text",
+   "text": "/var/mobile"
+  },
+  {
+   "root": "0x45c35c",
+   "callsites": [
+    "0x465b3c"
+   ],
+   "kind": "text",
+   "text": "MarijuanARM"
+  },
+  {
+   "root": "0x45c3c4",
+   "callsites": [
+    "0x465bf0"
+   ],
+   "kind": "text",
+   "text": "SaigonARM"
+  },
+  {
+   "root": "0x45c42c",
+   "callsites": [
+    "0x465ca4"
+   ],
+   "kind": "text",
+   "text": "/tmp/XXXXXXXXXXXXXXXX"
+  },
+  {
+   "root": "0x45c494",
+   "callsites": [
+    "0x465d58"
+   ],
+   "kind": "text",
+   "text": "__ZN5dyld413ProcessConfig8Security7getAMFIERKNS0_7ProcessERNS_15SyscallDelegateE"
+  },
+  {
+   "root": "0x45c4fc",
+   "callsites": [
+    "0x465e0c"
+   ],
+   "kind": "text",
+   "text": "DOPAMINEDOPAMINE"
+  },
+  {
+   "root": "0x45c564",
+   "callsites": [
+    "0x465ec0"
+   ],
+   "kind": "text",
+   "text": "jb-domain"
+  },
+  {
+   "root": "0x45c5cc",
+   "callsites": [
+    "0x465f74"
+   ],
+   "kind": "text",
+   "text": "action"
+  },
+  {
+   "root": "0x45c634",
+   "callsites": [
+    "0x466028"
+   ],
+   "kind": "text",
+   "text": "SSH"
+  },
+  {
+   "root": "0x45c69c",
+   "callsites": [
+    "0x4660dc"
+   ],
+   "kind": "text",
+   "text": "name"
+  },
+  {
+   "root": "0x45c704",
+   "callsites": [
+    "0x4602a4"
+   ],
+   "kind": "text",
+   "text": "/bin/mv"
+  },
+  {
+   "root": "0x45c76c",
+   "callsites": [
+    "0x466190"
+   ],
+   "kind": "text",
+   "text": "error"
+  },
+  {
+   "root": "0x45c7d4",
+   "callsites": [
+    "0x466244"
+   ],
+   "kind": "text",
+   "text": "com.opa334.Dopamine.startup"
+  },
+  {
+   "root": "0x45c83c",
+   "callsites": [
+    "0x4662f8"
+   ],
+   "kind": "text",
+   "text": "com.opa334.Dopamine.idownloadd"
+  },
+  {
+   "root": "0x45c8a4",
+   "callsites": [
+    "0x4663ac"
+   ],
+   "kind": "text",
+   "text": "UIKitApplication:com.opa334.TrollStore"
+  },
+  {
+   "root": "0x45c90c",
+   "callsites": [
+    "0x466460"
+   ],
+   "kind": "text",
+   "text": "UIKitApplication:com.opa334.Dopamine"
+  },
+  {
+   "root": "0x45c974",
+   "callsites": [
+    "0x466514"
+   ],
+   "kind": "text",
+   "text": "UIKitApplication:com.opa334.Dopamine.roothide"
+  },
+  {
+   "root": "0x45c9dc",
+   "callsites": [
+    "0x4665c8"
+   ],
+   "kind": "text",
+   "text": "UIKitApplication:com.opa334.Dopamine-roothide"
+  },
+  {
+   "root": "0x45ca44",
+   "callsites": [
+    "0x46667c"
+   ],
+   "kind": "text",
+   "text": "UIKitApplication:com.roothide.manager"
+  },
+  {
+   "root": "0x45caac",
+   "callsites": [
+    "0x466730"
+   ],
+   "kind": "text",
+   "text": "UIKitApplication:com.roothide.Bootstrap"
+  },
+  {
+   "root": "0x45cb14",
+   "callsites": [
+    "0x4667e4"
+   ],
+   "kind": "text",
+   "text": "subsystem"
+  },
+  {
+   "root": "0x45cb7c",
+   "callsites": [
+    "0x460358"
+   ],
+   "kind": "text",
+   "text": "/bin/sed"
+  },
+  {
+   "root": "0x45cbe4",
+   "callsites": [
+    "0x466898"
+   ],
+   "kind": "text",
+   "text": "routine"
+  },
+  {
+   "root": "0x45cc4c",
+   "callsites": [
+    "0x46694c"
+   ],
+   "kind": "text",
+   "text": "type"
+  },
+  {
+   "root": "0x45ccb4",
+   "callsites": [
+    "0x466a00"
+   ],
+   "kind": "text",
+   "text": "handle"
+  },
+  {
+   "root": "0x45cd1c",
+   "callsites": [
+    "0x466ab4"
+   ],
+   "kind": "text",
+   "text": "%s[%04x][rb-legacy]"
+  },
+  {
+   "root": "0x45cd84",
+   "callsites": [
+    "0x466b68"
+   ],
+   "kind": "text",
+   "text": "com.opa334."
+  },
+  {
+   "root": "0x45cdec",
+   "callsites": [
+    "0x466c1c"
+   ],
+   "kind": "text",
+   "text": "com.roothide."
+  },
+  {
+   "root": "0x45ce54",
+   "callsites": [
+    "0x466cd0"
+   ],
+   "kind": "text",
+   "text": "outgsk"
+  },
+  {
+   "root": "0x45cebc",
+   "callsites": [
+    "0x466d84"
+   ],
+   "kind": "text",
+   "text": "pid"
+  },
+  {
+   "root": "0x45cf24",
+   "callsites": [
+    "0x466e38"
+   ],
+   "kind": "text",
+   "text": "error"
+  },
+  {
+   "root": "0x45cf8c",
+   "callsites": [
+    "0x466eec"
+   ],
+   "kind": "text",
+   "text": "out"
+  },
+  {
+   "root": "0x45cff4",
+   "callsites": [
+    "0x46040c"
+   ],
+   "kind": "text",
+   "text": "/bin/sh"
+  },
+  {
+   "root": "0x45d05c",
+   "callsites": [
+    "0x466fa0"
+   ],
+   "kind": "text",
+   "text": "XPC_SERVICE_NAME"
+  },
+  {
+   "root": "0x45d0c4",
+   "callsites": [
+    "0x467054"
+   ],
+   "kind": "text",
+   "text": "cid"
+  },
+  {
+   "root": "0x45d12c",
+   "callsites": [
+    "0x467108"
+   ],
+   "kind": "text",
+   "text": "bundle_identifier"
+  },
+  {
+   "root": "0x45d194",
+   "callsites": [
+    "0x4671bc"
+   ],
+   "kind": "binary",
+   "hex": "febae60900000000"
+  },
+  {
+   "root": "0x45d1fc",
+   "callsites": [
+    "0x467270"
+   ],
+   "kind": "text",
+   "text": "22"
+  },
+  {
+   "root": "0x45d264",
+   "callsites": [
+    "0x467324"
+   ],
+   "kind": "text",
+   "text": "44"
+  },
+  {
+   "root": "0x45d2cc",
+   "callsites": [
+    "0x4673d8"
+   ],
+   "kind": "text",
+   "text": "2222"
+  },
+  {
+   "root": "0x45d334",
+   "callsites": [
+    "0x4604c0"
+   ],
+   "kind": "text",
+   "text": "/bin/su"
+  },
+  {
+   "root": "0x45d39c",
+   "callsites": [
+    "0x460574"
+   ],
+   "kind": "text",
+   "text": "/bin/tar"
+  },
+  {
+   "root": "0x45d404",
+   "callsites": [
+    "0x45f980"
+   ],
+   "kind": "text",
+   "text": "/bin/bzip2"
+  },
+  {
+   "root": "0x45d46c",
+   "callsites": [
+    "0x460628"
+   ],
+   "kind": "text",
+   "text": "/etc/apt"
+  },
+  {
+   "root": "0x45d4d4",
+   "callsites": [
+    "0x4606dc"
+   ],
+   "kind": "text",
+   "text": "/etc/profile"
+  },
+  {
+   "root": "0x45d53c",
+   "callsites": [
+    "0x460790"
+   ],
+   "kind": "text",
+   "text": "/private/etc/apt"
+  },
+  {
+   "root": "0x45d5a4",
+   "callsites": [
+    "0x460844"
+   ],
+   "kind": "text",
+   "text": "/private/etc/dropbear"
+  },
+  {
+   "root": "0x45d60c",
+   "callsites": [
+    "0x4608f8"
+   ],
+   "kind": "text",
+   "text": "/private/etc/profile"
+  },
+  {
+   "root": "0x45d674",
+   "callsites": [
+    "0x4609ac"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/codesign_allocate"
+  },
+  {
+   "root": "0x45d6dc",
+   "callsites": [
+    "0x460a60"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/diff"
+  },
+  {
+   "root": "0x45d744",
+   "callsites": [
+    "0x460b14"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/gdb"
+  },
+  {
+   "root": "0x45d7ac",
+   "callsites": [
+    "0x460bc8"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/hostinfo"
+  },
+  {
+   "root": "0x45d814",
+   "callsites": [
+    "0x460c7c"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/killall"
+  },
+  {
+   "root": "0x45d87c",
+   "callsites": [
+    "0x45fa34"
+   ],
+   "kind": "text",
+   "text": "/bin/cat"
+  },
+  {
+   "root": "0x45d8e4",
+   "callsites": [
+    "0x460d30"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/ldid"
+  },
+  {
+   "root": "0x45d94c",
+   "callsites": [
+    "0x460de4"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/lldb"
+  },
+  {
+   "root": "0x45d9b4",
+   "callsites": [
+    "0x460e98"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/passwd"
+  },
+  {
+   "root": "0x45da1c",
+   "callsites": [
+    "0x460f4c"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/plutil"
+  },
+  {
+   "root": "0x45da84",
+   "callsites": [
+    "0x461000"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/recache"
+  },
+  {
+   "root": "0x45daec",
+   "callsites": [
+    "0x4610b4"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/ssh"
+  },
+  {
+   "root": "0x45db54",
+   "callsites": [
+    "0x461168"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/sshd"
+  },
+  {
+   "root": "0x45dbbc",
+   "callsites": [
+    "0x46121c"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/tar"
+  },
+  {
+   "root": "0x45dc24",
+   "callsites": [
+    "0x4612d0"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/which"
+  },
+  {
+   "root": "0x45dc8c",
+   "callsites": [
+    "0x461384"
+   ],
+   "kind": "text",
+   "text": "/usr/bin/xargs"
+  },
+  {
+   "root": "0x45dcf4",
+   "callsites": [
+    "0x45fae8"
+   ],
+   "kind": "text",
+   "text": "/bin/chgrp"
+  },
+  {
+   "root": "0x45dd5c",
+   "callsites": [
+    "0x461438"
+   ],
+   "kind": "text",
+   "text": "/usr/share/terminfo"
+  },
+  {
+   "root": "0x45ddc4",
+   "callsites": [
+    "0x4614ec"
+   ],
+   "kind": "text",
+   "text": "/.bootstrapped_electra"
+  },
+  {
+   "root": "0x45de2c",
+   "callsites": [
+    "0x4615a0"
+   ],
+   "kind": "text",
+   "text": "/.cydia_no_stash"
+  },
+  {
+   "root": "0x45de94",
+   "callsites": [
+    "0x461654"
+   ],
+   "kind": "text",
+   "text": "/.installed_home_depot"
+  },
+  {
+   "root": "0x45defc",
+   "callsites": [
+    "0x461708"
+   ],
+   "kind": "text",
+   "text": "/.installed_unc0ver"
+  },
+  {
+   "root": "0x45df64",
+   "callsites": [
+    "0x4617bc"
+   ],
+   "kind": "text",
+   "text": "/Applications/Anemone.app"
+  },
+  {
+   "root": "0x45dfcc",
+   "callsites": [
+    "0x461870"
+   ],
+   "kind": "text",
+   "text": "/Applications/blackra1n.app"
+  },
+  {
+   "root": "0x45e034",
+   "callsites": [
+    "0x461924"
+   ],
+   "kind": "text",
+   "text": "/Applications/blacksn0w.app"
+  },
+  {
+   "root": "0x45e09c",
+   "callsites": [
+    "0x4619d8"
+   ],
+   "kind": "text",
+   "text": "/Applications/Cydia.app"
+  },
+  {
+   "root": "0x45e104",
+   "callsites": [
+    "0x461a8c"
+   ],
+   "kind": "text",
+   "text": "/Applications/FakeCarrier.app"
+  },
+  {
+   "root": "0x45e16c",
+   "callsites": [
+    "0x45fb9c"
+   ],
+   "kind": "text",
+   "text": "/bin/chmod"
+  },
+  {
+   "root": "0x45e1d4",
+   "callsites": [
+    "0x461b40"
+   ],
+   "kind": "text",
+   "text": "/Applications/greenpois0n.app"
+  },
+  {
+   "root": "0x45e23c",
+   "callsites": [
+    "0x461bf4"
+   ],
+   "kind": "text",
+   "text": "/Applications/Icy.app"
+  },
+  {
+   "root": "0x45e2a4",
+   "callsites": [
+    "0x461ca8"
+   ],
+   "kind": "text",
+   "text": "/Applications/IntelliScreen.app"
+  },
+  {
+   "root": "0x45e30c",
+   "callsites": [
+    "0x461d5c"
+   ],
+   "kind": "text",
+   "text": "/Applications/limera1n.app"
+  },
+  {
+   "root": "0x45e374",
+   "callsites": [
+    "0x461e10"
+   ],
+   "kind": "text",
+   "text": "/Applications/MxTube.app"
+  },
+  {
+   "root": "0x45e3dc",
+   "callsites": [
+    "0x461ec4"
+   ],
+   "kind": "text",
+   "text": "/Applications/redsn0w.app"
+  },
+  {
+   "root": "0x45e444",
+   "callsites": [
+    "0x461f78"
+   ],
+   "kind": "text",
+   "text": "/Applications/RockApp.app"
+  },
+  {
+   "root": "0x45e4ac",
+   "callsites": [
+    "0x46202c"
+   ],
+   "kind": "text",
+   "text": "/Applications/SafeMode.app"
+  },
+  {
+   "root": "0x45e514",
+   "callsites": [
+    "0x4620e0"
+   ],
+   "kind": "text",
+   "text": "/Applications/SBSettings.app"
+  },
+  {
+   "root": "0x45e57c",
+   "callsites": [
+    "0x462194"
+   ],
+   "kind": "text",
+   "text": "/Applications/Snoop-it Config.app"
+  },
+  {
+   "root": "0x45e5e4",
+   "callsites": [
+    "0x45fc50"
+   ],
+   "kind": "text",
+   "text": "/bin/chown"
+  },
+  {
+   "root": "0x45e64c",
+   "callsites": [
+    "0x462248"
+   ],
+   "kind": "text",
+   "text": "/Applications/WinterBoard.app"
+  },
+  {
+   "root": "0x45e6b4",
+   "callsites": [
+    "0x4622fc"
+   ],
+   "kind": "text",
+   "text": "/bootstrap"
+  },
+  {
+   "root": "0x45e71c",
+   "callsites": [
+    "0x4623b0"
+   ],
+   "kind": "text",
+   "text": "/electra"
+  },
+  {
+   "root": "0x45e784",
+   "callsites": [
+    "0x462464"
+   ],
+   "kind": "text",
+   "text": "/etc/clutch.conf"
+  },
+  {
+   "root": "0x45e7ec",
+   "callsites": [
+    "0x462518"
+   ],
+   "kind": "text",
+   "text": "/etc/clutch_cracked.plist"
+  },
+  {
+   "root": "0x45e854",
+   "callsites": [
+    "0x4625cc"
+   ],
+   "kind": "text",
+   "text": "/etc/dropbear"
+  },
+  {
+   "root": "0x45e8bc",
+   "callsites": [
+    "0x462680"
+   ],
+   "kind": "text",
+   "text": "/etc/rel"
+  },
+  {
+   "root": "0x45e924",
+   "callsites": [
+    "0x462734"
+   ],
+   "kind": "text",
+   "text": "/etc/ssh/sshd_config"
+  },
+  {
+   "root": "0x45e98c",
+   "callsites": [
+    "0x4627e8"
+   ],
+   "kind": "text",
+   "text": "/evasi0n7"
+  },
+  {
+   "root": "0x45e9f4",
+   "callsites": [
+    "0x46289c"
+   ],
+   "kind": "text",
+   "text": "/jb"
+  },
+  {
+   "root": "0x45ea5c",
+   "callsites": [
+    "0x45fd04"
+   ],
+   "kind": "text",
+   "text": "/bin/cp"
+  },
+  {
+   "root": "0x45eac4",
+   "callsites": [
+    "0x462950"
+   ],
+   "kind": "text",
+   "text": "/Library/Frameworks/CydiaSubstrate.framework"
+  },
+  {
+   "root": "0x45eb2c",
+   "callsites": [
+    "0x462a04"
+   ],
+   "kind": "text",
+   "text": "/Library/LaunchDaemons/0.reload.plist"
+  },
+  {
+   "root": "0x45eb94",
+   "callsites": [
+    "0x462ab8"
+   ],
+   "kind": "text",
+   "text": "/Library/LaunchDaemons/com.openssh.sshd.plist"
+  },
+  {
+   "root": "0x45ebfc",
+   "callsites": [
+    "0x462b6c"
+   ],
+   "kind": "text",
+   "text": "/Library/LaunchDaemons/com.saurik.Cydia.Startup.plist"
+  },
+  {
+   "root": "0x45ec64",
+   "callsites": [
+    "0x462c20"
+   ],
+   "kind": "text",
+   "text": "/Library/LaunchDaemons/dropbear.plist"
+  },
+  {
+   "root": "0x45eccc",
+   "callsites": [
+    "0x462cd4"
+   ],
+   "kind": "text",
+   "text": "/Library/LaunchDaemons/re.frida.server.plist"
+  },
+  {
+   "root": "0x45ed34",
+   "callsites": [
+    "0x462d88"
+   ],
+   "kind": "text",
+   "text": "/Library/MobileSubstrate"
+  },
+  {
+   "root": "0x45ed9c",
+   "callsites": [
+    "0x462e3c"
+   ],
+   "kind": "text",
+   "text": "/Library/MobileSubstrate/DynamicLibraries/LiveClock.plist"
+  },
+  {
+   "root": "0x45ee04",
+   "callsites": [
+    "0x462ef0"
+   ],
+   "kind": "text",
+   "text": "/Library/MobileSubstrate/DynamicLibraries/Veency.plist"
+  },
+  {
+   "root": "0x45ee6c",
+   "callsites": [
+    "0x462fa4"
+   ],
+   "kind": "text",
+   "text": "/Library/MobileSubstrate/MobileSubstrate.dylib"
+  },
+  {
+   "root": "0x45eed4",
+   "callsites": [
+    "0x45fdb8"
+   ],
+   "kind": "text",
+   "text": "/bin/grep"
+  },
+  {
+   "root": "0x45ef3c",
+   "callsites": [
+    "0x463058"
+   ],
+   "kind": "text",
+   "text": "/Library/Themes"
+  },
+  {
+   "root": "0x45efa4",
+   "callsites": [
+    "0x46310c"
+   ],
+   "kind": "text",
+   "text": "/meridian"
+  },
+  {
+   "root": "0x45f00c",
+   "callsites": [
+    "0x4631c0"
+   ],
+   "kind": "text",
+   "text": "/panguaxe"
+  },
+  {
+   "root": "0x45f074",
+   "callsites": [
+    "0x463274"
+   ],
+   "kind": "text",
+   "text": "/panguaxe.installed"
+  },
+  {
+   "root": "0x45f0dc",
+   "callsites": [
+    "0x463328"
+   ],
+   "kind": "text",
+   "text": "/pguntether"
+  },
+  {
+   "root": "0x45f144",
+   "callsites": [
+    "0x4633dc"
+   ],
+   "kind": "text",
+   "text": "/private/jail"
+  },
+  {
+   "root": "0x45f1ac",
+   "callsites": [
+    "0x463490"
+   ],
+   "kind": "text",
+   "text": "/private/jailbreak"
+  },
+  {
+   "root": "0x45f214",
+   "callsites": [
+    "0x463544"
+   ],
+   "kind": "text",
+   "text": "/private/jailbreak.test"
+  },
+  {
+   "root": "0x45f27c",
+   "callsites": [
+    "0x4635f8"
+   ],
+   "kind": "text",
+   "text": "/private/var/lib/apt"
+  },
+  {
+   "root": "0x45f2e4",
+   "callsites": [
+    "0x4636ac"
+   ],
+   "kind": "text",
+   "text": "/private/var/lib/cydia"
+  },
+  {
+   "root": "0x45f34c",
+   "callsites": [
+    "0x45fe6c"
+   ],
+   "kind": "text",
+   "text": "/bin/gunzip"
+  },
+  {
+   "root": "0x45f3b4",
+   "callsites": [
+    "0x463760"
+   ],
+   "kind": "text",
+   "text": "/private/var/lib/dpkg/info/io.pangu.axe7.list"
+  },
+  {
+   "root": "0x45f41c",
+   "callsites": [
+    "0x463814"
+   ],
+   "kind": "text",
+   "text": "/private/var/lib/dpkg/info/io.pangu.axe7.prerm"
+  },
+  {
+   "root": "0x45f484",
+   "callsites": [
+    "0x4638c8"
+   ],
+   "kind": "text",
+   "text": "/private/var/lib/dpkg/info/io.pangu.fuxiqin9.list"
+  },
+  {
+   "root": "0x45f4ec",
+   "callsites": [
+    "0x46397c"
+   ],
+   "kind": "text",
+   "text": "/private/var/lib/dpkg/info/io.pangu.fuxiqin9.prerm"
+  },
+  {
+   "root": "0x45f554",
+   "callsites": [
+    "0x463a30"
+   ],
+   "kind": "text",
+   "text": "/private/var/lib/dpkg/info/taiguntether83x.extrainst_"
+  },
+  {
+   "root": "0x45f5bc",
+   "callsites": [
+    "0x463ae4"
+   ],
+   "kind": "text",
+   "text": "/private/var/lib/dpkg/info/taiguntether83x.list"
+  },
+  {
+   "root": "0x45f624",
+   "callsites": [
+    "0x463b98"
+   ],
+   "kind": "text",
+   "text": "/private/var/lib/dpkg/info/taiguntether83x.preinst"
+  },
+  {
+   "root": "0x45f68c",
+   "callsites": [
+    "0x463c4c"
+   ],
+   "kind": "text",
+   "text": "/private/var/lib/dpkg/info/taiguntether83x.prerm"
+  },
+  {
+   "root": "0x45f6f4",
+   "callsites": [
+    "0x463d00"
+   ],
+   "kind": "text",
+   "text": "/private/var/log/apt/term.log"
+  },
+  {
+   "root": "0x45f75c",
+   "callsites": [
+    "0x463db4"
+   ],
+   "kind": "text",
+   "text": "/private/var/mobile/Library/SBSettings/Themes"
+  },
+  {
+   "root": "0x4ff048",
+   "callsites": [
+    "0x4ffbe4"
+   ],
+   "kind": "text",
+   "text": "UIPasteboard"
+  },
+  {
+   "root": "0x4ff0b0",
+   "callsites": [
+    "0x4ffc98"
+   ],
+   "kind": "text",
+   "text": "generalPasteboard"
+  },
+  {
+   "root": "0x4ff118",
+   "callsites": [
+    "0x5002ec"
+   ],
+   "kind": "text",
+   "text": "setValue:forPasteboardType:"
+  },
+  {
+   "root": "0x4ff180",
+   "callsites": [
+    "0x5003a0"
+   ],
+   "kind": "text",
+   "text": "changeCount"
+  },
+  {
+   "root": "0x4ff1e8",
+   "callsites": [
+    "0x500454"
+   ],
+   "kind": "text",
+   "text": "NSApplication"
+  },
+  {
+   "root": "0x4ff250",
+   "callsites": [
+    "0x500508"
+   ],
+   "kind": "text",
+   "text": "sharedApplication"
+  },
+  {
+   "root": "0x4ff2b8",
+   "callsites": [
+    "0x5005bc"
+   ],
+   "kind": "text",
+   "text": "isActive"
+  },
+  {
+   "root": "0x4ff320",
+   "callsites": [
+    "0x500670"
+   ],
+   "kind": "text",
+   "text": "clearContents"
+  },
+  {
+   "root": "0x4ff388",
+   "callsites": [
+    "0x500724"
+   ],
+   "kind": "text",
+   "text": "onTick"
+  },
+  {
+   "root": "0x4ff3f0",
+   "callsites": [
+    "0x5007d8"
+   ],
+   "kind": "text",
+   "text": "@:@"
+  },
+  {
+   "root": "0x4ff458",
+   "callsites": [
+    "0x50088c"
+   ],
+   "kind": "text",
+   "text": "NSPasteboard"
+  },
+  {
+   "root": "0x4ff4c0",
+   "callsites": [
+    "0x500940"
+   ],
+   "kind": "text",
+   "text": "NSTimer"
+  },
+  {
+   "root": "0x4ff528",
+   "callsites": [
+    "0x4ffd4c"
+   ],
+   "kind": "text",
+   "text": "hasStrings"
+  },
+  {
+   "root": "0x4ff590",
+   "callsites": [
+    "0x5009f4"
+   ],
+   "kind": "text",
+   "text": "scheduledTimerWithTimeInterval:target:selector:userInfo:repeats:"
+  },
+  {
+   "root": "0x4ff5f8",
+   "callsites": [
+    "0x500aa8"
+   ],
+   "kind": "text",
+   "text": "onClipboardChanged"
+  },
+  {
+   "root": "0x4ff660",
+   "callsites": [
+    "0x500b5c"
+   ],
+   "kind": "text",
+   "text": "NSNotificationCenter"
+  },
+  {
+   "root": "0x4ff6c8",
+   "callsites": [
+    "0x500c10"
+   ],
+   "kind": "text",
+   "text": "defaultCenter"
+  },
+  {
+   "root": "0x4ff730",
+   "callsites": [
+    "0x500cc4"
+   ],
+   "kind": "text",
+   "text": "UIPasteboardChangedNotification"
+  },
+  {
+   "root": "0x4ff798",
+   "callsites": [
+    "0x500d78"
+   ],
+   "kind": "text",
+   "text": "addObserver:selector:name:object:"
+  },
+  {
+   "root": "0x4ff800",
+   "callsites": [
+    "0x500e2c"
+   ],
+   "kind": "text",
+   "text": "NSObject"
+  },
+  {
+   "root": "0x4ff868",
+   "callsites": [
+    "0x500ee0"
+   ],
+   "kind": "text",
+   "text": "ClipboardMonitor"
+  },
+  {
+   "root": "0x4ff8d0",
+   "callsites": [
+    "0x4ffe00"
+   ],
+   "kind": "text",
+   "text": "hasColors"
+  },
+  {
+   "root": "0x4ff938",
+   "callsites": [
+    "0x4ffeb4"
+   ],
+   "kind": "text",
+   "text": "hasImages"
+  },
+  {
+   "root": "0x4ff9a0",
+   "callsites": [
+    "0x4fff68"
+   ],
+   "kind": "text",
+   "text": "hasURLs"
+  },
+  {
+   "root": "0x4ffa08",
+   "callsites": [
+    "0x50001c"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x4ffa70",
+   "callsites": [
+    "0x5000d0"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x4ffad8",
+   "callsites": [
+    "0x500184"
+   ],
+   "kind": "text",
+   "text": "UIPasteboardNameGeneral"
+  },
+  {
+   "root": "0x4ffb40",
+   "callsites": [
+    "0x500238"
+   ],
+   "kind": "text",
+   "text": ""
+  },
+  {
+   "root": "0x51207c",
+   "callsites": [
+    "0x512848"
+   ],
+   "kind": "binary",
+   "hex": "7020cf2400000000"
+  },
+  {
+   "root": "0x5120e4",
+   "callsites": [
+    "0x5128fc"
+   ],
+   "kind": "binary",
+   "hex": "8ca5bd1d00000000"
+  },
+  {
+   "root": "0x51214c",
+   "callsites": [
+    "0x512410"
+   ],
+   "kind": "binary",
+   "hex": "da58fd2e00000000"
+  },
+  {
+   "root": "0x5121b4",
+   "callsites": [
+    "0x5124c4"
+   ],
+   "kind": "text",
+   "text": "whitelist"
+  },
+  {
+   "root": "0x51221c",
+   "callsites": [
+    "0x512578"
+   ],
+   "kind": "text",
+   "text": "whitelist-anyroot"
+  },
+  {
+   "root": "0x512284",
+   "callsites": [
+    "0x51262c"
+   ],
+   "kind": "text",
+   "text": "blacklist"
+  },
+  {
+   "root": "0x5122ec",
+   "callsites": [
+    "0x5126e0"
+   ],
+   "kind": "text",
+   "text": "allow"
+  },
+  {
+   "root": "0x512354",
+   "callsites": [
+    "0x512794"
+   ],
+   "kind": "binary",
+   "hex": "8a635c2b00000000"
+  },
+  {
+   "root": "0x515648",
+   "callsites": [
+    "0x515704"
+   ],
+   "kind": "text",
+   "text": "UIApplicationSceneManifest"
+  },
+  {
+   "root": "0x556920",
+   "callsites": [
+    "0x556b14"
+   ],
+   "kind": "text",
+   "text": "abcdefghijklmnopqrstuvwxyz"
+  },
+  {
+   "root": "0x556988",
+   "callsites": [
+    "0x556bc8"
+   ],
+   "kind": "text",
+   "text": "PromonKey"
+  },
+  {
+   "root": "0x5569f0",
+   "callsites": [
+    "0x556c7c"
+   ],
+   "kind": "text",
+   "text": "PromonKeyV2"
+  },
+  {
+   "root": "0x556a58",
+   "callsites": [
+    "0x556d30"
+   ],
+   "kind": "text",
+   "text": "PromonService"
+  },
+  {
+   "root": "0x56ce4c",
+   "callsites": [
+    "0x56d0a8"
+   ],
+   "kind": "text",
+   "text": "/System/Library/Frameworks/UIKit.framework/UIKit"
+  },
+  {
+   "root": "0x56ceb4",
+   "callsites": [
+    "0x56d15c"
+   ],
+   "kind": "text",
+   "text": "UIGraphicsBeginImageContextWithOptions"
+  },
+  {
+   "root": "0x56cf1c",
+   "callsites": [
+    "0x56d210"
+   ],
+   "kind": "text",
+   "text": "UIGraphicsEndImageContext"
+  },
+  {
+   "root": "0x56cf84",
+   "callsites": [
+    "0x56d2c4"
+   ],
+   "kind": "text",
+   "text": "UIGraphicsGetCurrentContext"
+  },
+  {
+   "root": "0x56cfec",
+   "callsites": [
+    "0x56d378"
+   ],
+   "kind": "text",
+   "text": "UIGraphicsGetImageFromCurrentImageContext"
+  },
+  {
+   "root": "0x574714",
+   "callsites": [
+    "0x575878"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x57477c",
+   "callsites": [
+    "0x575ecc"
+   ],
+   "kind": "text",
+   "text": "init"
+  },
+  {
+   "root": "0x5747e4",
+   "callsites": [
+    "0x575f80"
+   ],
+   "kind": "text",
+   "text": "UIView"
+  },
+  {
+   "root": "0x57484c",
+   "callsites": [
+    "0x576034"
+   ],
+   "kind": "text",
+   "text": "UIColor"
+  },
+  {
+   "root": "0x5748b4",
+   "callsites": [
+    "0x5760e8"
+   ],
+   "kind": "text",
+   "text": "blackColor"
+  },
+  {
+   "root": "0x57491c",
+   "callsites": [
+    "0x57619c"
+   ],
+   "kind": "text",
+   "text": "setBackgroundColor:"
+  },
+  {
+   "root": "0x574984",
+   "callsites": [
+    "0x576250"
+   ],
+   "kind": "text",
+   "text": "setView:"
+  },
+  {
+   "root": "0x5749ec",
+   "callsites": [
+    "0x576304"
+   ],
+   "kind": "text",
+   "text": "setRootViewController:"
+  },
+  {
+   "root": "0x574a54",
+   "callsites": [
+    "0x5763b8"
+   ],
+   "kind": "text",
+   "text": "setScreen:"
+  },
+  {
+   "root": "0x574abc",
+   "callsites": [
+    "0x57646c"
+   ],
+   "kind": "text",
+   "text": "setHidden:"
+  },
+  {
+   "root": "0x574b24",
+   "callsites": [
+    "0x576520"
+   ],
+   "kind": "text",
+   "text": "setWindowLevel:"
+  },
+  {
+   "root": "0x574b8c",
+   "callsites": [
+    "0x57592c"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x574bf4",
+   "callsites": [
+    "0x5765d4"
+   ],
+   "kind": "text",
+   "text": "retain"
+  },
+  {
+   "root": "0x574c5c",
+   "callsites": [
+    "0x576688"
+   ],
+   "kind": "text",
+   "text": "makeKeyAndVisible"
+  },
+  {
+   "root": "0x574cc4",
+   "callsites": [
+    "0x57673c"
+   ],
+   "kind": "text",
+   "text": "NSMutableDictionary"
+  },
+  {
+   "root": "0x574d2c",
+   "callsites": [
+    "0x5767f0"
+   ],
+   "kind": "text",
+   "text": "setObject:forKey:"
+  },
+  {
+   "root": "0x574d94",
+   "callsites": [
+    "0x5768a4"
+   ],
+   "kind": "text",
+   "text": "objectForKey:"
+  },
+  {
+   "root": "0x574dfc",
+   "callsites": [
+    "0x576958"
+   ],
+   "kind": "text",
+   "text": "release"
+  },
+  {
+   "root": "0x574e64",
+   "callsites": [
+    "0x576a0c"
+   ],
+   "kind": "text",
+   "text": "removeObjectForKey:"
+  },
+  {
+   "root": "0x574ecc",
+   "callsites": [
+    "0x576ac0"
+   ],
+   "kind": "text",
+   "text": "UIScreen"
+  },
+  {
+   "root": "0x574f34",
+   "callsites": [
+    "0x576b74"
+   ],
+   "kind": "text",
+   "text": "screens"
+  },
+  {
+   "root": "0x574f9c",
+   "callsites": [
+    "0x576c28"
+   ],
+   "kind": "text",
+   "text": "count"
+  },
+  {
+   "root": "0x575004",
+   "callsites": [
+    "0x5759e0"
+   ],
+   "kind": "text",
+   "text": "%p"
+  },
+  {
+   "root": "0x57506c",
+   "callsites": [
+    "0x576cdc"
+   ],
+   "kind": "text",
+   "text": "objectAtIndex:"
+  },
+  {
+   "root": "0x5750d4",
+   "callsites": [
+    "0x576d90"
+   ],
+   "kind": "text",
+   "text": "mainScreen"
+  },
+  {
+   "root": "0x57513c",
+   "callsites": [
+    "0x576e44"
+   ],
+   "kind": "text",
+   "text": "object"
+  },
+  {
+   "root": "0x5751a4",
+   "callsites": [
+    "0x576ef8"
+   ],
+   "kind": "text",
+   "text": "NSObject"
+  },
+  {
+   "root": "0x57520c",
+   "callsites": [
+    "0x576fac"
+   ],
+   "kind": "text",
+   "text": "ScreenMonitor"
+  },
+  {
+   "root": "0x575274",
+   "callsites": [
+    "0x577060"
+   ],
+   "kind": "text",
+   "text": "handleScreenDidConnectNotification"
+  },
+  {
+   "root": "0x5752dc",
+   "callsites": [
+    "0x577114"
+   ],
+   "kind": "text",
+   "text": "@:@"
+  },
+  {
+   "root": "0x575344",
+   "callsites": [
+    "0x5771c8"
+   ],
+   "kind": "text",
+   "text": "handleScreenDidDisconnectNotification"
+  },
+  {
+   "root": "0x5753ac",
+   "callsites": [
+    "0x57727c"
+   ],
+   "kind": "text",
+   "text": "NSNotificationCenter"
+  },
+  {
+   "root": "0x575414",
+   "callsites": [
+    "0x577330"
+   ],
+   "kind": "text",
+   "text": "defaultCenter"
+  },
+  {
+   "root": "0x57547c",
+   "callsites": [
+    "0x575a94"
+   ],
+   "kind": "text",
+   "text": "stringWithFormat:"
+  },
+  {
+   "root": "0x5754e4",
+   "callsites": [
+    "0x5773e4"
+   ],
+   "kind": "text",
+   "text": "UIScreenDidConnectNotification"
+  },
+  {
+   "root": "0x57554c",
+   "callsites": [
+    "0x577498"
+   ],
+   "kind": "text",
+   "text": "addObserver:selector:name:object:"
+  },
+  {
+   "root": "0x5755b4",
+   "callsites": [
+    "0x57754c"
+   ],
+   "kind": "text",
+   "text": "UIScreenDidDisconnectNotification"
+  },
+  {
+   "root": "0x57561c",
+   "callsites": [
+    "0x575b48"
+   ],
+   "kind": "text",
+   "text": "bounds"
+  },
+  {
+   "root": "0x575684",
+   "callsites": [
+    "0x575bfc"
+   ],
+   "kind": "text",
+   "text": "UIWindow"
+  },
+  {
+   "root": "0x5756ec",
+   "callsites": [
+    "0x575cb0"
+   ],
+   "kind": "text",
+   "text": "alloc"
+  },
+  {
+   "root": "0x575754",
+   "callsites": [
+    "0x575d64"
+   ],
+   "kind": "text",
+   "text": "initWithFrame:"
+  },
+  {
+   "root": "0x5757bc",
+   "callsites": [
+    "0x575e18"
+   ],
+   "kind": "text",
+   "text": "UIViewController"
+  },
+  {
+   "root": "0x5a1298",
+   "callsites": [
+    "0x5a13bc"
+   ],
+   "kind": "text",
+   "text": "Client certificate: "
+  },
+  {
+   "root": "0x5a1300",
+   "callsites": [
+    "0x5a1470"
+   ],
+   "kind": "text",
+   "text": "Client certificate chain item: "
+  },
+  {
+   "root": "0x5a82d4",
+   "callsites": [
+    "0x5a88d8"
+   ],
+   "kind": "text",
+   "text": "supercell"
+  },
+  {
+   "root": "0x5a833c",
+   "callsites": [
+    "0x5a898c"
+   ],
+   "kind": "text",
+   "text": "55527652-f3e9-4ffe-9c34-c5a503216652"
+  },
+  {
+   "root": "0x5a83a4",
+   "callsites": [
+    "0x642e98"
+   ],
+   "kind": "text",
+   "text": "ETGKu7H5K/EypU/B5sBMIK5SKzlKx+gy4+T8TtXeiGXN5O/ak7wMvgsUbO6+Fw6p"
+  },
+  {
+   "root": "0x5a840c",
+   "callsites": [
+    "0x642f4c"
+   ],
+   "kind": "text",
+   "text": "BmP24lJqIctpjX4O1J8crzEQrd9I18a1ywIDAQAB"
+  },
+  {
+   "root": "0x5a8474",
+   "callsites": [
+    "0x643000"
+   ],
+   "kind": "binary",
+   "hex": "e876c4b130a4bd7fbb6572900b4db65a7b781a05be1098e62ee807eb7f2079e0"
+  },
+  {
+   "root": "0x5a84dc",
+   "callsites": [
+    "0x6430b4"
+   ],
+   "kind": "binary",
+   "hex": "c00fd73b44330c6a"
+  },
+  {
+   "root": "0x5a8544",
+   "callsites": [
+    "0x643168"
+   ],
+   "kind": "binary",
+   "hex": "9e37ee9b0b93c75ca00f613417fffe86ac60559d4572df33c505244ee1c46ced"
+  },
+  {
+   "root": "0x5a85ac",
+   "callsites": [
+    "0x64321c"
+   ],
+   "kind": "binary",
+   "hex": "15b19fa6b4fe02a5"
+  },
+  {
+   "root": "0x5a8614",
+   "callsites": [
+    "0x642a60"
+   ],
+   "kind": "text",
+   "text": "db8ee64d19a32be3043272e05b0db560"
+  },
+  {
+   "root": "0x5a867c",
+   "callsites": [
+    "0x642b14"
+   ],
+   "kind": "binary",
+   "hex": "e0936c72db9bc8318321ecdb7b025179"
+  },
+  {
+   "root": "0x5a86e4",
+   "callsites": [
+    "0x642bc8"
+   ],
+   "kind": "text",
+   "text": "MIIBCgKCAQEA53xmGWHvon0QjcmuCuUDHs8YHiluIzHU0OHmFPhS1hl487EygaCp"
+  },
+  {
+   "root": "0x5a874c",
+   "callsites": [
+    "0x642c7c"
+   ],
+   "kind": "text",
+   "text": "03tg5M/BzP15ej79UPNyTdC1IcgTJ74aV+A+3M5zdqB41icWqHLs6n5fIOxG7IhO"
+  },
+  {
+   "root": "0x5a87b4",
+   "callsites": [
+    "0x642d30"
+   ],
+   "kind": "text",
+   "text": "1X0dzMfORLgR3OEup56klr6zhpzIdEq3Lip9oK+iblvG/wAZ0xlL4HzLMjV2a5RG"
+  },
+  {
+   "root": "0x5a881c",
+   "callsites": [
+    "0x642de4"
+   ],
+   "kind": "text",
+   "text": "FP0UbaFJRq0Pp49njgAC86z9xeRdu6R+JB1SwCzt/QMbmT5lq97mhJu8vL/15s/o"
+  },
+  {
+   "root": "0x65eb88",
+   "callsites": [
+    "0x65f2c4"
+   ],
+   "kind": "text",
+   "text": "/736869656c64"
+  },
+  {
+   "root": "0x65ebf0",
+   "callsites": [
+    "0x65f918"
+   ],
+   "kind": "text",
+   "text": "NSFileManager"
+  },
+  {
+   "root": "0x65ec58",
+   "callsites": [
+    "0x65f9cc"
+   ],
+   "kind": "text",
+   "text": "defaultManager"
+  },
+  {
+   "root": "0x65ecc0",
+   "callsites": [
+    "0x65fa80"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x65ed28",
+   "callsites": [
+    "0x65fb34"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x65ed90",
+   "callsites": [
+    "0x65fbe8"
+   ],
+   "kind": "text",
+   "text": "containerURLForSecurityApplicationGroupIdentifier:"
+  },
+  {
+   "root": "0x65edf8",
+   "callsites": [
+    "0x65fc9c"
+   ],
+   "kind": "text",
+   "text": "fileSystemRepresentation"
+  },
+  {
+   "root": "0x65ee60",
+   "callsites": [
+    "0x65fd50"
+   ],
+   "kind": "text",
+   "text": "/534c53"
+  },
+  {
+   "root": "0x65eec8",
+   "callsites": [
+    "0x65fe04"
+   ],
+   "kind": "text",
+   "text": "/PromonShieldLogs"
+  },
+  {
+   "root": "0x65ef30",
+   "callsites": [
+    "0x65f378"
+   ],
+   "kind": "text",
+   "text": "/6366677570"
+  },
+  {
+   "root": "0x65ef98",
+   "callsites": [
+    "0x65f42c"
+   ],
+   "kind": "text",
+   "text": "/d923101c959"
+  },
+  {
+   "root": "0x65f000",
+   "callsites": [
+    "0x65f4e0"
+   ],
+   "kind": "text",
+   "text": "/637265706f"
+  },
+  {
+   "root": "0x65f068",
+   "callsites": [
+    "0x65f594"
+   ],
+   "kind": "text",
+   "text": "NSBundle"
+  },
+  {
+   "root": "0x65f0d0",
+   "callsites": [
+    "0x65f648"
+   ],
+   "kind": "text",
+   "text": "mainBundle"
+  },
+  {
+   "root": "0x65f138",
+   "callsites": [
+    "0x65f6fc"
+   ],
+   "kind": "text",
+   "text": "bundleIdentifier"
+  },
+  {
+   "root": "0x65f1a0",
+   "callsites": [
+    "0x65f7b0"
+   ],
+   "kind": "text",
+   "text": "UTF8String"
+  },
+  {
+   "root": "0x65f208",
+   "callsites": [
+    "0x65f864"
+   ],
+   "kind": "binary",
+   "hex": "225adf0a00000000"
+  },
+  {
+   "root": "0x669214",
+   "callsites": [
+    "0x669540"
+   ],
+   "kind": "text",
+   "text": "%s/%s.txt"
+  },
+  {
+   "root": "0x66927c",
+   "callsites": [
+    "0x6695f4"
+   ],
+   "kind": "text",
+   "text": "bi"
+  },
+  {
+   "root": "0x6692e4",
+   "callsites": [
+    "0x6696a8"
+   ],
+   "kind": "text",
+   "text": "ii"
+  },
+  {
+   "root": "0x66934c",
+   "callsites": [
+    "0x66975c"
+   ],
+   "kind": "text",
+   "text": "jigsaw"
+  },
+  {
+   "root": "0x6693b4",
+   "callsites": [
+    "0x669810"
+   ],
+   "kind": "text",
+   "text": "bi"
+  },
+  {
+   "root": "0x66941c",
+   "callsites": [
+    "0x6698c4"
+   ],
+   "kind": "text",
+   "text": "BI1\n"
+  },
+  {
+   "root": "0x669484",
+   "callsites": [
+    "0x669978"
+   ],
+   "kind": "binary",
+   "hex": "1985b02824c0e16f0d172351d7b575c4"
+  },
+  {
+   "root": "0x66d840",
+   "callsites": [
+    "0x66e2c4"
+   ],
+   "kind": "text",
+   "text": ".framework/"
+  },
+  {
+   "root": "0x66d8a8",
+   "callsites": [
+    "0x66e378"
+   ],
+   "kind": "text",
+   "text": "/"
+  },
+  {
+   "root": "0x66d904",
+   "callsites": [
+    "0x66e9cc"
+   ],
+   "kind": "text",
+   "text": "DYLD_IMAGE_SUFFIX"
+  },
+  {
+   "root": "0x66d96c",
+   "callsites": [
+    "0x66ea80"
+   ],
+   "kind": "text",
+   "text": ""
+  },
+  {
+   "root": "0x66d9bc",
+   "callsites": [
+    "0x66eb34"
+   ],
+   "kind": "text",
+   "text": "."
+  },
+  {
+   "root": "0x66da18",
+   "callsites": [
+    "0x66ebe8"
+   ],
+   "kind": "text",
+   "text": "."
+  },
+  {
+   "root": "0x66da74",
+   "callsites": [
+    "0x66ec9c"
+   ],
+   "kind": "text",
+   "text": ".."
+  },
+  {
+   "root": "0x66dadc",
+   "callsites": [
+    "0x66ed50"
+   ],
+   "kind": "text",
+   "text": ".framework"
+  },
+  {
+   "root": "0x66db44",
+   "callsites": [
+    "0x66ee04"
+   ],
+   "kind": "text",
+   "text": "DYLD_VERSIONED_LIBRARY_PATH"
+  },
+  {
+   "root": "0x66dbac",
+   "callsites": [
+    "0x66eeb8"
+   ],
+   "kind": "text",
+   "text": "DYLD_VERSIONED_FRAMEWORK_PATH"
+  },
+  {
+   "root": "0x66dc14",
+   "callsites": [
+    "0x66ef6c"
+   ],
+   "kind": "text",
+   "text": "DYLD_FRAMEWORK_PATH"
+  },
+  {
+   "root": "0x66dc7c",
+   "callsites": [
+    "0x66f020"
+   ],
+   "kind": "text",
+   "text": "DYLD_LIBRARY_PATH"
+  },
+  {
+   "root": "0x66dce4",
+   "callsites": [
+    "0x66e42c"
+   ],
+   "kind": "text",
+   "text": ":"
+  },
+  {
+   "root": "0x66dd40",
+   "callsites": [
+    "0x66f0d4"
+   ],
+   "kind": "text",
+   "text": "/System/iOSSupport/"
+  },
+  {
+   "root": "0x66dda8",
+   "callsites": [
+    "0x66f188"
+   ],
+   "kind": "text",
+   "text": "/System/iOSSupport"
+  },
+  {
+   "root": "0x66de10",
+   "callsites": [
+    "0x66f23c"
+   ],
+   "kind": "text",
+   "text": "@"
+  },
+  {
+   "root": "0x66de6c",
+   "callsites": [
+    "0x66f2f0"
+   ],
+   "kind": "text",
+   "text": "@executable_path/"
+  },
+  {
+   "root": "0x66ded4",
+   "callsites": [
+    "0x66f3a4"
+   ],
+   "kind": "text",
+   "text": "@loader_path/"
+  },
+  {
+   "root": "0x66df3c",
+   "callsites": [
+    "0x66f458"
+   ],
+   "kind": "text",
+   "text": "@rpath/"
+  },
+  {
+   "root": "0x66dfa4",
+   "callsites": [
+    "0x66e4e0"
+   ],
+   "kind": "text",
+   "text": "="
+  },
+  {
+   "root": "0x66e000",
+   "callsites": [
+    "0x66e594"
+   ],
+   "kind": "text",
+   "text": "DYLD_FALLBACK_FRAMEWORK_PATH"
+  },
+  {
+   "root": "0x66e068",
+   "callsites": [
+    "0x66e648"
+   ],
+   "kind": "text",
+   "text": "/System/Library/Frameworks"
+  },
+  {
+   "root": "0x66e0d0",
+   "callsites": [
+    "0x66e6fc"
+   ],
+   "kind": "text",
+   "text": "/Library/Frameworks"
+  },
+  {
+   "root": "0x66e138",
+   "callsites": [
+    "0x66e7b0"
+   ],
+   "kind": "text",
+   "text": "DYLD_FALLBACK_LIBRARY_PATH"
+  },
+  {
+   "root": "0x66e1a0",
+   "callsites": [
+    "0x66e864"
+   ],
+   "kind": "text",
+   "text": "/usr/lib"
+  },
+  {
+   "root": "0x66e208",
+   "callsites": [
+    "0x66e918"
+   ],
+   "kind": "text",
+   "text": "/usr/local/lib"
+  },
+  {
+   "root": "0x68e408",
+   "callsites": [
+    "0x68e4c4"
+   ],
+   "kind": "binary",
+   "hex": "f8ff2e0b00000000"
+  },
+  {
+   "root": "0x6982ac",
+   "callsites": [
+    "0x69946c"
+   ],
+   "kind": "text",
+   "text": "_"
+  },
+  {
+   "root": "0x698308",
+   "callsites": [
+    "0x699520"
+   ],
+   "kind": "text",
+   "text": "dladdr"
+  },
+  {
+   "root": "0x698370",
+   "callsites": [
+    "0x699b74"
+   ],
+   "kind": "text",
+   "text": "fork"
+  },
+  {
+   "root": "0x6983d8",
+   "callsites": [
+    "0x699c28"
+   ],
+   "kind": "text",
+   "text": "sysctl"
+  },
+  {
+   "root": "0x698440",
+   "callsites": [
+    "0x699cdc"
+   ],
+   "kind": "text",
+   "text": "access"
+  },
+  {
+   "root": "0x6984a8",
+   "callsites": [
+    "0x699d90"
+   ],
+   "kind": "text",
+   "text": "stat"
+  },
+  {
+   "root": "0x698510",
+   "callsites": [
+    "0x699e44"
+   ],
+   "kind": "text",
+   "text": "fstat"
+  },
+  {
+   "root": "0x698578",
+   "callsites": [
+    "0x699ef8"
+   ],
+   "kind": "text",
+   "text": "lstat"
+  },
+  {
+   "root": "0x6985e0",
+   "callsites": [
+    "0x699fac"
+   ],
+   "kind": "text",
+   "text": "open"
+  },
+  {
+   "root": "0x698648",
+   "callsites": [
+    "0x69a060"
+   ],
+   "kind": "text",
+   "text": "fopen"
+  },
+  {
+   "root": "0x6986b0",
+   "callsites": [
+    "0x69a114"
+   ],
+   "kind": "text",
+   "text": "readlink"
+  },
+  {
+   "root": "0x698718",
+   "callsites": [
+    "0x69a1c8"
+   ],
+   "kind": "text",
+   "text": "realpath"
+  },
+  {
+   "root": "0x698780",
+   "callsites": [
+    "0x6995d4"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/libSystem.B.dylib"
+  },
+  {
+   "root": "0x6987e8",
+   "callsites": [
+    "0x69a27c"
+   ],
+   "kind": "text",
+   "text": "vm_region_64"
+  },
+  {
+   "root": "0x698850",
+   "callsites": [
+    "0x69a330"
+   ],
+   "kind": "text",
+   "text": "task_threads"
+  },
+  {
+   "root": "0x6988b8",
+   "callsites": [
+    "0x69a3e4"
+   ],
+   "kind": "text",
+   "text": "SSL_set_custom_verify"
+  },
+  {
+   "root": "0x698920",
+   "callsites": [
+    "0x69a498"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/libboringssl.dylib"
+  },
+  {
+   "root": "0x698988",
+   "callsites": [
+    "0x69a54c"
+   ],
+   "kind": "text",
+   "text": "SSL_CTX_set_custom_verify"
+  },
+  {
+   "root": "0x6989f0",
+   "callsites": [
+    "0x69a600"
+   ],
+   "kind": "text",
+   "text": "nw_tls_create_peer_trust"
+  },
+  {
+   "root": "0x698a58",
+   "callsites": [
+    "0x69a6b4"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/libnetwork.dylib"
+  },
+  {
+   "root": "0x698ac0",
+   "callsites": [
+    "0x69a768"
+   ],
+   "kind": "text",
+   "text": "SSLHandshake"
+  },
+  {
+   "root": "0x698b28",
+   "callsites": [
+    "0x69a81c"
+   ],
+   "kind": "text",
+   "text": "SSLSetSessionOption"
+  },
+  {
+   "root": "0x698b90",
+   "callsites": [
+    "0x69a8d0"
+   ],
+   "kind": "text",
+   "text": "SSLCreateContext"
+  },
+  {
+   "root": "0x698bf8",
+   "callsites": [
+    "0x699688"
+   ],
+   "kind": "text",
+   "text": "_dyld_image_count"
+  },
+  {
+   "root": "0x698c60",
+   "callsites": [
+    "0x69a984"
+   ],
+   "kind": "text",
+   "text": "SecIsInternalRelease"
+  },
+  {
+   "root": "0x698cc8",
+   "callsites": [
+    "0x69aa38"
+   ],
+   "kind": "text",
+   "text": "SecTrustEvaluate"
+  },
+  {
+   "root": "0x698d30",
+   "callsites": [
+    "0x69aaec"
+   ],
+   "kind": "text",
+   "text": "SecTrustEvaluateAsync"
+  },
+  {
+   "root": "0x698d98",
+   "callsites": [
+    "0x69aba0"
+   ],
+   "kind": "text",
+   "text": "SecTrustEvaluateWithError"
+  },
+  {
+   "root": "0x698e00",
+   "callsites": [
+    "0x69ac54"
+   ],
+   "kind": "text",
+   "text": "SecTrustEvaluateAsyncWithError"
+  },
+  {
+   "root": "0x698e68",
+   "callsites": [
+    "0x69ad08"
+   ],
+   "kind": "text",
+   "text": "SecTrustEvaluateFastAsync"
+  },
+  {
+   "root": "0x698ed0",
+   "callsites": [
+    "0x69adbc"
+   ],
+   "kind": "text",
+   "text": "SecTrustSetPolicies"
+  },
+  {
+   "root": "0x698f38",
+   "callsites": [
+    "0x69ae70"
+   ],
+   "kind": "text",
+   "text": "SecKeyVerifySignature"
+  },
+  {
+   "root": "0x698fa0",
+   "callsites": [
+    "0x69af24"
+   ],
+   "kind": "text",
+   "text": "SecKeyRawVerify"
+  },
+  {
+   "root": "0x699008",
+   "callsites": [
+    "0x69afd8"
+   ],
+   "kind": "text",
+   "text": "dlopen"
+  },
+  {
+   "root": "0x699070",
+   "callsites": [
+    "0x69973c"
+   ],
+   "kind": "text",
+   "text": "_dyld_get_image_name"
+  },
+  {
+   "root": "0x6990d8",
+   "callsites": [
+    "0x69b08c"
+   ],
+   "kind": "text",
+   "text": "dlsym"
+  },
+  {
+   "root": "0x699140",
+   "callsites": [
+    "0x69b140"
+   ],
+   "kind": "text",
+   "text": "_dyld_register_func_for_add_image"
+  },
+  {
+   "root": "0x6991a8",
+   "callsites": [
+    "0x69b1f4"
+   ],
+   "kind": "text",
+   "text": "pthread_create"
+  },
+  {
+   "root": "0x699210",
+   "callsites": [
+    "0x6997f0"
+   ],
+   "kind": "text",
+   "text": "_dyld_get_image_header"
+  },
+  {
+   "root": "0x699278",
+   "callsites": [
+    "0x6998a4"
+   ],
+   "kind": "text",
+   "text": "_dyld_get_image_vmaddr_slide"
+  },
+  {
+   "root": "0x6992e0",
+   "callsites": [
+    "0x699958"
+   ],
+   "kind": "text",
+   "text": "ptrace"
+  },
+  {
+   "root": "0x699348",
+   "callsites": [
+    "0x699a0c"
+   ],
+   "kind": "text",
+   "text": "system"
+  },
+  {
+   "root": "0x6993b0",
+   "callsites": [
+    "0x699ac0"
+   ],
+   "kind": "text",
+   "text": "popen"
+  },
+  {
+   "root": "0x6d01c8",
+   "callsites": [
+    "0x6d092c"
+   ],
+   "kind": "binary",
+   "hex": "71ea742f00000000"
+  },
+  {
+   "root": "0x6d0230",
+   "callsites": [
+    "0x6d04f4"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/system/libsystem_kernel.dylib"
+  },
+  {
+   "root": "0x6d0298",
+   "callsites": [
+    "0x6d05a8"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/system/libsystem_pthread.dylib"
+  },
+  {
+   "root": "0x6d0300",
+   "callsites": [
+    "0x6d065c"
+   ],
+   "kind": "binary",
+   "hex": "f2a0822f00000000"
+  },
+  {
+   "root": "0x6d0368",
+   "callsites": [
+    "0x6d0710"
+   ],
+   "kind": "binary",
+   "hex": "20a4113d00000000"
+  },
+  {
+   "root": "0x6d03d0",
+   "callsites": [
+    "0x6d07c4"
+   ],
+   "kind": "binary",
+   "hex": "fede052a00000000"
+  },
+  {
+   "root": "0x6d0438",
+   "callsites": [
+    "0x6d0878"
+   ],
+   "kind": "text",
+   "text": "/dev/urandom"
+  },
+  {
+   "root": "0x6ed3d8",
+   "callsites": [
+    "0x6edd74"
+   ],
+   "kind": "text",
+   "text": "setDisableUpdateMask:"
+  },
+  {
+   "root": "0x6ed440",
+   "callsites": [
+    "0x6ed7d4"
+   ],
+   "kind": "binary",
+   "hex": "3a36fe1f00000000"
+  },
+  {
+   "root": "0x6ed4a8",
+   "callsites": [
+    "0x6ed888"
+   ],
+   "kind": "binary",
+   "hex": "9a10360900000000"
+  },
+  {
+   "root": "0x6ed510",
+   "callsites": [
+    "0x6ed93c"
+   ],
+   "kind": "text",
+   "text": "UIApplication"
+  },
+  {
+   "root": "0x6ed578",
+   "callsites": [
+    "0x6ed9f0"
+   ],
+   "kind": "text",
+   "text": "sharedApplication"
+  },
+  {
+   "root": "0x6ed5e0",
+   "callsites": [
+    "0x6edaa4"
+   ],
+   "kind": "text",
+   "text": "windows"
+  },
+  {
+   "root": "0x6ed648",
+   "callsites": [
+    "0x6edb58"
+   ],
+   "kind": "text",
+   "text": "count"
+  },
+  {
+   "root": "0x6ed6b0",
+   "callsites": [
+    "0x6edc0c"
+   ],
+   "kind": "text",
+   "text": "objectAtIndex:"
+  },
+  {
+   "root": "0x6ed718",
+   "callsites": [
+    "0x6edcc0"
+   ],
+   "kind": "text",
+   "text": "layer"
+  },
+  {
+   "root": "0x7119b8",
+   "callsites": [
+    "0x711b94"
+   ],
+   "kind": "text",
+   "text": "@executable_path/"
+  },
+  {
+   "root": "0x711a20",
+   "callsites": [
+    "0x711c48"
+   ],
+   "kind": "text",
+   "text": "@loader_path/"
+  },
+  {
+   "root": "0x711a88",
+   "callsites": [
+    "0x711cfc"
+   ],
+   "kind": "text",
+   "text": "@"
+  },
+  {
+   "root": "0x711ae4",
+   "callsites": [
+    "0x711db0"
+   ],
+   "kind": "text",
+   "text": "/"
+  },
+  {
+   "root": "0x713248",
+   "callsites": [
+    "0x713304"
+   ],
+   "kind": "text",
+   "text": "m0"
+  },
+  {
+   "root": "0x71423c",
+   "callsites": [
+    "0x715344"
+   ],
+   "kind": "text",
+   "text": "objectAtIndex:"
+  },
+  {
+   "root": "0x7142a4",
+   "callsites": [
+    "0x7153f8"
+   ],
+   "kind": "text",
+   "text": "isCaptured"
+  },
+  {
+   "root": "0x71430c",
+   "callsites": [
+    "0x7154ac"
+   ],
+   "kind": "text",
+   "text": "UIApplication"
+  },
+  {
+   "root": "0x714374",
+   "callsites": [
+    "0x715560"
+   ],
+   "kind": "text",
+   "text": "sharedApplication"
+  },
+  {
+   "root": "0x7143dc",
+   "callsites": [
+    "0x715614"
+   ],
+   "kind": "text",
+   "text": "connectedScenes"
+  },
+  {
+   "root": "0x714444",
+   "callsites": [
+    "0x7156c8"
+   ],
+   "kind": "text",
+   "text": "allObjects"
+  },
+  {
+   "root": "0x7144ac",
+   "callsites": [
+    "0x71577c"
+   ],
+   "kind": "text",
+   "text": "UIWindowScene"
+  },
+  {
+   "root": "0x714514",
+   "callsites": [
+    "0x715830"
+   ],
+   "kind": "text",
+   "text": "windows"
+  },
+  {
+   "root": "0x71457c",
+   "callsites": [
+    "0x7158e4"
+   ],
+   "kind": "text",
+   "text": "screen"
+  },
+  {
+   "root": "0x7145e4",
+   "callsites": [
+    "0x715998"
+   ],
+   "kind": "text",
+   "text": "traitCollection"
+  },
+  {
+   "root": "0x71464c",
+   "callsites": [
+    "0x715a4c"
+   ],
+   "kind": "text",
+   "text": "sceneCaptureState"
+  },
+  {
+   "root": "0x7146b4",
+   "callsites": [
+    "0x715b00"
+   ],
+   "kind": "text",
+   "text": "object"
+  },
+  {
+   "root": "0x71471c",
+   "callsites": [
+    "0x715bb4"
+   ],
+   "kind": "text",
+   "text": "NSObject"
+  },
+  {
+   "root": "0x714784",
+   "callsites": [
+    "0x715c68"
+   ],
+   "kind": "text",
+   "text": "ScreenRecordMonitor"
+  },
+  {
+   "root": "0x7147ec",
+   "callsites": [
+    "0x715d1c"
+   ],
+   "kind": "text",
+   "text": "captureStatusChange"
+  },
+  {
+   "root": "0x714854",
+   "callsites": [
+    "0x715dd0"
+   ],
+   "kind": "text",
+   "text": "@:@"
+  },
+  {
+   "root": "0x7148bc",
+   "callsites": [
+    "0x715e84"
+   ],
+   "kind": "text",
+   "text": "NSNotificationCenter"
+  },
+  {
+   "root": "0x714924",
+   "callsites": [
+    "0x715f38"
+   ],
+   "kind": "text",
+   "text": "defaultCenter"
+  },
+  {
+   "root": "0x71498c",
+   "callsites": [
+    "0x715fec"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x7149f4",
+   "callsites": [
+    "0x7160a0"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x714a5c",
+   "callsites": [
+    "0x714e58"
+   ],
+   "kind": "text",
+   "text": "class"
+  },
+  {
+   "root": "0x714ac4",
+   "callsites": [
+    "0x716154"
+   ],
+   "kind": "text",
+   "text": "UIScreenCapturedDidChangeNotification"
+  },
+  {
+   "root": "0x714b2c",
+   "callsites": [
+    "0x716208"
+   ],
+   "kind": "text",
+   "text": "addObserver:selector:name:object:"
+  },
+  {
+   "root": "0x714b94",
+   "callsites": [
+    "0x714f0c"
+   ],
+   "kind": "text",
+   "text": "isMemberOfClass:"
+  },
+  {
+   "root": "0x714bfc",
+   "callsites": [
+    "0x714fc0"
+   ],
+   "kind": "binary",
+   "hex": "e2d3210200000000"
+  },
+  {
+   "root": "0x714c64",
+   "callsites": [
+    "0x715074"
+   ],
+   "kind": "binary",
+   "hex": "ca4bf00e00000000"
+  },
+  {
+   "root": "0x714ccc",
+   "callsites": [
+    "0x715128"
+   ],
+   "kind": "text",
+   "text": "UIScreen"
+  },
+  {
+   "root": "0x714d34",
+   "callsites": [
+    "0x7151dc"
+   ],
+   "kind": "text",
+   "text": "screens"
+  },
+  {
+   "root": "0x714d9c",
+   "callsites": [
+    "0x715290"
+   ],
+   "kind": "text",
+   "text": "count"
+  },
+  {
+   "root": "0x72fb78",
+   "callsites": [
+    "0x730260"
+   ],
+   "kind": "binary",
+   "hex": "f2337e1900000000"
+  },
+  {
+   "root": "0x72fbe0",
+   "callsites": [
+    "0x730314"
+   ],
+   "kind": "binary",
+   "hex": "acced82800000000"
+  },
+  {
+   "root": "0x72fc48",
+   "callsites": [
+    "0x7303c8"
+   ],
+   "kind": "binary",
+   "hex": "c0ce813d00000000"
+  },
+  {
+   "root": "0x72fcb0",
+   "callsites": [
+    "0x73047c"
+   ],
+   "kind": "binary",
+   "hex": "48575c0600000000"
+  },
+  {
+   "root": "0x72fd18",
+   "callsites": [
+    "0x730530"
+   ],
+   "kind": "binary",
+   "hex": "22cee61e00000000"
+  },
+  {
+   "root": "0x72fd80",
+   "callsites": [
+    "0x7305e4"
+   ],
+   "kind": "text",
+   "text": "release"
+  },
+  {
+   "root": "0x72fde8",
+   "callsites": [
+    "0x730698"
+   ],
+   "kind": "binary",
+   "hex": "a44e003d00000000"
+  },
+  {
+   "root": "0x72fe50",
+   "callsites": [
+    "0x73074c"
+   ],
+   "kind": "binary",
+   "hex": "48a1e90800000000"
+  },
+  {
+   "root": "0x72feb8",
+   "callsites": [
+    "0x730044"
+   ],
+   "kind": "text",
+   "text": "NSAutoreleasePool"
+  },
+  {
+   "root": "0x72ff20",
+   "callsites": [
+    "0x7300f8"
+   ],
+   "kind": "text",
+   "text": "alloc"
+  },
+  {
+   "root": "0x72ff88",
+   "callsites": [
+    "0x7301ac"
+   ],
+   "kind": "text",
+   "text": "init"
+  },
+  {
+   "root": "0x733e1c",
+   "callsites": [
+    "0x733ed8"
+   ],
+   "kind": "binary",
+   "hex": "5ae27a3c00000000"
+  },
+  {
+   "root": "0x7454c0",
+   "callsites": [
+    "0x745fa4"
+   ],
+   "kind": "text",
+   "text": "IDENTIFIER_FOR_VENDOR"
+  },
+  {
+   "root": "0x745528",
+   "callsites": [
+    "0x746058"
+   ],
+   "kind": "text",
+   "text": "UIDevice"
+  },
+  {
+   "root": "0x745590",
+   "callsites": [
+    "0x7466ac"
+   ],
+   "kind": "text",
+   "text": "kSecClassGenericPassword"
+  },
+  {
+   "root": "0x7455f8",
+   "callsites": [
+    "0x746760"
+   ],
+   "kind": "text",
+   "text": "kSecClass"
+  },
+  {
+   "root": "0x745660",
+   "callsites": [
+    "0x746814"
+   ],
+   "kind": "text",
+   "text": "kSecAttrAccount"
+  },
+  {
+   "root": "0x7456c8",
+   "callsites": [
+    "0x7468c8"
+   ],
+   "kind": "text",
+   "text": "kSecAttrService"
+  },
+  {
+   "root": "0x745730",
+   "callsites": [
+    "0x74697c"
+   ],
+   "kind": "text",
+   "text": "kSecReturnData"
+  },
+  {
+   "root": "0x745798",
+   "callsites": [
+    "0x746a30"
+   ],
+   "kind": "text",
+   "text": "kCFBooleanTrue"
+  },
+  {
+   "root": "0x745800",
+   "callsites": [
+    "0x746ae4"
+   ],
+   "kind": "text",
+   "text": "kSecAttrAccessGroup"
+  },
+  {
+   "root": "0x745868",
+   "callsites": [
+    "0x746b98"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x7458d0",
+   "callsites": [
+    "0x746c4c"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x745938",
+   "callsites": [
+    "0x746d00"
+   ],
+   "kind": "text",
+   "text": "UDID"
+  },
+  {
+   "root": "0x7459a0",
+   "callsites": [
+    "0x74610c"
+   ],
+   "kind": "text",
+   "text": "currentDevice"
+  },
+  {
+   "root": "0x745a08",
+   "callsites": [
+    "0x746db4"
+   ],
+   "kind": "text",
+   "text": "PSSID"
+  },
+  {
+   "root": "0x745a70",
+   "callsites": [
+    "0x746e68"
+   ],
+   "kind": "text",
+   "text": "setObject:forKey:"
+  },
+  {
+   "root": "0x745ad8",
+   "callsites": [
+    "0x746f1c"
+   ],
+   "kind": "text",
+   "text": "dataUsingEncoding:"
+  },
+  {
+   "root": "0x745b40",
+   "callsites": [
+    "0x746fd0"
+   ],
+   "kind": "text",
+   "text": "kSecAttrAccessibleWhenUnlockedThisDeviceOnly"
+  },
+  {
+   "root": "0x745ba8",
+   "callsites": [
+    "0x747084"
+   ],
+   "kind": "text",
+   "text": "kSecAttrAccessible"
+  },
+  {
+   "root": "0x745c10",
+   "callsites": [
+    "0x747138"
+   ],
+   "kind": "text",
+   "text": "kSecValueData"
+  },
+  {
+   "root": "0x745c78",
+   "callsites": [
+    "0x7461c0"
+   ],
+   "kind": "text",
+   "text": "identifierForVendor"
+  },
+  {
+   "root": "0x745ce0",
+   "callsites": [
+    "0x746274"
+   ],
+   "kind": "text",
+   "text": "UUIDString"
+  },
+  {
+   "root": "0x745d48",
+   "callsites": [
+    "0x746328"
+   ],
+   "kind": "text",
+   "text": "UTF8String"
+  },
+  {
+   "root": "0x745db0",
+   "callsites": [
+    "0x7463dc"
+   ],
+   "kind": "text",
+   "text": "NSMutableDictionary"
+  },
+  {
+   "root": "0x745e18",
+   "callsites": [
+    "0x746490"
+   ],
+   "kind": "text",
+   "text": "alloc"
+  },
+  {
+   "root": "0x745e80",
+   "callsites": [
+    "0x746544"
+   ],
+   "kind": "text",
+   "text": "init"
+  },
+  {
+   "root": "0x745ee8",
+   "callsites": [
+    "0x7465f8"
+   ],
+   "kind": "text",
+   "text": "release"
+  },
+  {
+   "root": "0x757010",
+   "callsites": [
+    "0x7570cc"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/libobjc-trampolines.dylib"
+  },
+  {
+   "root": "0x765880",
+   "callsites": [
+    "0x765998"
+   ],
+   "kind": "text",
+   "text": "_"
+  },
+  {
+   "root": "0x7658dc",
+   "callsites": [
+    "0x765a4c"
+   ],
+   "kind": "text",
+   "text": "__Z23PRMTestGetPromonPrivatePKc"
+  },
+  {
+   "root": "0x767050",
+   "callsites": [
+    "0x76737c"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/system/libsystem_kernel.dylib"
+  },
+  {
+   "root": "0x7670b8",
+   "callsites": [
+    "0x767430"
+   ],
+   "kind": "text",
+   "text": "__TEXT"
+  },
+  {
+   "root": "0x767120",
+   "callsites": [
+    "0x7674e4"
+   ],
+   "kind": "text",
+   "text": "__text"
+  },
+  {
+   "root": "0x767188",
+   "callsites": [
+    "0x767598"
+   ],
+   "kind": "binary",
+   "hex": "aa7f981100000000"
+  },
+  {
+   "root": "0x7671f0",
+   "callsites": [
+    "0x76764c"
+   ],
+   "kind": "binary",
+   "hex": "aa7f981100000000"
+  },
+  {
+   "root": "0x767258",
+   "callsites": [
+    "0x767700"
+   ],
+   "kind": "binary",
+   "hex": "aa7f981100000000"
+  },
+  {
+   "root": "0x7672c0",
+   "callsites": [
+    "0x7677b4"
+   ],
+   "kind": "binary",
+   "hex": "aa7f981100000000"
+  },
+  {
+   "root": "0x770788",
+   "callsites": [
+    "0x7708ac"
+   ],
+   "kind": "text",
+   "text": "__TEXT"
+  },
+  {
+   "root": "0x7707f0",
+   "callsites": [
+    "0x770960"
+   ],
+   "kind": "text",
+   "text": "__text"
+  },
+  {
+   "root": "0x7712b0",
+   "callsites": [
+    "0x771dfc"
+   ],
+   "kind": "text",
+   "text": "MobileSubstrate"
+  },
+  {
+   "root": "0x771318",
+   "callsites": [
+    "0x771eb0"
+   ],
+   "kind": "text",
+   "text": "CydiaSubstrate"
+  },
+  {
+   "root": "0x771380",
+   "callsites": [
+    "0x772504"
+   ],
+   "kind": "text",
+   "text": "libellekit"
+  },
+  {
+   "root": "0x7713e8",
+   "callsites": [
+    "0x7725b8"
+   ],
+   "kind": "text",
+   "text": "systemhook"
+  },
+  {
+   "root": "0x771450",
+   "callsites": [
+    "0x77266c"
+   ],
+   "kind": "text",
+   "text": "libroothide"
+  },
+  {
+   "root": "0x7714b8",
+   "callsites": [
+    "0x772720"
+   ],
+   "kind": "text",
+   "text": "roothideinit"
+  },
+  {
+   "root": "0x771520",
+   "callsites": [
+    "0x7727d4"
+   ],
+   "kind": "text",
+   "text": "MSFindSymbol"
+  },
+  {
+   "root": "0x771588",
+   "callsites": [
+    "0x772888"
+   ],
+   "kind": "text",
+   "text": "MSFindAddress"
+  },
+  {
+   "root": "0x7715f0",
+   "callsites": [
+    "0x77293c"
+   ],
+   "kind": "text",
+   "text": "MSHookFunction"
+  },
+  {
+   "root": "0x771658",
+   "callsites": [
+    "0x7729f0"
+   ],
+   "kind": "text",
+   "text": "MSHookMessageEx"
+  },
+  {
+   "root": "0x7716c0",
+   "callsites": [
+    "0x772aa4"
+   ],
+   "kind": "text",
+   "text": "MSHookClassPair"
+  },
+  {
+   "root": "0x771728",
+   "callsites": [
+    "0x772b58"
+   ],
+   "kind": "text",
+   "text": "SubGetImageByName"
+  },
+  {
+   "root": "0x771790",
+   "callsites": [
+    "0x771f64"
+   ],
+   "kind": "text",
+   "text": "SubstrateLoader"
+  },
+  {
+   "root": "0x7717f8",
+   "callsites": [
+    "0x772c0c"
+   ],
+   "kind": "text",
+   "text": "SubFindSymbol"
+  },
+  {
+   "root": "0x771860",
+   "callsites": [
+    "0x772cc0"
+   ],
+   "kind": "text",
+   "text": "SubHookFunction"
+  },
+  {
+   "root": "0x7718c8",
+   "callsites": [
+    "0x772d74"
+   ],
+   "kind": "text",
+   "text": "SubHookMessageEx"
+  },
+  {
+   "root": "0x771930",
+   "callsites": [
+    "0x772e28"
+   ],
+   "kind": "text",
+   "text": "_Z35replaced_IsAppCheckerPolicyViolatedv"
+  },
+  {
+   "root": "0x771998",
+   "callsites": [
+    "0x772edc"
+   ],
+   "kind": "text",
+   "text": "_Z34replaced_devReadPermissionModifiedP8NSString"
+  },
+  {
+   "root": "0x771a00",
+   "callsites": [
+    "0x772f90"
+   ],
+   "kind": "text",
+   "text": "_Z34replaced_checkRootPermissionAtPathPKc"
+  },
+  {
+   "root": "0x771a68",
+   "callsites": [
+    "0x773044"
+   ],
+   "kind": "text",
+   "text": "libMainThreadChecker.dylib"
+  },
+  {
+   "root": "0x771ad0",
+   "callsites": [
+    "0x772018"
+   ],
+   "kind": "text",
+   "text": "SubstrateBootstrap"
+  },
+  {
+   "root": "0x771b38",
+   "callsites": [
+    "0x7720cc"
+   ],
+   "kind": "text",
+   "text": "libsubstitute"
+  },
+  {
+   "root": "0x771ba0",
+   "callsites": [
+    "0x772180"
+   ],
+   "kind": "text",
+   "text": "TweakInject"
+  },
+  {
+   "root": "0x771c08",
+   "callsites": [
+    "0x772234"
+   ],
+   "kind": "text",
+   "text": "xCon"
+  },
+  {
+   "root": "0x771c70",
+   "callsites": [
+    "0x7722e8"
+   ],
+   "kind": "text",
+   "text": "Liberty.dylib"
+  },
+  {
+   "root": "0x771cd8",
+   "callsites": [
+    "0x77239c"
+   ],
+   "kind": "text",
+   "text": "FridaAgent"
+  },
+  {
+   "root": "0x771d40",
+   "callsites": [
+    "0x772450"
+   ],
+   "kind": "text",
+   "text": "SSLKillSwitch"
+  },
+  {
+   "root": "0x785ef0",
+   "callsites": [
+    "0x78692c"
+   ],
+   "kind": "text",
+   "text": "c"
+  },
+  {
+   "root": "0x785f4c",
+   "callsites": [
+    "0x7869e0"
+   ],
+   "kind": "text",
+   "text": "0"
+  },
+  {
+   "root": "0x785fa8",
+   "callsites": [
+    "0x786a94"
+   ],
+   "kind": "text",
+   "text": "9"
+  },
+  {
+   "root": "0x786004",
+   "callsites": [
+    "0x78638c"
+   ],
+   "kind": "binary",
+   "hex": "6ec65d3500000000"
+  },
+  {
+   "root": "0x78606c",
+   "callsites": [
+    "0x786440"
+   ],
+   "kind": "text",
+   "text": "["
+  },
+  {
+   "root": "0x7860c8",
+   "callsites": [
+    "0x7864f4"
+   ],
+   "kind": "text",
+   "text": " ]"
+  },
+  {
+   "root": "0x786130",
+   "callsites": [
+    "0x7865a8"
+   ],
+   "kind": "text",
+   "text": "configUpdateReceived:"
+  },
+  {
+   "root": "0x786198",
+   "callsites": [
+    "0x78665c"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x786200",
+   "callsites": [
+    "0x786710"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x786268",
+   "callsites": [
+    "0x7867c4"
+   ],
+   "kind": "text",
+   "text": "c0"
+  },
+  {
+   "root": "0x7862d0",
+   "callsites": [
+    "0x786878"
+   ],
+   "kind": "binary",
+   "hex": "d2c8b13c00000000"
+  },
+  {
+   "root": "0x7aa2f4",
+   "callsites": [
+    "0x7aa960"
+   ],
+   "kind": "text",
+   "text": "NSURL"
+  },
+  {
+   "root": "0x7aa35c",
+   "callsites": [
+    "0x7aaa14"
+   ],
+   "kind": "text",
+   "text": "URLWithString:"
+  },
+  {
+   "root": "0x7aa3c4",
+   "callsites": [
+    "0x7ab068"
+   ],
+   "kind": "text",
+   "text": "objectForKey:"
+  },
+  {
+   "root": "0x7aa42c",
+   "callsites": [
+    "0x7ab11c"
+   ],
+   "kind": "text",
+   "text": "UTF8String"
+  },
+  {
+   "root": "0x7aa494",
+   "callsites": [
+    "0x7ab1d0"
+   ],
+   "kind": "text",
+   "text": "stringValue"
+  },
+  {
+   "root": "0x7aa4fc",
+   "callsites": [
+    "0x7ab284"
+   ],
+   "kind": "text",
+   "text": "kCFProxyTypeHTTP"
+  },
+  {
+   "root": "0x7aa564",
+   "callsites": [
+    "0x7ab338"
+   ],
+   "kind": "text",
+   "text": "kCFProxyTypeHTTPS"
+  },
+  {
+   "root": "0x7aa5cc",
+   "callsites": [
+    "0x7aaac8"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x7aa634",
+   "callsites": [
+    "0x7aab7c"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x7aa69c",
+   "callsites": [
+    "0x7aac30"
+   ],
+   "kind": "text",
+   "text": "count"
+  },
+  {
+   "root": "0x7aa704",
+   "callsites": [
+    "0x7aace4"
+   ],
+   "kind": "text",
+   "text": "release"
+  },
+  {
+   "root": "0x7aa76c",
+   "callsites": [
+    "0x7aad98"
+   ],
+   "kind": "text",
+   "text": "objectAtIndex:"
+  },
+  {
+   "root": "0x7aa7d4",
+   "callsites": [
+    "0x7aae4c"
+   ],
+   "kind": "text",
+   "text": "kCFProxyTypeKey"
+  },
+  {
+   "root": "0x7aa83c",
+   "callsites": [
+    "0x7aaf00"
+   ],
+   "kind": "text",
+   "text": "kCFProxyHostNameKey"
+  },
+  {
+   "root": "0x7aa8a4",
+   "callsites": [
+    "0x7aafb4"
+   ],
+   "kind": "text",
+   "text": "kCFProxyPortNumberKey"
+  },
+  {
+   "root": "0x7b8070",
+   "callsites": [
+    "0x7b8a84"
+   ],
+   "kind": "text",
+   "text": "ShieldCallbackManager"
+  },
+  {
+   "root": "0x7b80d8",
+   "callsites": [
+    "0x7b90d8"
+   ],
+   "kind": "text",
+   "text": "jailbreakStatus:"
+  },
+  {
+   "root": "0x7b8140",
+   "callsites": [
+    "0x7b918c"
+   ],
+   "kind": "text",
+   "text": "systemIntegrityProtectionStatus:"
+  },
+  {
+   "root": "0x7b81a8",
+   "callsites": [
+    "0x7b9240"
+   ],
+   "kind": "text",
+   "text": "emulatorDetected"
+  },
+  {
+   "root": "0x7b8210",
+   "callsites": [
+    "0x7b92f4"
+   ],
+   "kind": "text",
+   "text": "debuggerStatus:"
+  },
+  {
+   "root": "0x7b8278",
+   "callsites": [
+    "0x7b93a8"
+   ],
+   "kind": "text",
+   "text": "repackagingStatus:"
+  },
+  {
+   "root": "0x7b82e0",
+   "callsites": [
+    "0x7b945c"
+   ],
+   "kind": "text",
+   "text": "screenRecordStatusChanged:"
+  },
+  {
+   "root": "0x7b8348",
+   "callsites": [
+    "0x7b9510"
+   ],
+   "kind": "text",
+   "text": "screenRecordingStatus:"
+  },
+  {
+   "root": "0x7b83b0",
+   "callsites": [
+    "0x7b95c4"
+   ],
+   "kind": "text",
+   "text": "screenshotDetected"
+  },
+  {
+   "root": "0x7b8418",
+   "callsites": [
+    "0x7b9678"
+   ],
+   "kind": "text",
+   "text": "libraryInjectionPrevented"
+  },
+  {
+   "root": "0x7b8480",
+   "callsites": [
+    "0x7b972c"
+   ],
+   "kind": "text",
+   "text": "libraryInjectionDetected"
+  },
+  {
+   "root": "0x7b84e8",
+   "callsites": [
+    "0x7b8b38"
+   ],
+   "kind": "text",
+   "text": "sharedManager"
+  },
+  {
+   "root": "0x7b8550",
+   "callsites": [
+    "0x7b97e0"
+   ],
+   "kind": "text",
+   "text": "hookingFrameworksDetected"
+  },
+  {
+   "root": "0x7b85b8",
+   "callsites": [
+    "0x7b9894"
+   ],
+   "kind": "text",
+   "text": "developerModeStatus:"
+  },
+  {
+   "root": "0x7b8620",
+   "callsites": [
+    "0x7b9948"
+   ],
+   "kind": "text",
+   "text": "customMessageOfType:withData:"
+  },
+  {
+   "root": "0x7b8688",
+   "callsites": [
+    "0x7b99fc"
+   ],
+   "kind": "text",
+   "text": "buildSpecificMessage:withData:"
+  },
+  {
+   "root": "0x7b86f0",
+   "callsites": [
+    "0x7b9ab0"
+   ],
+   "kind": "text",
+   "text": "testCallback"
+  },
+  {
+   "root": "0x7b8758",
+   "callsites": [
+    "0x7b8bec"
+   ],
+   "kind": "text",
+   "text": "observers"
+  },
+  {
+   "root": "0x7b87c0",
+   "callsites": [
+    "0x7b8ca0"
+   ],
+   "kind": "text",
+   "text": "retain"
+  },
+  {
+   "root": "0x7b8828",
+   "callsites": [
+    "0x7b8d54"
+   ],
+   "kind": "text",
+   "text": "count"
+  },
+  {
+   "root": "0x7b8890",
+   "callsites": [
+    "0x7b8e08"
+   ],
+   "kind": "text",
+   "text": "NSData"
+  },
+  {
+   "root": "0x7b88f8",
+   "callsites": [
+    "0x7b8ebc"
+   ],
+   "kind": "text",
+   "text": "dataWithBytes:length:"
+  },
+  {
+   "root": "0x7b8960",
+   "callsites": [
+    "0x7b8f70"
+   ],
+   "kind": "text",
+   "text": "release"
+  },
+  {
+   "root": "0x7b89c8",
+   "callsites": [
+    "0x7b9024"
+   ],
+   "kind": "text",
+   "text": "PRMShieldEventManager"
+  },
+  {
+   "root": "0x7cf768",
+   "callsites": [
+    "0x7cf824"
+   ],
+   "kind": "text",
+   "text": "ffffff"
+  },
+  {
+   "root": "0x7d63d8",
+   "callsites": [
+    "0x7d7e70"
+   ],
+   "kind": "text",
+   "text": "%VERSION%"
+  },
+  {
+   "root": "0x7d6440",
+   "callsites": [
+    "0x7d7f24"
+   ],
+   "kind": "text",
+   "text": "%OSVER%"
+  },
+  {
+   "root": "0x7d64a8",
+   "callsites": [
+    "0x7d7fd8"
+   ],
+   "kind": "text",
+   "text": "%IOS%"
+  },
+  {
+   "root": "0x7d6510",
+   "callsites": [
+    "0x7d808c"
+   ],
+   "kind": "text",
+   "text": "%MACOS%"
+  },
+  {
+   "root": "0x7d6578",
+   "callsites": [
+    "0x7d8140"
+   ],
+   "kind": "text",
+   "text": "%JAILBREAK%"
+  },
+  {
+   "root": "0x7d65e0",
+   "callsites": [
+    "0x7d81f4"
+   ],
+   "kind": "binary",
+   "hex": "328c732f00000000"
+  },
+  {
+   "root": "0x7d6648",
+   "callsites": [
+    "0x7d82a8"
+   ],
+   "kind": "text",
+   "text": "%PKGID%"
+  },
+  {
+   "root": "0x7d66b0",
+   "callsites": [
+    "0x7d835c"
+   ],
+   "kind": "text",
+   "text": "%PKGVERSION%"
+  },
+  {
+   "root": "0x7d6718",
+   "callsites": [
+    "0x7d8410"
+   ],
+   "kind": "text",
+   "text": "%CREATED%"
+  },
+  {
+   "root": "0x7d6780",
+   "callsites": [
+    "0x7d84c4"
+   ],
+   "kind": "binary",
+   "hex": "122f571500000000"
+  },
+  {
+   "root": "0x7d67e8",
+   "callsites": [
+    "0x7d8578"
+   ],
+   "kind": "text",
+   "text": "%TS%"
+  },
+  {
+   "root": "0x7d6850",
+   "callsites": [
+    "0x7d862c"
+   ],
+   "kind": "text",
+   "text": "%RAND%"
+  },
+  {
+   "root": "0x7d68b8",
+   "callsites": [
+    "0x7d86e0"
+   ],
+   "kind": "text",
+   "text": "&shrand=%RAND%&shts=%TS%"
+  },
+  {
+   "root": "0x7d6920",
+   "callsites": [
+    "0x7d8794"
+   ],
+   "kind": "text",
+   "text": "?shrand=%RAND%&shts=%TS%"
+  },
+  {
+   "root": "0x7d6988",
+   "callsites": [
+    "0x7d8848"
+   ],
+   "kind": "text",
+   "text": "&shhash="
+  },
+  {
+   "root": "0x7d69f0",
+   "callsites": [
+    "0x7d88fc"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x7d6a58",
+   "callsites": [
+    "0x7d89b0"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x7d6ac0",
+   "callsites": [
+    "0x7d8a64"
+   ],
+   "kind": "text",
+   "text": "NSURL"
+  },
+  {
+   "root": "0x7d6b28",
+   "callsites": [
+    "0x7d8b18"
+   ],
+   "kind": "text",
+   "text": "URLWithString:"
+  },
+  {
+   "root": "0x7d6b90",
+   "callsites": [
+    "0x7d8bcc"
+   ],
+   "kind": "text",
+   "text": "NSWorkspace"
+  },
+  {
+   "root": "0x7d6bf8",
+   "callsites": [
+    "0x7d8c80"
+   ],
+   "kind": "text",
+   "text": "sharedWorkspace"
+  },
+  {
+   "root": "0x7d6c60",
+   "callsites": [
+    "0x7d8d34"
+   ],
+   "kind": "text",
+   "text": "UIApplication"
+  },
+  {
+   "root": "0x7d6cc8",
+   "callsites": [
+    "0x7d8de8"
+   ],
+   "kind": "text",
+   "text": "sharedApplication"
+  },
+  {
+   "root": "0x7d6d30",
+   "callsites": [
+    "0x7d8e9c"
+   ],
+   "kind": "text",
+   "text": "openURL:"
+  },
+  {
+   "root": "0x7d6d98",
+   "callsites": [
+    "0x7d8f50"
+   ],
+   "kind": "text",
+   "text": "openURL:options:completionHandler:"
+  },
+  {
+   "root": "0x7d6e00",
+   "callsites": [
+    "0x7d9004"
+   ],
+   "kind": "text",
+   "text": "/System/Library/Frameworks/UIKit.framework/UIKit"
+  },
+  {
+   "root": "0x7d6e68",
+   "callsites": [
+    "0x7d90b8"
+   ],
+   "kind": "text",
+   "text": "_UIApplicationMain"
+  },
+  {
+   "root": "0x7d6ed0",
+   "callsites": [
+    "0x7d916c"
+   ],
+   "kind": "text",
+   "text": "UIApplicationMain"
+  },
+  {
+   "root": "0x7d6f38",
+   "callsites": [
+    "0x7d9220"
+   ],
+   "kind": "binary",
+   "hex": "fcd5692000000000"
+  },
+  {
+   "root": "0x7d6fa0",
+   "callsites": [
+    "0x7d92d4"
+   ],
+   "kind": "text",
+   "text": "Chae2AiPConfiguration"
+  },
+  {
+   "root": "0x7d7008",
+   "callsites": [
+    "0x7d9388"
+   ],
+   "kind": "text",
+   "text": "Chae2AiPSceneDelegate"
+  },
+  {
+   "root": "0x7d7070",
+   "callsites": [
+    "0x7d943c"
+   ],
+   "kind": "text",
+   "text": "UISceneConfiguration"
+  },
+  {
+   "root": "0x7d70d8",
+   "callsites": [
+    "0x7d94f0"
+   ],
+   "kind": "text",
+   "text": "alloc"
+  },
+  {
+   "root": "0x7d7140",
+   "callsites": [
+    "0x7d95a4"
+   ],
+   "kind": "text",
+   "text": "initWithName:sessionRole:"
+  },
+  {
+   "root": "0x7d71a8",
+   "callsites": [
+    "0x7d9658"
+   ],
+   "kind": "text",
+   "text": "UIWindowSceneSessionRoleApplication"
+  },
+  {
+   "root": "0x7d7210",
+   "callsites": [
+    "0x7d970c"
+   ],
+   "kind": "text",
+   "text": "UIResponder"
+  },
+  {
+   "root": "0x7d7278",
+   "callsites": [
+    "0x7d97c0"
+   ],
+   "kind": "text",
+   "text": "UIWindowSceneDelegate"
+  },
+  {
+   "root": "0x7d72e0",
+   "callsites": [
+    "0x7d9874"
+   ],
+   "kind": "text",
+   "text": "application:configurationForConnectingSceneSession:options:"
+  },
+  {
+   "root": "0x7d7348",
+   "callsites": [
+    "0x7d9928"
+   ],
+   "kind": "text",
+   "text": "@@:@@@"
+  },
+  {
+   "root": "0x7d73b0",
+   "callsites": [
+    "0x7d99dc"
+   ],
+   "kind": "text",
+   "text": "PromonApplication"
+  },
+  {
+   "root": "0x7d7418",
+   "callsites": [
+    "0x7d7aec"
+   ],
+   "kind": "text",
+   "text": "%REASON%"
+  },
+  {
+   "root": "0x7d7480",
+   "callsites": [
+    "0x7d9a90"
+   ],
+   "kind": "text",
+   "text": "_loadMainInterfaceFile"
+  },
+  {
+   "root": "0x7d74e8",
+   "callsites": [
+    "0x7d9b44"
+   ],
+   "kind": "text",
+   "text": "i@:"
+  },
+  {
+   "root": "0x7d7550",
+   "callsites": [
+    "0x7d9bf8"
+   ],
+   "kind": "text",
+   "text": "PromonApplicationDelegate"
+  },
+  {
+   "root": "0x7d75b8",
+   "callsites": [
+    "0x7d9cac"
+   ],
+   "kind": "text",
+   "text": "application:didFinishLaunchingWithOptions:"
+  },
+  {
+   "root": "0x7d7620",
+   "callsites": [
+    "0x7d9d60"
+   ],
+   "kind": "text",
+   "text": "c@:@@"
+  },
+  {
+   "root": "0x7d7688",
+   "callsites": [
+    "0x7d9e14"
+   ],
+   "kind": "text",
+   "text": "UIApplicationDelegate"
+  },
+  {
+   "root": "0x7d76f0",
+   "callsites": [
+    "0x7d9ec8"
+   ],
+   "kind": "text",
+   "text": "NSThread"
+  },
+  {
+   "root": "0x7d7758",
+   "callsites": [
+    "0x7d9f7c"
+   ],
+   "kind": "text",
+   "text": "isMainThread"
+  },
+  {
+   "root": "0x7d77c0",
+   "callsites": [
+    "0x7da030"
+   ],
+   "kind": "binary",
+   "hex": "c0a2401c00000000"
+  },
+  {
+   "root": "0x7d7828",
+   "callsites": [
+    "0x7da0e4"
+   ],
+   "kind": "binary",
+   "hex": "7439b31700000000"
+  },
+  {
+   "root": "0x7d7890",
+   "callsites": [
+    "0x7d7ba0"
+   ],
+   "kind": "text",
+   "text": "%MANUFACTURER%"
+  },
+  {
+   "root": "0x7d78f8",
+   "callsites": [
+    "0x7da198"
+   ],
+   "kind": "binary",
+   "hex": "c0bcb83300000000"
+  },
+  {
+   "root": "0x7d7960",
+   "callsites": [
+    "0x7d7c54"
+   ],
+   "kind": "text",
+   "text": "Apple"
+  },
+  {
+   "root": "0x7d79c8",
+   "callsites": [
+    "0x7d7d08"
+   ],
+   "kind": "text",
+   "text": "%MODEL%"
+  },
+  {
+   "root": "0x7d7a30",
+   "callsites": [
+    "0x7d7dbc"
+   ],
+   "kind": "text",
+   "text": "Unknown"
+  },
+  {
+   "root": "0x7fa720",
+   "callsites": [
+    "0x7fa914"
+   ],
+   "kind": "text",
+   "text": "@rpath/"
+  },
+  {
+   "root": "0x7fa788",
+   "callsites": [
+    "0x7fa9c8"
+   ],
+   "kind": "text",
+   "text": "@executable_path/"
+  },
+  {
+   "root": "0x7fa7f0",
+   "callsites": [
+    "0x7faa7c"
+   ],
+   "kind": "text",
+   "text": "@loader_path/"
+  },
+  {
+   "root": "0x7fa858",
+   "callsites": [
+    "0x7fab30"
+   ],
+   "kind": "text",
+   "text": "@rpath"
+  },
+  {
+   "root": "0x7fc618",
+   "callsites": [
+    "0x7fca70"
+   ],
+   "kind": "text",
+   "text": "FALLBACK"
+  },
+  {
+   "root": "0x7fc680",
+   "callsites": [
+    "0x7fcb24"
+   ],
+   "kind": "text",
+   "text": "/736869656c64/64696434/64696434.bin"
+  },
+  {
+   "root": "0x7fc6e8",
+   "callsites": [
+    "0x7fcbd8"
+   ],
+   "kind": "text",
+   "text": "devices"
+  },
+  {
+   "root": "0x7fc750",
+   "callsites": [
+    "0x7fcc8c"
+   ],
+   "kind": "text",
+   "text": "device_security_token_sha256"
+  },
+  {
+   "root": "0x7fc7b8",
+   "callsites": [
+    "0x7fcd40"
+   ],
+   "kind": "text",
+   "text": "id_generation_methods"
+  },
+  {
+   "root": "0x7fc820",
+   "callsites": [
+    "0x7fcdf4"
+   ],
+   "kind": "text",
+   "text": "dm3_half_migrated"
+  },
+  {
+   "root": "0x7fc888",
+   "callsites": [
+    "0x7fcea8"
+   ],
+   "kind": "text",
+   "text": "format_version"
+  },
+  {
+   "root": "0x7fc8f0",
+   "callsites": [
+    "0x7fcf5c"
+   ],
+   "kind": "text",
+   "text": "4"
+  },
+  {
+   "root": "0x7fc94c",
+   "callsites": [
+    "0x7fd010"
+   ],
+   "kind": "text",
+   "text": "salt"
+  },
+  {
+   "root": "0x7fc9b4",
+   "callsites": [
+    "0x7fd0c4"
+   ],
+   "kind": "text",
+   "text": "encrypted_token"
+  },
+  {
+   "root": "0x802a7c",
+   "callsites": [
+    "0x802fb0"
+   ],
+   "kind": "text",
+   "text": "/usr/lib/dyld"
+  },
+  {
+   "root": "0x802ae4",
+   "callsites": [
+    "0x803064"
+   ],
+   "kind": "text",
+   "text": "/System/Cryptexes/OS"
+  },
+  {
+   "root": "0x802b4c",
+   "callsites": [
+    "0x8036b8"
+   ],
+   "kind": "text",
+   "text": "/MacOS"
+  },
+  {
+   "root": "0x802bb4",
+   "callsites": [
+    "0x80376c"
+   ],
+   "kind": "text",
+   "text": "/Resources"
+  },
+  {
+   "root": "0x802c1c",
+   "callsites": [
+    "0x803118"
+   ],
+   "kind": "text",
+   "text": "/System/Library/Caches/com.apple.dyld"
+  },
+  {
+   "root": "0x802c84",
+   "callsites": [
+    "0x8031cc"
+   ],
+   "kind": "text",
+   "text": "/System/Library/Caches/com.apple.dyld/dyld_shared_cache_%s"
+  },
+  {
+   "root": "0x802cec",
+   "callsites": [
+    "0x803280"
+   ],
+   "kind": "text",
+   "text": "%s/System/Library/Caches/com.apple.dyld/dyld_shared_cache_%s"
+  },
+  {
+   "root": "0x802d54",
+   "callsites": [
+    "0x803334"
+   ],
+   "kind": "text",
+   "text": "/System/Library/dyld"
+  },
+  {
+   "root": "0x802dbc",
+   "callsites": [
+    "0x8033e8"
+   ],
+   "kind": "text",
+   "text": "/System/Library/dyld/dyld_shared_cache_%s"
+  },
+  {
+   "root": "0x802e24",
+   "callsites": [
+    "0x80349c"
+   ],
+   "kind": "text",
+   "text": "%s/System/Library/dyld/dyld_shared_cache_%s"
+  },
+  {
+   "root": "0x802e8c",
+   "callsites": [
+    "0x803550"
+   ],
+   "kind": "text",
+   "text": "__DATA"
+  },
+  {
+   "root": "0x802ef4",
+   "callsites": [
+    "0x803604"
+   ],
+   "kind": "text",
+   "text": "__ostekake"
+  },
+  {
+   "root": "0x80f7f4",
+   "callsites": [
+    "0x80f90c"
+   ],
+   "kind": "text",
+   "text": "0123456789abcdef"
+  },
+  {
+   "root": "0x80f85c",
+   "callsites": [
+    "0x80f9c0"
+   ],
+   "kind": "text",
+   "text": "/"
+  },
+  {
+   "root": "0x8105fc",
+   "callsites": [
+    "0x81187c"
+   ],
+   "kind": "text",
+   "text": "e838df72a52dbf6e6cbee716ec597e8df77c405ce6a100127b2b769f80f4032a"
+  },
+  {
+   "root": "0x810664",
+   "callsites": [
+    "0x811930"
+   ],
+   "kind": "text",
+   "text": "Apple iPhone Certification Authority"
+  },
+  {
+   "root": "0x8106cc",
+   "callsites": [
+    "0x8119e4"
+   ],
+   "kind": "text",
+   "text": "Apple iPhone OS Application Signing"
+  },
+  {
+   "root": "0x810734",
+   "callsites": [
+    "0x811a98"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.3"
+  },
+  {
+   "root": "0x81079c",
+   "callsites": [
+    "0x811b4c"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.6"
+  },
+  {
+   "root": "0x810804",
+   "callsites": [
+    "0x811c00"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.2.1"
+  },
+  {
+   "root": "0x81086c",
+   "callsites": [
+    "0x811cb4"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.2.6"
+  },
+  {
+   "root": "0x8108d4",
+   "callsites": [
+    "0x811d68"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.2"
+  },
+  {
+   "root": "0x81093c",
+   "callsites": [
+    "0x811e1c"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.4"
+  },
+  {
+   "root": "0x8109a4",
+   "callsites": [
+    "0x811ed0"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.5"
+  },
+  {
+   "root": "0x810a0c",
+   "callsites": [
+    "0x8112dc"
+   ],
+   "kind": "text",
+   "text": "79be6a19204f43ad9c877c763409377687764b750df4bed61cf8dbebef8999cf"
+  },
+  {
+   "root": "0x810a74",
+   "callsites": [
+    "0x811f84"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.7"
+  },
+  {
+   "root": "0x810adc",
+   "callsites": [
+    "0x812038"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.8"
+  },
+  {
+   "root": "0x810b44",
+   "callsites": [
+    "0x8120ec"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.12"
+  },
+  {
+   "root": "0x810bac",
+   "callsites": [
+    "0x8121a0"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.13"
+  },
+  {
+   "root": "0x810c14",
+   "callsites": [
+    "0x812254"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.14"
+  },
+  {
+   "root": "0x810c7c",
+   "callsites": [
+    "0x812308"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.25.1"
+  },
+  {
+   "root": "0x810ce4",
+   "callsites": [
+    "0x8123bc"
+   ],
+   "kind": "text",
+   "text": "1.2.840.113635.100.6.1.25.2"
+  },
+  {
+   "root": "0x810d4c",
+   "callsites": [
+    "0x812470"
+   ],
+   "kind": "text",
+   "text": "Out of memory."
+  },
+  {
+   "root": "0x810db4",
+   "callsites": [
+    "0x812524"
+   ],
+   "kind": "text",
+   "text": "Failed to write certificate."
+  },
+  {
+   "root": "0x810e1c",
+   "callsites": [
+    "0x8125d8"
+   ],
+   "kind": "text",
+   "text": "\n"
+  },
+  {
+   "root": "0x810e78",
+   "callsites": [
+    "0x811390"
+   ],
+   "kind": "text",
+   "text": "81f6d481c8563b32667eef973c275321e40ec9c7d596bb842328e48511fa166f"
+  },
+  {
+   "root": "0x810ee0",
+   "callsites": [
+    "0x81268c"
+   ],
+   "kind": "binary",
+   "hex": "2e16571000000000"
+  },
+  {
+   "root": "0x810f48",
+   "callsites": [
+    "0x812740"
+   ],
+   "kind": "binary",
+   "hex": "3aef7e3200000000"
+  },
+  {
+   "root": "0x810fb0",
+   "callsites": [
+    "0x8127f4"
+   ],
+   "kind": "text",
+   "text": "invalid certificate"
+  },
+  {
+   "root": "0x811018",
+   "callsites": [
+    "0x811444"
+   ],
+   "kind": "text",
+   "text": "b43358ddc0aab4636345230f48a65d66dd79740216a2f2f784c53abd17b6611d"
+  },
+  {
+   "root": "0x811080",
+   "callsites": [
+    "0x8114f8"
+   ],
+   "kind": "text",
+   "text": "f44149b1edbc356d6a6a10b64182d5a349b51c1495a6577c01262982e61ec586"
+  },
+  {
+   "root": "0x8110e8",
+   "callsites": [
+    "0x8115ac"
+   ],
+   "kind": "text",
+   "text": "f9012ba0a481a6c9478cbf79d572f77d0d8c1d0e65bdc226985fd5c83d8ee5d6"
+  },
+  {
+   "root": "0x811150",
+   "callsites": [
+    "0x811660"
+   ],
+   "kind": "text",
+   "text": "2a1a722625e29563def3944edec254f818c53c1b4e8e49f5bb4df7842fc4a38f"
+  },
+  {
+   "root": "0x8111b8",
+   "callsites": [
+    "0x811714"
+   ],
+   "kind": "text",
+   "text": "12d608310ae559ab469ab52a6e4ddd57a40b34c48a8d67c45998647b40cf0446"
+  },
+  {
+   "root": "0x811220",
+   "callsites": [
+    "0x8117c8"
+   ],
+   "kind": "text",
+   "text": "6bed5d96695f53ee1a27c1bb7ced61785d0e97aa00ea265e5d1c3b6817ced57d"
+  },
+  {
+   "root": "0x838288",
+   "callsites": [
+    "0x8385a8"
+   ],
+   "kind": "text",
+   "text": "format_version"
+  },
+  {
+   "root": "0x8382f0",
+   "callsites": [
+    "0x83865c"
+   ],
+   "kind": "text",
+   "text": "4"
+  },
+  {
+   "root": "0x83834c",
+   "callsites": [
+    "0x838710"
+   ],
+   "kind": "text",
+   "text": "devices"
+  },
+  {
+   "root": "0x8383b4",
+   "callsites": [
+    "0x8387c4"
+   ],
+   "kind": "text",
+   "text": "device_security_token_sha256"
+  },
+  {
+   "root": "0x83841c",
+   "callsites": [
+    "0x838878"
+   ],
+   "kind": "text",
+   "text": "id_generation_methods"
+  },
+  {
+   "root": "0x838484",
+   "callsites": [
+    "0x83892c"
+   ],
+   "kind": "text",
+   "text": "salt"
+  },
+  {
+   "root": "0x8384ec",
+   "callsites": [
+    "0x8389e0"
+   ],
+   "kind": "text",
+   "text": "encrypted_token"
+  },
+  {
+   "root": "0x848b74",
+   "callsites": [
+    "0x84aa4c"
+   ],
+   "kind": "text",
+   "text": "inputImage"
+  },
+  {
+   "root": "0x848bdc",
+   "callsites": [
+    "0x84ab00"
+   ],
+   "kind": "text",
+   "text": "inputRadius"
+  },
+  {
+   "root": "0x848c44",
+   "callsites": [
+    "0x84abb4"
+   ],
+   "kind": "text",
+   "text": "NSDictionary"
+  },
+  {
+   "root": "0x848cac",
+   "callsites": [
+    "0x84ac68"
+   ],
+   "kind": "text",
+   "text": "dictionary"
+  },
+  {
+   "root": "0x848d14",
+   "callsites": [
+    "0x84ad1c"
+   ],
+   "kind": "text",
+   "text": "CIContext"
+  },
+  {
+   "root": "0x848d7c",
+   "callsites": [
+    "0x84add0"
+   ],
+   "kind": "text",
+   "text": "contextWithOptions:"
+  },
+  {
+   "root": "0x848de4",
+   "callsites": [
+    "0x84ae84"
+   ],
+   "kind": "text",
+   "text": "release"
+  },
+  {
+   "root": "0x848e4c",
+   "callsites": [
+    "0x84af38"
+   ],
+   "kind": "text",
+   "text": "CIImage"
+  },
+  {
+   "root": "0x848eb4",
+   "callsites": [
+    "0x84afec"
+   ],
+   "kind": "text",
+   "text": "imageWithCGImage:"
+  },
+  {
+   "root": "0x848f1c",
+   "callsites": [
+    "0x84b0a0"
+   ],
+   "kind": "text",
+   "text": "setValue:forKey:"
+  },
+  {
+   "root": "0x848f84",
+   "callsites": [
+    "0x84b154"
+   ],
+   "kind": "text",
+   "text": "outputImage"
+  },
+  {
+   "root": "0x848fec",
+   "callsites": [
+    "0x84b208"
+   ],
+   "kind": "text",
+   "text": "createCGImage:fromRect:"
+  },
+  {
+   "root": "0x849054",
+   "callsites": [
+    "0x84b2bc"
+   ],
+   "kind": "text",
+   "text": "UIImage"
+  },
+  {
+   "root": "0x8490bc",
+   "callsites": [
+    "0x84b370"
+   ],
+   "kind": "text",
+   "text": "layer"
+  },
+  {
+   "root": "0x849124",
+   "callsites": [
+    "0x84b424"
+   ],
+   "kind": "text",
+   "text": "renderInContext:"
+  },
+  {
+   "root": "0x84918c",
+   "callsites": [
+    "0x84b4d8"
+   ],
+   "kind": "text",
+   "text": "CGImage"
+  },
+  {
+   "root": "0x8491f4",
+   "callsites": [
+    "0x84b58c"
+   ],
+   "kind": "text",
+   "text": "NSBundle"
+  },
+  {
+   "root": "0x84925c",
+   "callsites": [
+    "0x84b640"
+   ],
+   "kind": "text",
+   "text": "mainBundle"
+  },
+  {
+   "root": "0x8492c4",
+   "callsites": [
+    "0x84b6f4"
+   ],
+   "kind": "text",
+   "text": "bundlePath"
+  },
+  {
+   "root": "0x84932c",
+   "callsites": [
+    "0x84b7a8"
+   ],
+   "kind": "text",
+   "text": "stringByAppendingPathComponent:"
+  },
+  {
+   "root": "0x849394",
+   "callsites": [
+    "0x84a560"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x8493fc",
+   "callsites": [
+    "0x84b85c"
+   ],
+   "kind": "text",
+   "text": "UTF8String"
+  },
+  {
+   "root": "0x849464",
+   "callsites": [
+    "0x84b910"
+   ],
+   "kind": "text",
+   "text": "NSData"
+  },
+  {
+   "root": "0x8494cc",
+   "callsites": [
+    "0x84b9c4"
+   ],
+   "kind": "text",
+   "text": "dataWithBytes:length:"
+  },
+  {
+   "root": "0x849534",
+   "callsites": [
+    "0x84ba78"
+   ],
+   "kind": "text",
+   "text": "imageWithData:"
+  },
+  {
+   "root": "0x84959c",
+   "callsites": [
+    "0x84bb2c"
+   ],
+   "kind": "text",
+   "text": ".xib"
+  },
+  {
+   "root": "0x849604",
+   "callsites": [
+    "0x84bbe0"
+   ],
+   "kind": "text",
+   "text": "stringByDeletingPathExtension"
+  },
+  {
+   "root": "0x84966c",
+   "callsites": [
+    "0x84bc94"
+   ],
+   "kind": "text",
+   "text": "nib"
+  },
+  {
+   "root": "0x8496d4",
+   "callsites": [
+    "0x84bd48"
+   ],
+   "kind": "text",
+   "text": "pathForResource:ofType:"
+  },
+  {
+   "root": "0x84973c",
+   "callsites": [
+    "0x84bdfc"
+   ],
+   "kind": "text",
+   "text": "loadNibNamed:owner:options:"
+  },
+  {
+   "root": "0x8497a4",
+   "callsites": [
+    "0x84beb0"
+   ],
+   "kind": "text",
+   "text": "UIView"
+  },
+  {
+   "root": "0x84980c",
+   "callsites": [
+    "0x84a614"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x849874",
+   "callsites": [
+    "0x84bf64"
+   ],
+   "kind": "text",
+   "text": "class"
+  },
+  {
+   "root": "0x8498dc",
+   "callsites": [
+    "0x84c018"
+   ],
+   "kind": "text",
+   "text": "count"
+  },
+  {
+   "root": "0x849944",
+   "callsites": [
+    "0x84c0cc"
+   ],
+   "kind": "text",
+   "text": "objectAtIndex:"
+  },
+  {
+   "root": "0x8499ac",
+   "callsites": [
+    "0x84c180"
+   ],
+   "kind": "text",
+   "text": "isKindOfClass:"
+  },
+  {
+   "root": "0x849a14",
+   "callsites": [
+    "0x84c234"
+   ],
+   "kind": "text",
+   "text": "presentedViewController"
+  },
+  {
+   "root": "0x849a7c",
+   "callsites": [
+    "0x84c2e8"
+   ],
+   "kind": "text",
+   "text": "windows"
+  },
+  {
+   "root": "0x849ae4",
+   "callsites": [
+    "0x84c39c"
+   ],
+   "kind": "text",
+   "text": "rootViewController"
+  },
+  {
+   "root": "0x849b4c",
+   "callsites": [
+    "0x84c450"
+   ],
+   "kind": "text",
+   "text": "view"
+  },
+  {
+   "root": "0x849bb4",
+   "callsites": [
+    "0x84c504"
+   ],
+   "kind": "text",
+   "text": "bounds"
+  },
+  {
+   "root": "0x849c1c",
+   "callsites": [
+    "0x84c5b8"
+   ],
+   "kind": "text",
+   "text": "alloc"
+  },
+  {
+   "root": "0x849c84",
+   "callsites": [
+    "0x84a6c8"
+   ],
+   "kind": "text",
+   "text": "CIFilter"
+  },
+  {
+   "root": "0x849cec",
+   "callsites": [
+    "0x84c66c"
+   ],
+   "kind": "text",
+   "text": "initWithFrame:"
+  },
+  {
+   "root": "0x849d54",
+   "callsites": [
+    "0x84c720"
+   ],
+   "kind": "text",
+   "text": "UIImageView"
+  },
+  {
+   "root": "0x849dbc",
+   "callsites": [
+    "0x84c7d4"
+   ],
+   "kind": "text",
+   "text": "initWithImage:"
+  },
+  {
+   "root": "0x849e24",
+   "callsites": [
+    "0x84c888"
+   ],
+   "kind": "text",
+   "text": "setContentMode:"
+  },
+  {
+   "root": "0x849e8c",
+   "callsites": [
+    "0x84c93c"
+   ],
+   "kind": "text",
+   "text": "setFrame:"
+  },
+  {
+   "root": "0x849ef4",
+   "callsites": [
+    "0x84c9f0"
+   ],
+   "kind": "text",
+   "text": "addSubview:"
+  },
+  {
+   "root": "0x849f5c",
+   "callsites": [
+    "0x84caa4"
+   ],
+   "kind": "text",
+   "text": "UIColor"
+  },
+  {
+   "root": "0x849fc4",
+   "callsites": [
+    "0x84cb58"
+   ],
+   "kind": "text",
+   "text": "colorWithRed:green:blue:alpha:"
+  },
+  {
+   "root": "0x84a02c",
+   "callsites": [
+    "0x84cc0c"
+   ],
+   "kind": "text",
+   "text": "setBackgroundColor:"
+  },
+  {
+   "root": "0x84a094",
+   "callsites": [
+    "0x84ccc0"
+   ],
+   "kind": "text",
+   "text": "removeFromSuperview"
+  },
+  {
+   "root": "0x84a0fc",
+   "callsites": [
+    "0x84a77c"
+   ],
+   "kind": "text",
+   "text": "filterWithName:"
+  },
+  {
+   "root": "0x84a164",
+   "callsites": [
+    "0x84cd74"
+   ],
+   "kind": "text",
+   "text": "UIApplication"
+  },
+  {
+   "root": "0x84a1cc",
+   "callsites": [
+    "0x84ce28"
+   ],
+   "kind": "text",
+   "text": "sharedApplication"
+  },
+  {
+   "root": "0x84a234",
+   "callsites": [
+    "0x84cedc"
+   ],
+   "kind": "binary",
+   "hex": "beb38e0000000000"
+  },
+  {
+   "root": "0x84a29c",
+   "callsites": [
+    "0x84cf90"
+   ],
+   "kind": "binary",
+   "hex": "cca9be2500000000"
+  },
+  {
+   "root": "0x84a304",
+   "callsites": [
+    "0x84d044"
+   ],
+   "kind": "binary",
+   "hex": "3c96230000000000"
+  },
+  {
+   "root": "0x84a36c",
+   "callsites": [
+    "0x84d0f8"
+   ],
+   "kind": "text",
+   "text": "CIGaussianBlur"
+  },
+  {
+   "root": "0x84a3d4",
+   "callsites": [
+    "0x84a830"
+   ],
+   "kind": "text",
+   "text": "retain"
+  },
+  {
+   "root": "0x84a43c",
+   "callsites": [
+    "0x84a8e4"
+   ],
+   "kind": "text",
+   "text": "NSNumber"
+  },
+  {
+   "root": "0x84a4a4",
+   "callsites": [
+    "0x84a998"
+   ],
+   "kind": "text",
+   "text": "numberWithInt:"
+  },
+  {
+   "root": "0x868640",
+   "callsites": [
+    "0x8686fc"
+   ],
+   "kind": "text",
+   "text": "dyld_stub_binder"
+  },
+  {
+   "root": "0x8692f4",
+   "callsites": [
+    "0x8693b0"
+   ],
+   "kind": "text",
+   "text": "X-update-custom-id"
+  },
+  {
+   "root": "0x896da0",
+   "callsites": [
+    "0x897544"
+   ],
+   "kind": "text",
+   "text": "/usr/libexec/corelliumd"
+  },
+  {
+   "root": "0x896e08",
+   "callsites": [
+    "0x8975f8"
+   ],
+   "kind": "text",
+   "text": "/tmp/corelliumd_running"
+  },
+  {
+   "root": "0x896e70",
+   "callsites": [
+    "0x897c4c"
+   ],
+   "kind": "text",
+   "text": "Connection: Upgrade\r\n"
+  },
+  {
+   "root": "0x896ed8",
+   "callsites": [
+    "0x897d00"
+   ],
+   "kind": "text",
+   "text": "\r\n"
+  },
+  {
+   "root": "0x896f40",
+   "callsites": [
+    "0x897db4"
+   ],
+   "kind": "text",
+   "text": "HTTP/1.1 101 Switching Protocols\r\n"
+  },
+  {
+   "root": "0x896fa8",
+   "callsites": [
+    "0x897e68"
+   ],
+   "kind": "text",
+   "text": "{\"type\":\"frida\"}"
+  },
+  {
+   "root": "0x897010",
+   "callsites": [
+    "0x897f1c"
+   ],
+   "kind": "text",
+   "text": "Missing operation in frida message request"
+  },
+  {
+   "root": "0x897078",
+   "callsites": [
+    "0x897fd0"
+   ],
+   "kind": "binary",
+   "hex": "deea9b2f00000000"
+  },
+  {
+   "root": "0x8970e0",
+   "callsites": [
+    "0x898084"
+   ],
+   "kind": "binary",
+   "hex": "50a6312700000000"
+  },
+  {
+   "root": "0x897148",
+   "callsites": [
+    "0x8976ac"
+   ],
+   "kind": "text",
+   "text": "/System/Library/LaunchDaemons/com.apple.corelliumd.plist"
+  },
+  {
+   "root": "0x8971b0",
+   "callsites": [
+    "0x898138"
+   ],
+   "kind": "binary",
+   "hex": "dcb2b83e00000000"
+  },
+  {
+   "root": "0x897218",
+   "callsites": [
+    "0x897760"
+   ],
+   "kind": "text",
+   "text": "/dev/cu.frida-uart"
+  },
+  {
+   "root": "0x897280",
+   "callsites": [
+    "0x897814"
+   ],
+   "kind": "text",
+   "text": "/dev/tty.frida-uart"
+  },
+  {
+   "root": "0x8972e8",
+   "callsites": [
+    "0x8978c8"
+   ],
+   "kind": "text",
+   "text": "/dev/uart.frida-uart"
+  },
+  {
+   "root": "0x897350",
+   "callsites": [
+    "0x89797c"
+   ],
+   "kind": "text",
+   "text": "GET / HTTP/1.1\r\n"
+  },
+  {
+   "root": "0x8973b8",
+   "callsites": [
+    "0x897a30"
+   ],
+   "kind": "text",
+   "text": "Upgrade: websocket\r\n"
+  },
+  {
+   "root": "0x897420",
+   "callsites": [
+    "0x897ae4"
+   ],
+   "kind": "text",
+   "text": "Sec-WebSocket-Key: \r\n"
+  },
+  {
+   "root": "0x897488",
+   "callsites": [
+    "0x897b98"
+   ],
+   "kind": "text",
+   "text": "Sec-WebSocket-Version: 13\r\n"
+  },
+  {
+   "root": "0x8a7734",
+   "callsites": [
+    "0x8a77f0"
+   ],
+   "kind": "text",
+   "text": "/dev/urandom"
+  },
+  {
+   "root": "0x8d9d38",
+   "callsites": [
+    "0x8da474"
+   ],
+   "kind": "text",
+   "text": "/System/Library/Frameworks/Security.framework/Security"
+  },
+  {
+   "root": "0x8d9da0",
+   "callsites": [
+    "0x8da528"
+   ],
+   "kind": "text",
+   "text": "SecItemAdd"
+  },
+  {
+   "root": "0x8d9e08",
+   "callsites": [
+    "0x8dab7c"
+   ],
+   "kind": "text",
+   "text": "kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly"
+  },
+  {
+   "root": "0x8d9e70",
+   "callsites": [
+    "0x8dac30"
+   ],
+   "kind": "text",
+   "text": "kSecAttrAccessible"
+  },
+  {
+   "root": "0x8d9ed8",
+   "callsites": [
+    "0x8dace4"
+   ],
+   "kind": "text",
+   "text": "kSecMatchLimit"
+  },
+  {
+   "root": "0x8d9f40",
+   "callsites": [
+    "0x8dad98"
+   ],
+   "kind": "text",
+   "text": "kSecMatchLimitOne"
+  },
+  {
+   "root": "0x8d9fa8",
+   "callsites": [
+    "0x8dae4c"
+   ],
+   "kind": "text",
+   "text": "kSecMatchLimitAll"
+  },
+  {
+   "root": "0x8da010",
+   "callsites": [
+    "0x8daf00"
+   ],
+   "kind": "text",
+   "text": "kSecReturnAttributes"
+  },
+  {
+   "root": "0x8da078",
+   "callsites": [
+    "0x8dafb4"
+   ],
+   "kind": "text",
+   "text": "kSecReturnData"
+  },
+  {
+   "root": "0x8da0e0",
+   "callsites": [
+    "0x8da5dc"
+   ],
+   "kind": "text",
+   "text": "SecItemCopyMatching"
+  },
+  {
+   "root": "0x8da148",
+   "callsites": [
+    "0x8da690"
+   ],
+   "kind": "text",
+   "text": "SecItemUpdate"
+  },
+  {
+   "root": "0x8da1b0",
+   "callsites": [
+    "0x8da744"
+   ],
+   "kind": "text",
+   "text": "SecItemDelete"
+  },
+  {
+   "root": "0x8da218",
+   "callsites": [
+    "0x8da7f8"
+   ],
+   "kind": "text",
+   "text": "kSecClassGenericPassword"
+  },
+  {
+   "root": "0x8da280",
+   "callsites": [
+    "0x8da8ac"
+   ],
+   "kind": "text",
+   "text": "kSecClass"
+  },
+  {
+   "root": "0x8da2e8",
+   "callsites": [
+    "0x8da960"
+   ],
+   "kind": "text",
+   "text": "kSecAttrAccount"
+  },
+  {
+   "root": "0x8da350",
+   "callsites": [
+    "0x8daa14"
+   ],
+   "kind": "text",
+   "text": "kSecAttrService"
+  },
+  {
+   "root": "0x8da3b8",
+   "callsites": [
+    "0x8daac8"
+   ],
+   "kind": "text",
+   "text": "kSecValueData"
+  },
+  {
+   "root": "0x8e7b3c",
+   "callsites": [
+    "0x8e7cc8"
+   ],
+   "kind": "text",
+   "text": "bool* IsStubLibrary"
+  },
+  {
+   "root": "0x8e7ba4",
+   "callsites": [
+    "0x8e7d7c"
+   ],
+   "kind": "text",
+   "text": "char* insightState"
+  },
+  {
+   "root": "0x8e7c0c",
+   "callsites": [
+    "0x8e7e30"
+   ],
+   "kind": "text",
+   "text": "(no state?)"
+  },
+  {
+   "root": "0x8fac3c",
+   "callsites": [
+    "0x8fae30"
+   ],
+   "kind": "binary",
+   "hex": "4c0f280600000000"
+  },
+  {
+   "root": "0x8faca4",
+   "callsites": [
+    "0x8faee4"
+   ],
+   "kind": "binary",
+   "hex": "fabb2a1e00000000"
+  },
+  {
+   "root": "0x8fad0c",
+   "callsites": [
+    "0x8faf98"
+   ],
+   "kind": "binary",
+   "hex": "5ecf6a1f00000000"
+  },
+  {
+   "root": "0x8fad74",
+   "callsites": [
+    "0x8fb04c"
+   ],
+   "kind": "binary",
+   "hex": "c04a102e00000000"
+  },
+  {
+   "root": "0x925118",
+   "callsites": [
+    "0x9268fc"
+   ],
+   "kind": "text",
+   "text": "-["
+  },
+  {
+   "root": "0x925180",
+   "callsites": [
+    "0x9269b0"
+   ],
+   "kind": "text",
+   "text": "+["
+  },
+  {
+   "root": "0x9251e8",
+   "callsites": [
+    "0x927004"
+   ],
+   "kind": "text",
+   "text": "PRMShieldEventDelegate"
+  },
+  {
+   "root": "0x925250",
+   "callsites": [
+    "0x9270b8"
+   ],
+   "kind": "text",
+   "text": "ShieldConfigUpdateCallbacks"
+  },
+  {
+   "root": "0x9252b8",
+   "callsites": [
+    "0x92716c"
+   ],
+   "kind": "text",
+   "text": "NSData"
+  },
+  {
+   "root": "0x925320",
+   "callsites": [
+    "0x927220"
+   ],
+   "kind": "text",
+   "text": "dataFromSecureAppROMItem:"
+  },
+  {
+   "root": "0x925388",
+   "callsites": [
+    "0x9272d4"
+   ],
+   "kind": "text",
+   "text": "__DATA"
+  },
+  {
+   "root": "0x9253f0",
+   "callsites": [
+    "0x927388"
+   ],
+   "kind": "text",
+   "text": "__DATA_CONST"
+  },
+  {
+   "root": "0x925458",
+   "callsites": [
+    "0x92743c"
+   ],
+   "kind": "text",
+   "text": "__DATA_DIRTY"
+  },
+  {
+   "root": "0x9254c0",
+   "callsites": [
+    "0x9274f0"
+   ],
+   "kind": "text",
+   "text": "__objc_classlist"
+  },
+  {
+   "root": "0x925528",
+   "callsites": [
+    "0x9275a4"
+   ],
+   "kind": "text",
+   "text": "/System/Library/Frameworks/CFNetwork.framework/CFNetwork"
+  },
+  {
+   "root": "0x925590",
+   "callsites": [
+    "0x927658"
+   ],
+   "kind": "text",
+   "text": "__NSCFLocalSessionTask"
+  },
+  {
+   "root": "0x9255f8",
+   "callsites": [
+    "0x926a64"
+   ],
+   "kind": "text",
+   "text": "ShieldCallbackManager"
+  },
+  {
+   "root": "0x925660",
+   "callsites": [
+    "0x92770c"
+   ],
+   "kind": "text",
+   "text": "_onqueue_didReceiveChallenge:request:withCompletion:"
+  },
+  {
+   "root": "0x9256c8",
+   "callsites": [
+    "0x9277c0"
+   ],
+   "kind": "text",
+   "text": "__NSCFTCPIOStreamTask"
+  },
+  {
+   "root": "0x925730",
+   "callsites": [
+    "0x927874"
+   ],
+   "kind": "text",
+   "text": "_onqueue_sendSessionChallenge:completionHandler:"
+  },
+  {
+   "root": "0x925798",
+   "callsites": [
+    "0x927928"
+   ],
+   "kind": "text",
+   "text": "/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork"
+  },
+  {
+   "root": "0x925800",
+   "callsites": [
+    "0x9279dc"
+   ],
+   "kind": "text",
+   "text": "google.com"
+  },
+  {
+   "root": "0x925868",
+   "callsites": [
+    "0x927a90"
+   ],
+   "kind": "text",
+   "text": "WKWebView"
+  },
+  {
+   "root": "0x9258d0",
+   "callsites": [
+    "0x927b44"
+   ],
+   "kind": "text",
+   "text": "loadRequest:"
+  },
+  {
+   "root": "0x925938",
+   "callsites": [
+    "0x927bf8"
+   ],
+   "kind": "text",
+   "text": "loadHTMLString:baseURL:"
+  },
+  {
+   "root": "0x9259a0",
+   "callsites": [
+    "0x927cac"
+   ],
+   "kind": "text",
+   "text": "goToBackForwardListItem:"
+  },
+  {
+   "root": "0x925a08",
+   "callsites": [
+    "0x927d60"
+   ],
+   "kind": "text",
+   "text": "reload"
+  },
+  {
+   "root": "0x925a70",
+   "callsites": [
+    "0x926b18"
+   ],
+   "kind": "text",
+   "text": "sharedManager"
+  },
+  {
+   "root": "0x925ad8",
+   "callsites": [
+    "0x927e14"
+   ],
+   "kind": "text",
+   "text": "PRMloadRequest:"
+  },
+  {
+   "root": "0x925b40",
+   "callsites": [
+    "0x927ec8"
+   ],
+   "kind": "text",
+   "text": "PRMloadHTMLString:baseURL:"
+  },
+  {
+   "root": "0x925ba8",
+   "callsites": [
+    "0x927f7c"
+   ],
+   "kind": "text",
+   "text": "v@:@@"
+  },
+  {
+   "root": "0x925c10",
+   "callsites": [
+    "0x928030"
+   ],
+   "kind": "text",
+   "text": "PRMgoToBackForwardListItem:"
+  },
+  {
+   "root": "0x925c78",
+   "callsites": [
+    "0x9280e4"
+   ],
+   "kind": "text",
+   "text": "v@:@"
+  },
+  {
+   "root": "0x925ce0",
+   "callsites": [
+    "0x928198"
+   ],
+   "kind": "text",
+   "text": "PRMreload"
+  },
+  {
+   "root": "0x925d48",
+   "callsites": [
+    "0x92824c"
+   ],
+   "kind": "text",
+   "text": "v@:"
+  },
+  {
+   "root": "0x925db0",
+   "callsites": [
+    "0x928300"
+   ],
+   "kind": "text",
+   "text": "mainDocumentURL"
+  },
+  {
+   "root": "0x925e18",
+   "callsites": [
+    "0x9283b4"
+   ],
+   "kind": "text",
+   "text": "URL"
+  },
+  {
+   "root": "0x925e80",
+   "callsites": [
+    "0x928468"
+   ],
+   "kind": "text",
+   "text": "host"
+  },
+  {
+   "root": "0x925ee8",
+   "callsites": [
+    "0x926bcc"
+   ],
+   "kind": "text",
+   "text": "observers"
+  },
+  {
+   "root": "0x925f50",
+   "callsites": [
+    "0x92851c"
+   ],
+   "kind": "text",
+   "text": "length"
+  },
+  {
+   "root": "0x925fb8",
+   "callsites": [
+    "0x9285d0"
+   ],
+   "kind": "text",
+   "text": "UTF8String"
+  },
+  {
+   "root": "0x926020",
+   "callsites": [
+    "0x928684"
+   ],
+   "kind": "text",
+   "text": "NSObject"
+  },
+  {
+   "root": "0x926088",
+   "callsites": [
+    "0x928738"
+   ],
+   "kind": "text",
+   "text": "PRMWKNavDelegate"
+  },
+  {
+   "root": "0x9260f0",
+   "callsites": [
+    "0x9287ec"
+   ],
+   "kind": "text",
+   "text": "webView:didReceiveAuthenticationChallenge:completionHandler:"
+  },
+  {
+   "root": "0x926158",
+   "callsites": [
+    "0x9288a0"
+   ],
+   "kind": "text",
+   "text": "v@:@@@?"
+  },
+  {
+   "root": "0x9261c0",
+   "callsites": [
+    "0x928954"
+   ],
+   "kind": "text",
+   "text": "webView:didCommitNavigation:"
+  },
+  {
+   "root": "0x926228",
+   "callsites": [
+    "0x928a08"
+   ],
+   "kind": "text",
+   "text": "new"
+  },
+  {
+   "root": "0x926290",
+   "callsites": [
+    "0x928abc"
+   ],
+   "kind": "text",
+   "text": "alloc"
+  },
+  {
+   "root": "0x9262f8",
+   "callsites": [
+    "0x928b70"
+   ],
+   "kind": "text",
+   "text": "initWithFrame:"
+  },
+  {
+   "root": "0x926360",
+   "callsites": [
+    "0x926c80"
+   ],
+   "kind": "text",
+   "text": "retain"
+  },
+  {
+   "root": "0x9263c8",
+   "callsites": [
+    "0x928c24"
+   ],
+   "kind": "text",
+   "text": "setNavigationDelegate:"
+  },
+  {
+   "root": "0x926430",
+   "callsites": [
+    "0x928cd8"
+   ],
+   "kind": "text",
+   "text": "NSString"
+  },
+  {
+   "root": "0x926498",
+   "callsites": [
+    "0x928d8c"
+   ],
+   "kind": "text",
+   "text": "stringWithUTF8String:"
+  },
+  {
+   "root": "0x926500",
+   "callsites": [
+    "0x928e40"
+   ],
+   "kind": "text",
+   "text": "https://"
+  },
+  {
+   "root": "0x926568",
+   "callsites": [
+    "0x928ef4"
+   ],
+   "kind": "text",
+   "text": "NSURL"
+  },
+  {
+   "root": "0x9265d0",
+   "callsites": [
+    "0x928fa8"
+   ],
+   "kind": "text",
+   "text": "URLWithString:"
+  },
+  {
+   "root": "0x926638",
+   "callsites": [
+    "0x92905c"
+   ],
+   "kind": "text",
+   "text": "NSURLRequest"
+  },
+  {
+   "root": "0x9266a0",
+   "callsites": [
+    "0x929110"
+   ],
+   "kind": "text",
+   "text": "requestWithURL:"
+  },
+  {
+   "root": "0x926708",
+   "callsites": [
+    "0x926d34"
+   ],
+   "kind": "text",
+   "text": "count"
+  },
+  {
+   "root": "0x926770",
+   "callsites": [
+    "0x926de8"
+   ],
+   "kind": "text",
+   "text": "ShieldCallback"
+  },
+  {
+   "root": "0x9267d8",
+   "callsites": [
+    "0x926e9c"
+   ],
+   "kind": "text",
+   "text": "release"
+  },
+  {
+   "root": "0x926840",
+   "callsites": [
+    "0x926f50"
+   ],
+   "kind": "text",
+   "text": "PRMShieldEventManager"
+  },
+  {
+   "root": "0x94f1fc",
+   "callsites": [
+    "0x94f2b8"
+   ],
+   "kind": "text",
+   "text": "65537"
+  },
+  {
+   "root": "0x95e26c",
+   "callsites": [
+    "0x95e3f8"
+   ],
+   "kind": "text",
+   "text": "%s.%i"
+  },
+  {
+   "root": "0x95e2d4",
+   "callsites": [
+    "0x95e4ac"
+   ],
+   "kind": "text",
+   "text": "%s.0%i"
+  },
+  {
+   "root": "0x95e33c",
+   "callsites": [
+    "0x95e560"
+   ],
+   "kind": "text",
+   "text": ".symbols"
+  },
+  {
+   "root": "0x963838",
+   "callsites": [
+    "0x96395c"
+   ],
+   "kind": "text",
+   "text": "/config-encrypt.txt"
+  },
+  {
+   "root": "0x9638a0",
+   "callsites": [
+    "0x963a10"
+   ],
+   "kind": "binary",
+   "hex": "da4e801100000000"
+  }
+ ]
+}
