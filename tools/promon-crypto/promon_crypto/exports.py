@@ -1,9 +1,10 @@
 """Exported-symbol -> library index (from an extracted iOS rootfs; cached as exports_ios.json)."""
-import json, os, struct, glob
+import gzip, json, os, struct, glob
 from .macho import Image
 
 ROOTFS = os.environ.get('PROMON_ROOTFS', 'rootfs/ios')
-CACHE = os.path.join(os.path.dirname(__file__), 'exports_ios.json')
+CACHE = os.path.join(os.path.dirname(__file__), 'exports_ios.json.gz')
+CANDIDATES = [CACHE]
 LIBS = ['usr/lib/system/*.dylib', 'usr/lib/libobjc.A.dylib', 'usr/lib/libc++.1.dylib', 'usr/lib/libz.1.dylib']
 
 
@@ -27,10 +28,14 @@ def build(rootfs=ROOTFS):
 
 
 def load():
-    if os.path.exists(CACHE):
-        return json.load(open(CACHE))
+    for p in CANDIDATES:
+        if os.path.exists(p):
+            opener = gzip.open if p.endswith('.gz') else open
+            with opener(p, 'rt') as f:
+                return json.load(f)
     if os.path.isdir(ROOTFS):
         idx = build()
-        json.dump(idx, open(CACHE, 'w'))
+        with gzip.open(CACHE, 'wt') as f:
+            json.dump(idx, f, separators=(',', ':'))
         return idx
     return {}

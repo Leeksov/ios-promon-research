@@ -68,7 +68,7 @@ python3 tools/difftest.py <module-binary> <module>.deob <module>.deob.deob.json
 | `name_integrity.py` | integrity checks, bi/ii loaders, verifiers, policies |
 | `ida_jigsaw_laser.py`, `ida_jigsaw_cr.py` | jigsaw runtime in the **game executables**: names, pads, and an xref from every hidden call site to its real target |
 
-All scripts work on both the original and the deobfuscated binaries. Every address is an original VA, so the `deobf_<ADDR>` copy is found from the same number.
+For soilx use the magicx scripts (identical build). All scripts work on both the original and the deobfuscated binaries. Every address is an original VA, so the `deobf_<ADDR>` copy is found from the same number.
 
 ## Emulation (not included)
 

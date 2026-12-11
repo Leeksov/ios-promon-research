@@ -79,7 +79,7 @@ flowchart TB
 
 ```
 data/
-  samples/<module>/
+  samples/<module>/          (soilx is the same build as magicx — use magicx files)
     keys.json      whitebox AES keys, bi/ii Salsa20 keys, config RSA key, import-table constants
     config.json    decrypted + named config-encrypt.txt (signature & MAC status)
     strings.json   every protected string (text + binary secrets) with call sites
@@ -91,6 +91,7 @@ data/
                    state map, architecture, integrity tables
 ```
 
+JSON files are stored minified; the tables in `docs/` are the readable view.
 All addresses are unslid VAs of the protector module (image base 0) unless stated otherwise.
 
 ## Evidence
