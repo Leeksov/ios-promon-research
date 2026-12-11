@@ -47,6 +47,9 @@ needed by `tools/difftest.py`.
    reaches a call argument, a non-frame store, unknown arithmetic or a join
    that would forget it.  Until then calls and stores through unknown pointers
    keep stack facts (states kept in stack slots survive `memset(&local,...)`).
+   Paths with different dynamic allocas join `sp` (and pointer slots) into an
+   unknown-offset stack pointer with an upper bound, so stores into the alloca
+   area only drop the slots below that bound.
    **Raw syscalls** (`syscalls.py`): Promon's inline `blr x17` through the
    `svc #0x80; ret` trampoline slot is modelled exactly (uses x0-x8,x16,x17;
    defines x0,x1,x30,NZCV) in the explorer, the liveness and the cleanup.
@@ -55,6 +58,9 @@ needed by `tools/difftest.py`.
    symbolically with z3; every unproved value is a free variable, so a
    decision is made only when the condition is constant for all inputs
    (e.g. `x*(x-1) % 2 == 0 || y < 10`, split over two blocks via a stack slot).
+   **Budgets**: a function that exhausts the node/rejoin budget, or whose
+   rewritten code exceeds `--max-growth` (3x) the original, is re-explored with
+   a hard per-address variant cap (32, then 12) -- more widening, still sound.
 4. **Constant folding**: pure instructions whose result is known on that path
    are replaced by `mov reg, #imm` / `mov reg, reg` (image addresses are never
    folded — the code stays position independent).
@@ -82,7 +88,8 @@ cannot handle (unresolved `BR`, budget overflow) is left untouched.
   and x16 at every call, return value, memory writes must match).  The
   syscall trampoline slot is pre-filled and every raw syscall is recorded as a
   call (x16 = number); calls through pointers read from random memory are
-  recorded as external calls instead of ending the run.
+  recorded as external calls instead of ending the run.  A run that exhausts
+  the instruction budget is "limit" (inconclusive), not compared.
 * `ida_prep.py`, `validate_driver.py`, `ida_validate.py`, `compare.py` —
   headless Hex-Rays (idalib) before/after metrics: decompilation success,
   pseudocode size, remaining state literals, call targets.
