@@ -74,6 +74,7 @@ flowchart TB
 | 11 | [Locating things in new builds](docs/11-signatures.md) | cross-version signatures and procedures |
 | 12 | [Tooling](docs/12-tooling.md) | static decryptor, deobfuscator, IDA scripts, emulation harness |
 | 13 | [Open questions](docs/13-open-questions.md) | what is not (or cannot be) established |
+| 14 | [AppAttestation](docs/14-appattestation.md) | the 80-byte challenge/response token (Supercell builds); layout, keystream, MAC key |
 
 ## Data
 

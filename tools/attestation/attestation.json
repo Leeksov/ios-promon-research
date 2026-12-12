@@ -1,0 +1,65 @@
+{
+  "note": "Promon SHIELD +[AppAttestation check:] reverse engineering. VAs are file offsets of the ORIGINAL binary at slide 0. Marks: V=verified(decompiled/emulated/recomputed), E=emulated, I=inferred, R=relocated+spot-checked.",
+  "present": {
+    "laserx": true, "scrollx": true, "magicx": true, "soilx": true, "reefx": true,
+    "mobileappx": false, "newstatex": false,
+    "_comment": "mobileappx/newstatex have NO AppAttestation class (confirmed V: 'AppAttestation' string absent, class absent from __objc_classlist)."
+  },
+  "objc": {
+    "class": "AppAttestation : NSObject",
+    "method": "+ check:  (arg: a 32-byte NSData challenge; returns an 80-byte NSData token, or nil)",
+    "check_semantics_V": "check:(self,_cmd,arg): if arg==nil return nil; read [arg bytes]/[arg length]; copy into a std::string; call worker(out,challenge_string); if out.tag==success_sentinel build NSData dataWithBytes:length: from the 80-byte result else nil."
+  },
+  "addresses": {
+    "laserx":  {"class_ro":"0x994cc0","check":"0x8acd3c","worker":"0x657f84","transform(sub_673BA8)":"0x673ba8","challenge_pre(sub_57A184)":"0x57a184","challenge_pre_core(sub_7D2F2C)":"0x7d2f2c","secret_container(sub_673B60)":"0x673b60","success_sentinel(unk_8D5F78)":"0x8d5f78","msgsend_guard":"0x8d1800","q8_source(sub_8D1ECC thunk)":"0x8d1ecc"},
+    "scrollx": {"class_ro":"0xa2ccc0","check":"0x3a8898","worker":"0x83b64","msgsend_guard":"0x969734"},
+    "magicx":  {"class_ro":"0x970a90","check":"0x798e8","worker":"0x79ab8","msgsend_guard":"0x8accdc"},
+    "soilx":   {"class_ro":"0x970a90","check":"0x798e8","worker":"0x79ab8","_comment":"byte-identical to magicx (same UUID)"},
+    "reefx":   {"class_ro":"0x950cc0","check":"0x4bfffc","worker":"0x969e4","msgsend_guard":"0x88ca80"}
+  },
+  "token_layout_V": {
+    "size": 80,
+    "fields": [
+      {"off":0,  "size":8,  "name":"nonce",      "desc":"8 random bytes from arc4random_buf(); echoed in plaintext."},
+      {"off":8,  "size":8,  "name":"w0",         "desc":"LE u64 = (1027*nonce + q8) mod 2^64 ; keystream seed. q8 = sub_8D1ECC() per-run handle, recoverable as w0-1027*nonce."},
+      {"off":16, "size":32, "name":"enc",        "desc":"4 LE u64 words: enc[i] = challenge_word[i] + w[i+1] mod 2^64 ; w[i+1]=1027*w[i]. Additive stream cipher over the RAW challenge words. (per-word low byte of keystream is 0, so enc low byte of each word == challenge low byte.)"},
+      {"off":48, "size":32, "name":"mac",        "desc":"bespoke secret-keyed 32-byte authenticator over the prefix (+ detection state). Key = field#60 record 2 (rec2). Algorithm NOT extracted (I/open)."}
+    ]
+  },
+  "algorithm_V": {
+    "multiplier": 1027,
+    "keystream": "w0=(1027*nonce+q8) mod 2^64; w[i+1]=1027*w[i] mod 2^64 (LCG).",
+    "mid": "enc[i]=challenge_word[i]+w[i+1] mod 2^64, i=0..3, 64-bit LE words.",
+    "header": "token[0:8]=nonce, token[8:16]=w0.",
+    "challenge_preprocess_sub_57A184": "challenge MUST be exactly 32 bytes (else throws). As 4 LE u64 words: w0'=w0; wi'=wi-1027*w(i-1) mod 2^64. Invertible. Stored internally (q25); believed to feed the MAC, NOT the on-wire enc (enc uses the raw challenge words).",
+    "cross_sample_V": "LCG+MID verified byte-for-byte on laserx, magicx, scrollx, reefx (soilx==magicx) using their clean-run tokens."
+  },
+  "inputs_V": {
+    "challenge": "32-byte NSData arg (required length 32).",
+    "nonce": "8 bytes arc4random_buf -> token[0:8]; the only cryptographic nonce.",
+    "q8": "64-bit per-run handle = sub_8D1ECC() (an in-process pointer / ASLR-ish value on device); recoverable from token[8:16]. Second entropy source.",
+    "secret": "rec2 = 64-byte 2nd record of config field #60 (identical across the Supercell apps). Used ONLY in the MAC.",
+    "pid": "NO effect on the token. pid only scrambles the self-pipe transport of the secret; the worker un-XORs it.",
+    "detection_state": "ShieldContext std::map<int,uint8> (ids 1,2,4,8 with flag bytes). Read by the worker; believed folded into the MAC [I]. Not present in the 48-byte plaintext prefix (no room)."
+  },
+  "secret_transport_V": {
+    "pipe_write": "boot_main writes to the self-pipe: rec2[i] ^ ((pid + 95*i) & 0xff)  (64 bytes).",
+    "pipe_read_back": "+[AppAttestation check:] (via its worker) reads the 64 bytes back and re-writes them (self-refill), un-XORing the pid pattern to recover rec2. Hence pid-independence.",
+    "rec2_laserx_supercell_hex": "da1b2fe173857e25db0f15de69d0a50f4e5fe33d745f0da1b3346feef54f72e578c61b0546f57e0bb781f296e9bd25306c37c411630ec3aa603e6b35cf003784"
+  },
+  "example_32_to_80_V": {
+    "challenge": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f (32 bytes)",
+    "token_laserx_pid1685": "985a4dbfa34faa0401796edee87d3db7037031583822b622116254c8fd3593222b405574de5649666912a04b000cbfd9aebb58af0c705e846f779ad6afc85112736c9922f6ca21f111f2fa4bf7de194a (80 bytes)",
+    "dissected": {"nonce":"985a4dbfa34faa04","w0":"0xb73d7de8de6e7901","q8_recovered":"0x6b1c0939","recovered_challenge":"000102...1e1f (matches)","mac":"aebb58af0c705e846f779ad6afc85112736c9922f6ca21f111f2fa4bf7de194a"}
+  },
+  "server_verification": {
+    "scheme_V": "The 48-byte prefix (nonce|w0|enc) is a public, invertible encoding (no secret). Security is entirely in the 32-byte MAC, keyed by rec2. The server (also holding rec2 = field#60 rec2) recomputes/verifies the MAC over the prefix(+state). This is a SYMMETRIC shared-secret attestation.",
+    "client_holds_key_V": "Yes. rec2 is in the client's config (field #60, record 2), decryptable by the crypto toolkit; identical across the Supercell apps. So the client holds the verification key.",
+    "mac_algorithm": "I/OPEN - bespoke, inlined in the 102KB table-flattened transform; not a standard SHA/HMAC."
+  },
+  "reproducer": {
+    "generator_scripts/attest_gen.py": "Pure-Python: reproduces token[0:48] byte-for-byte (15/15 test vectors); dissects/verifies any token and recovers the challenge. MAC left to an oracle.",
+    "emulator_scripts/attest_emu.py": "Runs the real +[AppAttestation check:] on the original dylib (chomper) with deterministic controls; produces the full 80-byte token and serves as the MAC oracle.",
+    "full_token_demo_scripts/demo_full.py": "generator(prefix) + emulator(MAC) == full emulated token, byte-for-byte."
+  }
+}
