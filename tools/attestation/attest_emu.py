@@ -2,7 +2,7 @@
 """
 Emulator harness for Promon SHIELD +[AppAttestation check:].
 
-Runs the REAL ObjC method on the ORIGINAL dylib inside chomper (the runtime2
+Runs the REAL ObjC method on the ORIGINAL dylib inside chomper (the
 harness), driving the full +load init chain (so the self-pipe secret is primed),
 then invoking +[AppAttestation check:] with a caller-supplied 32-byte challenge.
 
@@ -19,16 +19,16 @@ Determinism controls:
 Usage:
   /usr/bin/python3 attest_emu.py SAMPLE [challenge_hex] [--nonce HEX] [--pid N]
 Requires: /usr/bin/python3 with chomper, the iOS rootfs, and the sample's bundle
-built (research/runtime2/scripts/mkbundle.sh SAMPLE).
+built (tools/emulator/mkbundle.sh SAMPLE; needs the extracted IPA workspace + iOS rootfs via PROMON_ROOTFS).
 """
 import os, sys, json, random as _r, struct, argparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "runtime2", "scripts"))
+sys.path.insert(0, os.path.join(HERE, "..", "emulator"))   # chomper harness in tools/emulator
 sys.path.insert(0, HERE)
 os.environ.setdefault("RT_PLAN", "load,attest")
 
-import rt                                   # runtime2 harness
+import rt                                   # chomper harness (tools/emulator)
 from unicorn.arm64_const import *
 import attest_gen as G
 
