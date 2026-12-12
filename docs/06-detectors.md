@@ -46,6 +46,51 @@ flowchart TB
   - The "emulator CPU names" and `/Developer/` strings are unreferenced dead data.
   - "Device fingerprint" (`hw.model` / `hw.machine`) only fills `%MODEL%` in the exit text.
 
+## Runtime behaviour (launchd XPC, exception ports, system-image hashes)
+
+Emulated on the original dylibs for laserx, newstatex and mobileappx (platform 2). Data: `data/catalog/detectors_runtime3.json`, `detectors_runtime3_extra.json`, `events_runtime3.json`.
+
+### Getting the launchd port [V]
+
+All launchd probes first reimplement `mach_ports_lookup` (MIG msgh_id 3404, a bare 24-byte request to `mach_task_self`) through the protector's own `mach_msg` wrapper, take `port[0]` from the out-of-line port array, and open an XPC pipe with `xpc_pipe_create_from_port(port0, 0)`. The lookup runs twice per aggregator pass. **If the lookup fails, no XPC request is sent and the aggregator returns 0 — the probes fail open.** [V]
+
+| | MIG client | `mach_msg` wrapper |
+|---|---|---|
+| laserx | `0x651b88` | `0x762ad0` |
+| newstatex | `0x74c168` | `0x20c99c` |
+| mobileappx | `0x607c84` | `0x30fe1c` |
+
+### The four launchd XPC probes [V]
+
+| Probe | laserx / newstatex / mobileappx | Request | Reply read | Flagged when |
+|---|---|---|---|---|
+| jb-domain | `0x4ca440` / `0x3da0d8` / `0x7772a8` | `{jb-domain:1, action:1}`, no subsystem/routine (how a Dopamine-style jailbreak server inside launchd is addressed) | — | `xpc_pipe_routine` returns 0 (launchd answered at all) |
+| job label | `0x4d5094` / `0x3e58ac` / inline `0x77f978` | `{subsystem 2, routine 708, type 1, handle 0, name <label>}` for 8 labels | int64 `error` | rc 0 **and** `error != 113`; first hit ends the loop |
+| process service name | inline `0x4cd330` / `0x3e49d4` / inline `0x779394` | `{subsystem 6, routine 301, type 1, handle 0, outgsk 11, pid P}`, P walking down 3000 values from `getpid()` | `error`; if 0: `out` → str `XPC_SERVICE_NAME` | `error==0` and the name contains `com.opa334.` / `com.roothide.` |
+| services | `0x4d3984` / `0x3dedd4` / `0x77ee2c` | `{subsystem 3, routine 829, cid 0…1999}` | `error`; if 0: str `bundle_identifier` | `error==0` and the id contains `com.opa334.` / `com.roothide.` |
+
+**The 8 job labels:** `com.opa334.Dopamine.startup`, `com.opa334.Dopamine.idownloadd`, `UIKitApplication:com.opa334.TrollStore`, `UIKitApplication:com.opa334.Dopamine`, `UIKitApplication:com.opa334.Dopamine.roothide`, `UIKitApplication:com.opa334.Dopamine-roothide`, `UIKitApplication:com.roothide.manager`, `UIKitApplication:com.roothide.Bootstrap`. On `error==113` with a per-entry flag set, the label is retried with the suffix `"%s[%04x][rb-legacy]"` up to 0x10000 times. A stock launchd drops a request without subsystem/routine (libxpc returns non-zero) and answers any routine with `error==113`; the `!= 113` rule matches that model. The meaning of routines 708/301/829 and the stock-vs-device replies are [I] — none were captured from a real device.
+
+### Exception-port check (code 0) [V]
+
+| | Check | MIG client |
+|---|---|---|
+| laserx | `0x4ca60c` | `0x763508` |
+| newstatex | `0x3da2ac` | `0xb34c8` |
+| mobileappx | `0x777594` | `0x596a18` |
+
+`task_get_exception_ports(mach_task_self, 0x1BFE)` (msgh_id 3414), into a 0x330-byte zeroed buffer. The protector reads masksCnt at +0x1a4 (keeps min(count, 2)), masks at +0x1a8, **behaviors at the fixed offset +0x228, flavors at the fixed offset +0x2a8**. But XNU packs the three variable arrays back to back (`msgh_size = 0x1a8 + 12·count`), so for count < 11 the kernel never writes those fixed slots and they read 0. The rule `count != 1 || behavior[0] || flavor[0] || mask[0] != 0x1BFE` therefore reduces in practice to **`count != 1 || mask[0] != 0x1BFE`** — a debugger that installs any extra exception handler flags, but a non-zero behavior/flavor alone never does. (laserx `0x36e9d0`, previously listed as a second site, is only a character-code helper — not a detector.)
+
+### 4th monitor check object — system-image page hashes [V structure / I targets]
+
+| | Check | Constructor | Record |
+|---|---|---|---|
+| laserx | `0x7eea8` | `0x7e12c` (last in the list builder `0x77f6ec`) | `0x7f07c` |
+| newstatex | `0x3ecb14` | `0x3ebdc4` | `0x3ecd14` |
+| mobileappx | `0x5fe624` | `0x5fd9e0` | `0x5fe864` |
+
+The constructor decrypts three system-image names, finds each in the shared-cache model, opens the cache's backing file, parses the image's Mach-O header/segments with `pread`, and emits one 40-byte record `{data ptr, expected-digest ptr, length, digest length, hash type}` per code page. At check time each page is hashed (type 1 = SHA-1/20 B, type 2 = SHA-256/32 B) and compared against the CodeDirectory-style page hash; a mismatch, a failed hash or an unready object → event 5 if config #59 is set. This is **in-memory integrity of system-dylib code pages against the shared cache's page hashes**. In emulation the object was always ready but the record list empty (no on-disk cache file in the harness), so the comparison was never exercised and the three target image names are not established [I].
+
 ## Catalogue
 
 ### jailbreak

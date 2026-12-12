@@ -51,6 +51,15 @@ flowchart TB
 
 The UI takeover waits on `+[UIApplication sharedApplication]`, polling every 100 ms.
 
+**Runtime-confirmed responses** (emulation on the original dylibs, platform 2; `data/catalog/events_runtime3.json`):
+
+| Code | laserx | newstatex | mobileappx |
+|---|---|---|---|
+| 0 (jailbreak, incl. launchd XPC + exception ports) | aggregator returns 1 but #56 = 0 → nothing reported, code 2 follows; with #56 forced → `report_fatal(0)` `0x12ddf8` → `crash_encoded_regs(0)` | `report_fatal(0)` `0x67e8c0` → #8 message → UI-takeover wait | `report_fatal(0)` `0x54fcb0`, #8 empty → `exit(1)` |
+| 1 (debugger) | `report_fatal(1)` `0x12bd8c`; #11 empty, #7 = 0 → `crash_encoded_regs(1)`; watchdog path → `exit(1)` | `report_fatal(1)` `0x67fef8` (also `0x377018`, AppMonitor getppid); #11 message → UI-takeover wait | `report_fatal(1)` `0x54e9c8`; #11 empty, #7 = 1 → `exit(1)` |
+
+In laserx early boot #55 (=1) is the jailbreak **run** gate and #56 is read only after a hit, as the **report** gate. A hit in one launchd probe does not stop the others, and a failed `mach_ports_lookup` makes the whole launchd aggregator return 0 (fail-open).
+
 **Kill paths that do not go through `report_fatal`** [V/E]:
 - **Watchdog.** `sleep(5)`, then P_TRACED, getppid and tty checks, then `kill_exit`. No event code is raised.
 - **`foreground:` handler** (text-hash flag or syscall-gadget failure). Depending on the build ([07](07-integrity.md)):

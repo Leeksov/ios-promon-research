@@ -25,10 +25,22 @@
 | Who creates the fragment area | Post-link patcher or linker plugin; leaning post-link [I]. |
 | Provider of the mobileappx token secret | Vtable slot not resolved; the subsystem is dormant. |
 
+## Resolved by the runtime3 pass
+
+These were closed by emulating the original dylibs at platform 2 ([06](06-detectors.md), [08](08-events-response.md); `data/catalog/*runtime3*.json`):
+
+- **launchd / XPC jailbreak probes** — the `mach_ports_lookup` port acquisition, the four probes (jb-domain, job label, process service name, services), the 8 Dopamine/roothide labels and the fail-open behaviour.
+- **Exception-port reply fields** — behavior/flavor are read at fixed offsets the kernel never fills for count < 11, so the check reduces to count + mask 0x1BFE. This explains why a non-zero behavior/flavor never flags.
+- **The fourth monitor check object** — in-memory page-hash integrity of three (unnamed) system dylibs against the shared cache.
+- **Code 1 (debugger) at platform 2** — report and kill sites mapped per build.
+
 ## Analysis still in progress
 
-- launchd / XPC jailbreak probes (needs a `mach_ports_lookup` model).
-- Exception-port reply fields (behavior and flavor).
-- The fourth monitor check object.
-- Re-running code 1 on the platform-2 environment.
 - The rebuilt deobfuscator output (`promon-deob` with the syscall-liveness fix and the static string decryptor).
+
+## Still open after runtime3
+
+| Item | Detail |
+|---|---|
+| launchd replies are modelled | Stock (drop / error 113) and jailbroken answers were modelled, not captured from a device; routines 708/301/829 meaning [I]. |
+| 4th object target images | The three system-image names and their page hashes are unknown — no shared-cache file in the harness, so the comparison never ran. |
