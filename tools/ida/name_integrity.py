@@ -5,6 +5,8 @@ import json, os, re
 import idc, ida_funcs, ida_name, idaapi, ida_nalt
 HERE = os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() else os.getcwd()
 J = os.path.join(HERE, '..', 'integrity.json')
+if not os.path.exists(J):   # published layout: the catalogue lives in data/catalog/
+    J = os.path.join(HERE, '..', '..', 'data', 'catalog', 'integrity.json')
 data = json.load(open(J))
 inp = os.path.basename(ida_nalt.get_input_file_path() or '')
 S = next((s for s in data['samples'] if inp.startswith(s)), None)
